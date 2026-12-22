@@ -1,0 +1,1278 @@
+"match_id","season","round","home","away","q2","q3","q4","end","round_name","venue_name","home_score","away_score"
+"CD_M20210140101",2021,1,"Richmond Tigers","Carlton Blues",1934,3957,5797,7720,"Round 1","MCG",105,80
+"CD_M20210140102",2021,1,"Collingwood Magpies","Western Bulldogs",1774,3612,5350,7117,"Round 1","MCG",53,69
+"CD_M20210140103",2021,1,"Melbourne Demons","Fremantle Dockers",1804,3593,5503,7250,"Round 1","MCG",80,58
+"CD_M20210140104",2021,1,"Adelaide Crows","Geelong Cats",1966,4308,6085,7921,"Round 1","Adelaide Oval",103,91
+"CD_M20210140105",2021,1,"Essendon Bombers","Hawthorn Hawks",1760,3809,5670,7305,"Round 1","Marvel Stadium",91,92
+"CD_M20210140106",2021,1,"Brisbane Lions","Sydney Swans",1692,3811,5874,7795,"Round 1","Gabba",94,125
+"CD_M20210140107",2021,1,"North Melbourne Kangaroos","Port Adelaide Power",1858,3788,5532,7520,"Round 1","Marvel Stadium",65,117
+"CD_M20210140108",2021,1,"GWS Giants","St Kilda Saints",1944,3944,6012,8088,"Round 1","ENGIE Stadium",78,86
+"CD_M20210140109",2021,1,"West Coast Eagles","Gold Coast Suns",1728,3351,5174,6963,"Round 1","Optus Stadium",83,58
+"CD_M20210140201",2021,2,"Carlton Blues","Collingwood Magpies",1977,4061,6062,7759,"Round 2","MCG",85,106
+"CD_M20210140202",2021,2,"Geelong Cats","Brisbane Lions",2031,3910,5715,7635,"Round 2","GMHBA Stadium",81,80
+"CD_M20210140203",2021,2,"Sydney Swans","Adelaide Crows",1975,3832,5822,7796,"Round 2","SCG",121,88
+"CD_M20210140204",2021,2,"Port Adelaide Power","Essendon Bombers",1891,3744,5475,7283,"Round 2","Adelaide Oval",119,65
+"CD_M20210140205",2021,2,"St Kilda Saints","Melbourne Demons",1803,3637,5423,7292,"Round 2","Marvel Stadium",73,91
+"CD_M20210140206",2021,2,"Gold Coast Suns","North Melbourne Kangaroos",1805,3719,5548,7357,"Round 2","People First Stadium",98,39
+"CD_M20210140207",2021,2,"Hawthorn Hawks","Richmond Tigers",1733,3595,5217,6692,"Round 2","MCG",49,78
+"CD_M20210140208",2021,2,"Western Bulldogs","West Coast Eagles",1819,3722,5719,7734,"Round 2","Marvel Stadium",100,93
+"CD_M20210140209",2021,2,"Fremantle Dockers","GWS Giants",1902,3492,5308,7129,"Round 2","Optus Stadium",87,56
+"CD_M20210140301",2021,3,"Collingwood Magpies","Brisbane Lions",1799,3661,5320,7101,"Round 3","Marvel Stadium",72,73
+"CD_M20210140302",2021,3,"North Melbourne Kangaroos","Western Bulldogs",1821,3697,5476,7579,"Round 3","Marvel Stadium",39,167
+"CD_M20210140303",2021,3,"Adelaide Crows","Gold Coast Suns",2042,3672,5491,7399,"Round 3","Adelaide Oval",95,85
+"CD_M20210140304",2021,3,"Richmond Tigers","Sydney Swans",1591,3738,5644,7450,"Round 3","MCG",72,117
+"CD_M20210140305",2021,3,"Essendon Bombers","St Kilda Saints",1905,3808,5746,7667,"Round 3","Marvel Stadium",143,68
+"CD_M20210140306",2021,3,"West Coast Eagles","Port Adelaide Power",1700,3610,5405,7287,"Round 3","Optus Stadium",108,71
+"CD_M20210140307",2021,3,"Carlton Blues","Fremantle Dockers",1857,3930,5778,7690,"Round 3","Marvel Stadium",109,64
+"CD_M20210140308",2021,3,"GWS Giants","Melbourne Demons",1979,3891,5762,7731,"Round 3","Corroboree Group Oval Manuka",68,102
+"CD_M20210140309",2021,3,"Geelong Cats","Hawthorn Hawks",1783,3505,5256,7315,"Round 3","MCG",69,64
+"CD_M20210140401",2021,4,"Sydney Swans","Essendon Bombers",1837,3829,5597,7474,"Round 4","SCG",83,80
+"CD_M20210140402",2021,4,"Port Adelaide Power","Richmond Tigers",1844,3581,5330,7147,"Round 4","Adelaide Oval",79,77
+"CD_M20210140403",2021,4,"Western Bulldogs","Brisbane Lions",1842,3635,5465,7204,"Round 4","Mars Stadium",73,54
+"CD_M20210140404",2021,4,"St Kilda Saints","West Coast Eagles",2019,3864,5956,7849,"Round 4","Marvel Stadium",102,82
+"CD_M20210140405",2021,4,"Gold Coast Suns","Carlton Blues",1826,3941,6038,7838,"Round 4","People First Stadium",59,70
+"CD_M20210140406",2021,4,"Collingwood Magpies","GWS Giants",1632,3443,5388,7230,"Round 4","MCG",60,90
+"CD_M20210140407",2021,4,"North Melbourne Kangaroos","Adelaide Crows",1853,3889,5577,7583,"Round 4","Marvel Stadium",68,109
+"CD_M20210140408",2021,4,"Melbourne Demons","Geelong Cats",1653,3510,5494,7296,"Round 4","MCG",85,60
+"CD_M20210140409",2021,4,"Fremantle Dockers","Hawthorn Hawks",1775,3588,5542,7346,"Round 4","Optus Stadium",96,81
+"CD_M20210140501",2021,5,"St Kilda Saints","Richmond Tigers",1881,3723,5825,7583,"Round 5","Marvel Stadium",48,134
+"CD_M20210140502",2021,5,"West Coast Eagles","Collingwood Magpies",1943,3880,5563,7646,"Round 5","Optus Stadium",103,76
+"CD_M20210140503",2021,5,"Western Bulldogs","Gold Coast Suns",1701,3687,5712,7348,"Round 5","Marvel Stadium",118,56
+"CD_M20210140504",2021,5,"Sydney Swans","GWS Giants",1857,3798,5658,7686,"Round 5","SCG",69,71
+"CD_M20210140505",2021,5,"Carlton Blues","Port Adelaide Power",1905,3602,5512,7405,"Round 5","MCG",68,96
+"CD_M20210140506",2021,5,"Brisbane Lions","Essendon Bombers",1848,3670,5558,7315,"Round 5","Gabba",102,45
+"CD_M20210140507",2021,5,"Adelaide Crows","Fremantle Dockers",1947,3740,5599,7436,"Round 5","Adelaide Oval",72,84
+"CD_M20210140508",2021,5,"Hawthorn Hawks","Melbourne Demons",1779,3470,5171,7206,"Round 5","MCG",54,104
+"CD_M20210140509",2021,5,"Geelong Cats","North Melbourne Kangaroos",1844,3710,5522,7254,"Round 5","GMHBA Stadium",77,47
+"CD_M20210140601",2021,6,"GWS Giants","Western Bulldogs",1747,3608,5330,7596,"Round 6","Corroboree Group Oval Manuka",65,104
+"CD_M20210140602",2021,6,"Geelong Cats","West Coast Eagles",1885,3904,5816,7521,"Round 6","GMHBA Stadium",136,39
+"CD_M20210140603",2021,6,"Gold Coast Suns","Sydney Swans",1881,3677,5527,7431,"Round 6","People First Stadium",100,60
+"CD_M20210140604",2021,6,"Carlton Blues","Brisbane Lions",1910,4100,6351,8221,"Round 6","Marvel Stadium",85,103
+"CD_M20210140605",2021,6,"Melbourne Demons","Richmond Tigers",1832,3661,5455,7170,"Round 6","MCG",82,48
+"CD_M20210140606",2021,6,"Fremantle Dockers","North Melbourne Kangaroos",1823,3618,5398,7106,"Round 6","Optus Stadium",99,48
+"CD_M20210140607",2021,6,"Hawthorn Hawks","Adelaide Crows",1865,4112,5974,7565,"Round 6","UTAS Stadium",102,99
+"CD_M20210140608",2021,6,"Collingwood Magpies","Essendon Bombers",1948,3889,5639,7483,"Round 6","MCG",85,109
+"CD_M20210140609",2021,6,"Port Adelaide Power","St Kilda Saints",1765,3557,5372,7133,"Round 6","Adelaide Oval",93,39
+"CD_M20210140701",2021,7,"Adelaide Crows","GWS Giants",1606,3383,5191,7031,"Round 7","Adelaide Oval",39,106
+"CD_M20210140702",2021,7,"Brisbane Lions","Port Adelaide Power",1759,3649,5438,7260,"Round 7","Gabba",93,44
+"CD_M20210140703",2021,7,"Collingwood Magpies","Gold Coast Suns",1676,3373,5207,6998,"Round 7","MCG",55,79
+"CD_M20210140704",2021,7,"Essendon Bombers","Carlton Blues",2047,3965,6013,8012,"Round 7","MCG",107,123
+"CD_M20210140705",2021,7,"North Melbourne Kangaroos","Melbourne Demons",1823,3835,5662,7389,"Round 7","Ninja Stadium",73,103
+"CD_M20210140706",2021,7,"Richmond Tigers","Western Bulldogs",1672,3335,5196,6984,"Round 7","MCG",77,55
+"CD_M20210140707",2021,7,"St Kilda Saints","Hawthorn Hawks",1753,3731,5504,7402,"Round 7","Marvel Stadium",128,59
+"CD_M20210140708",2021,7,"Sydney Swans","Geelong Cats",1869,3886,5772,7831,"Round 7","SCG",90,88
+"CD_M20210140709",2021,7,"West Coast Eagles","Fremantle Dockers",1935,3941,5850,7635,"Round 7","Optus Stadium",132,73
+"CD_M20210140801",2021,8,"Brisbane Lions","Fremantle Dockers",1985,3750,5829,7645,"Round 8","Gabba",95,71
+"CD_M20210140802",2021,8,"Gold Coast Suns","St Kilda Saints",1527,3453,5299,7052,"Round 8","People First Stadium",54,63
+"CD_M20210140803",2021,8,"GWS Giants","Essendon Bombers",1870,3506,5594,7552,"Round 8","ENGIE Stadium",107,105
+"CD_M20210140804",2021,8,"Hawthorn Hawks","West Coast Eagles",1558,3619,5394,7162,"Round 8","MCG",60,98
+"CD_M20210140805",2021,8,"Melbourne Demons","Sydney Swans",1828,3557,5527,7483,"Round 8","MCG",67,58
+"CD_M20210140806",2021,8,"North Melbourne Kangaroos","Collingwood Magpies",1690,3467,5339,7086,"Round 8","Marvel Stadium",76,94
+"CD_M20210140807",2021,8,"Port Adelaide Power","Adelaide Crows",1914,3792,5600,7338,"Round 8","Adelaide Oval",87,38
+"CD_M20210140808",2021,8,"Richmond Tigers","Geelong Cats",1792,3664,5626,7314,"Round 8","MCG",63,126
+"CD_M20210140809",2021,8,"Western Bulldogs","Carlton Blues",2010,3961,5889,7706,"Round 8","Marvel Stadium",107,91
+"CD_M20210140901",2021,9,"Essendon Bombers","Fremantle Dockers",1649,3349,5254,7110,"Round 9","Marvel Stadium",68,61
+"CD_M20210140902",2021,9,"Gold Coast Suns","Brisbane Lions",1668,3505,5541,7379,"Round 9","People First Stadium",51,124
+"CD_M20210140903",2021,9,"Hawthorn Hawks","North Melbourne Kangaroos",1753,3642,5480,7318,"Round 9","UTAS Stadium",80,87
+"CD_M20210140904",2021,9,"Melbourne Demons","Carlton Blues",1825,3718,5628,7369,"Round 9","MCG",94,68
+"CD_M20210140905",2021,9,"Port Adelaide Power","Western Bulldogs",1924,3975,5810,7617,"Round 9","Adelaide Oval",77,96
+"CD_M20210140906",2021,9,"Richmond Tigers","GWS Giants",1884,3829,5667,7686,"Round 9","Marvel Stadium",87,83
+"CD_M20210140907",2021,9,"St Kilda Saints","Geelong Cats",1600,3424,5070,6828,"Round 9","Marvel Stadium",47,68
+"CD_M20210140908",2021,9,"Sydney Swans","Collingwood Magpies",1710,3514,5372,7032,"Round 9","SCG",72,42
+"CD_M20210140909",2021,9,"West Coast Eagles","Adelaide Crows",1612,3598,5538,7259,"Round 9","Optus Stadium",106,76
+"CD_M20210141001",2021,10,"Adelaide Crows","Melbourne Demons",1938,3784,5683,7690,"Round 10","Adelaide Oval",96,95
+"CD_M20210141002",2021,10,"Brisbane Lions","Richmond Tigers",1848,3594,5470,7473,"Round 10","Gabba",102,74
+"CD_M20210141003",2021,10,"Carlton Blues","Hawthorn Hawks",1798,3788,5568,7237,"Round 10","MCG",86,63
+"CD_M20210141004",2021,10,"Collingwood Magpies","Port Adelaide Power",1636,3329,5075,6916,"Round 10","MCG",58,59
+"CD_M20210141005",2021,10,"Essendon Bombers","North Melbourne Kangaroos",1800,3488,5296,7226,"Round 10","Marvel Stadium",141,69
+"CD_M20210141006",2021,10,"Fremantle Dockers","Sydney Swans",1838,3924,5848,7770,"Round 10","Optus Stadium",86,84
+"CD_M20210141007",2021,10,"Geelong Cats","Gold Coast Suns",1954,3887,5682,7730,"Round 10","GMHBA Stadium",91,57
+"CD_M20210141008",2021,10,"GWS Giants","West Coast Eagles",1747,3782,5715,7444,"Round 10","ENGIE Stadium",93,77
+"CD_M20210141009",2021,10,"Western Bulldogs","St Kilda Saints",1767,3761,5589,7473,"Round 10","Marvel Stadium",144,33
+"CD_M20210141101",2021,11,"Brisbane Lions","GWS Giants",1943,3915,5721,7913,"Round 11","Gabba",129,65
+"CD_M20210141102",2021,11,"Collingwood Magpies","Geelong Cats",1685,3278,4855,6689,"Round 11","MCG",51,61
+"CD_M20210141103",2021,11,"Gold Coast Suns","Hawthorn Hawks",1876,3917,5627,7530,"Round 11","SCG",113,76
+"CD_M20210141104",2021,11,"Port Adelaide Power","Fremantle Dockers",1855,3878,5601,7330,"Round 11","Adelaide Oval",115,69
+"CD_M20210141105",2021,11,"Richmond Tigers","Adelaide Crows",1984,3773,5647,7405,"Round 11","ENGIE Stadium",111,83
+"CD_M20210141106",2021,11,"St Kilda Saints","North Melbourne Kangaroos",1725,3515,5354,7157,"Round 11","Marvel Stadium",88,68
+"CD_M20210141107",2021,11,"Sydney Swans","Carlton Blues",1963,3809,5688,7357,"Round 11","SCG",100,78
+"CD_M20210141108",2021,11,"West Coast Eagles","Essendon Bombers",1829,3892,5594,7530,"Round 11","Optus Stadium",71,87
+"CD_M20210141109",2021,11,"Western Bulldogs","Melbourne Demons",1942,3732,5433,7096,"Round 11","Marvel Stadium",59,87
+"CD_M20210141201",2021,12,"Adelaide Crows","Collingwood Magpies",1722,3617,5496,7196,"Round 12","Adelaide Oval",73,78
+"CD_M20210141202",2021,12,"Carlton Blues","West Coast Eagles",1768,3739,5542,7194,"Round 12","SCG",73,95
+"CD_M20210141203",2021,12,"Essendon Bombers","Richmond Tigers",1574,3371,5186,7238,"Round 12","Optus Stadium",84,123
+"CD_M20210141204",2021,12,"Fremantle Dockers","Western Bulldogs",1842,3575,5475,7394,"Round 12","Optus Stadium",65,93
+"CD_M20210141205",2021,12,"Melbourne Demons","Brisbane Lions",1756,3613,5544,7245,"Round 12","ENGIE Stadium",97,75
+"CD_M20210141206",2021,12,"Sydney Swans","St Kilda Saints",1870,3536,5505,7381,"Round 12","SCG",92,83
+"CD_M20210141301",2021,13,"Fremantle Dockers","Gold Coast Suns",1641,3274,5245,7084,"Round 13","Optus Stadium",76,49
+"CD_M20210141302",2021,13,"Melbourne Demons","Collingwood Magpies",1789,3701,5468,7232,"Round 13","SCG",63,80
+"CD_M20210141303",2021,13,"North Melbourne Kangaroos","GWS Giants",1931,3880,5580,7524,"Round 13","Ninja Stadium",94,94
+"CD_M20210141304",2021,13,"Port Adelaide Power","Geelong Cats",2068,3915,5612,7743,"Round 13","Adelaide Oval",91,112
+"CD_M20210141305",2021,13,"St Kilda Saints","Adelaide Crows",1768,3675,5693,7708,"Round 13","Cazalys Stadium",60,66
+"CD_M20210141306",2021,13,"Sydney Swans","Hawthorn Hawks",1889,3765,5508,7299,"Round 13","SCG",51,89
+"CD_M20210141311",2021,13,"West Coast Eagles","Richmond Tigers",1843,3787,5322,7310,"Round 13","Optus Stadium",85,81
+"CD_M20210141401",2021,14,"Geelong Cats","Western Bulldogs",1867,4056,6150,7873,"Round 14","GMHBA Stadium",83,78
+"CD_M20210141402",2021,14,"Gold Coast Suns","Port Adelaide Power",1740,3519,5342,7064,"Round 14","People First Stadium",31,81
+"CD_M20210141403",2021,14,"GWS Giants","Carlton Blues",1898,3693,5633,7544,"Round 14","ENGIE Stadium",102,66
+"CD_M20210141404",2021,14,"Hawthorn Hawks","Essendon Bombers",1646,3426,5413,7389,"Round 14","UTAS Stadium",73,86
+"CD_M20210141405",2021,14,"North Melbourne Kangaroos","Brisbane Lions",1735,3580,5484,7516,"Round 14","Ninja Stadium",45,68
+"CD_M20210141501",2021,15,"Brisbane Lions","Geelong Cats",1916,3900,5837,7495,"Round 15","Gabba",94,50
+"CD_M20210141502",2021,15,"Carlton Blues","Adelaide Crows",1720,3809,5617,7172,"Round 15","Marvel Stadium",83,73
+"CD_M20210141503",2021,15,"Collingwood Magpies","Fremantle Dockers",1728,3407,5159,7056,"Round 15","Marvel Stadium",79,91
+"CD_M20210141504",2021,15,"Essendon Bombers","Melbourne Demons",1568,3315,5219,6962,"Round 15","MCG",57,68
+"CD_M20210141505",2021,15,"GWS Giants","Hawthorn Hawks",1889,3598,5371,7333,"Round 15","MCG",72,90
+"CD_M20210141506",2021,15,"North Melbourne Kangaroos","Gold Coast Suns",1980,3764,5436,7158,"Round 15","Ninja Stadium",72,63
+"CD_M20210141507",2021,15,"Port Adelaide Power","Sydney Swans",2077,3845,5642,7446,"Round 15","Adelaide Oval",81,71
+"CD_M20210141508",2021,15,"Richmond Tigers","St Kilda Saints",1677,3380,5242,6792,"Round 15","MCG",22,62
+"CD_M20210141509",2021,15,"West Coast Eagles","Western Bulldogs",1824,3625,5483,7275,"Round 15","Optus Stadium",43,98
+"CD_M20210141601",2021,16,"Adelaide Crows","Brisbane Lions",2069,3837,5885,7923,"Round 16","Adelaide Oval",59,111
+"CD_M20210141602",2021,16,"Collingwood Magpies","St Kilda Saints",1801,3516,5417,7165,"Round 16","MCG",61,70
+"CD_M20210141603",2021,16,"Fremantle Dockers","Carlton Blues",1766,3577,5482,7123,"Round 16","MCG",64,80
+"CD_M20210141604",2021,16,"Geelong Cats","Essendon Bombers",1881,3904,5711,7529,"Round 16","GMHBA Stadium",98,57
+"CD_M20210141605",2021,16,"Gold Coast Suns","Richmond Tigers",1708,3490,5424,7295,"Round 16","Marvel Stadium",77,67
+"CD_M20210141606",2021,16,"Hawthorn Hawks","Port Adelaide Power",1806,3688,5440,7488,"Round 16","Marvel Stadium",53,87
+"CD_M20210141607",2021,16,"Melbourne Demons","GWS Giants",1579,3543,5213,6846,"Round 16","MCG",55,64
+"CD_M20210141608",2021,16,"Sydney Swans","West Coast Eagles",1857,3642,5392,7125,"Round 16","GMHBA Stadium",118,26
+"CD_M20210141609",2021,16,"Western Bulldogs","North Melbourne Kangaroos",1850,3770,5574,7525,"Round 16","Marvel Stadium",108,79
+"CD_M20210141701",2021,17,"Brisbane Lions","St Kilda Saints",1686,3601,5390,7171,"Round 17","People First Stadium",63,95
+"CD_M20210141702",2021,17,"Carlton Blues","Geelong Cats",1677,3181,4900,6750,"Round 17","MCG",44,70
+"CD_M20210141703",2021,17,"Essendon Bombers","Adelaide Crows",1817,3693,5413,6974,"Round 17","Marvel Stadium",84,21
+"CD_M20210141704",2021,17,"GWS Giants","Gold Coast Suns",1735,3702,5775,7687,"Round 17","Mars Stadium",64,65
+"CD_M20210141705",2021,17,"Hawthorn Hawks","Fremantle Dockers",1745,3519,5295,7089,"Round 17","UTAS Stadium",46,108
+"CD_M20210141706",2021,17,"Port Adelaide Power","Melbourne Demons",1726,3794,5678,7402,"Round 17","Adelaide Oval",55,86
+"CD_M20210141707",2021,17,"Richmond Tigers","Collingwood Magpies",1730,3485,5250,7054,"Round 17","MCG",71,87
+"CD_M20210141708",2021,17,"West Coast Eagles","North Melbourne Kangaroos",1745,3466,5226,7270,"Round 17","Optus Stadium",60,70
+"CD_M20210141709",2021,17,"Western Bulldogs","Sydney Swans",1851,3727,5424,7212,"Round 17","Marvel Stadium",60,79
+"CD_M20210141801",2021,18,"Adelaide Crows","West Coast Eagles",1587,3433,5275,7226,"Round 18","Adelaide Oval",56,98
+"CD_M20210141802",2021,18,"Collingwood Magpies","Carlton Blues",1607,3526,5363,7129,"Round 18","MCG",62,91
+"CD_M20210141803",2021,18,"Fremantle Dockers","Geelong Cats",1956,3831,5615,7342,"Round 18","Optus Stadium",31,100
+"CD_M20210141804",2021,18,"Gold Coast Suns","Western Bulldogs",1843,3784,5653,7648,"Round 18","People First Stadium",79,90
+"CD_M20210141805",2021,18,"GWS Giants","Sydney Swans",1885,3934,5625,7355,"Round 18","People First Stadium",72,98
+"CD_M20210141806",2021,18,"Melbourne Demons","Hawthorn Hawks",1733,3675,5673,7393,"Round 18","MCG",79,79
+"CD_M20210141807",2021,18,"North Melbourne Kangaroos","Essendon Bombers",1930,3542,5263,7317,"Round 18","People First Stadium",74,92
+"CD_M20210141808",2021,18,"Richmond Tigers","Brisbane Lions",2006,4006,5803,7710,"Round 18","People First Stadium",106,86
+"CD_M20210141809",2021,18,"St Kilda Saints","Port Adelaide Power",1691,3706,5657,7554,"Round 18","Marvel Stadium",61,74
+"CD_M20210141901",2021,19,"Carlton Blues","North Melbourne Kangaroos",1763,3576,5396,7360,"Round 19","Marvel Stadium",77,116
+"CD_M20210141902",2021,19,"Essendon Bombers","GWS Giants",1912,3533,5228,6890,"Round 19","People First Stadium",53,66
+"CD_M20210141903",2021,19,"Geelong Cats","Richmond Tigers",1777,3556,5143,7181,"Round 19","MCG",95,57
+"CD_M20210141904",2021,19,"Melbourne Demons","Western Bulldogs",1882,3876,5814,7659,"Round 19","MCG",65,85
+"CD_M20210141905",2021,19,"Brisbane Lions","Gold Coast Suns",1836,3800,5647,7594,"Round 19","Gabba",120,71
+"CD_M20210141906",2021,19,"Port Adelaide Power","Collingwood Magpies",1803,3641,5697,7393,"Round 19","Marvel Stadium",97,69
+"CD_M20210141907",2021,19,"Sydney Swans","Fremantle Dockers",1870,3678,5401,7090,"Round 19","People First Stadium",98,58
+"CD_M20210141908",2021,19,"West Coast Eagles","St Kilda Saints",1736,3628,5435,7373,"Round 19","Optus Stadium",94,86
+"CD_M20210141909",2021,19,"Adelaide Crows","Hawthorn Hawks",2012,3694,5514,7308,"Round 19","Marvel Stadium",102,83
+"CD_M20210142001",2021,20,"Hawthorn Hawks","Brisbane Lions",1847,3841,5892,8035,"Round 20","UTAS Stadium",92,80
+"CD_M20210142002",2021,20,"Gold Coast Suns","Melbourne Demons",1982,3817,5719,7344,"Round 20","Marvel Stadium",30,128
+"CD_M20210142003",2021,20,"Collingwood Magpies","West Coast Eagles",1611,3326,4838,6773,"Round 20","MCG",90,45
+"CD_M20210142004",2021,20,"Essendon Bombers","Sydney Swans",1676,3353,5436,7472,"Round 20","MCG",102,109
+"CD_M20210142005",2021,20,"Fremantle Dockers","Richmond Tigers",1640,3563,5347,7035,"Round 20","Optus Stadium",55,51
+"CD_M20210142006",2021,20,"GWS Giants","Port Adelaide Power",1664,3681,5438,7470,"Round 20","Marvel Stadium",73,100
+"CD_M20210142007",2021,20,"Western Bulldogs","Adelaide Crows",1882,3875,5504,7561,"Round 20","Mars Stadium",105,56
+"CD_M20210142008",2021,20,"North Melbourne Kangaroos","Geelong Cats",1751,3384,4967,6615,"Round 20","Ninja Stadium",42,62
+"CD_M20210142009",2021,20,"St Kilda Saints","Carlton Blues",1931,3820,5836,7620,"Round 20","Marvel Stadium",81,112
+"CD_M20210142101",2021,21,"Adelaide Crows","Port Adelaide Power",1773,3464,5370,7696,"Round 21","Adelaide Oval",51,55
+"CD_M20210142102",2021,21,"Fremantle Dockers","Brisbane Lions",1918,3686,5584,7523,"Round 21","Optus Stadium",54,118
+"CD_M20210142103",2021,21,"Carlton Blues","Gold Coast Suns",1736,3511,5215,7156,"Round 21","Marvel Stadium",57,76
+"CD_M20210142104",2021,21,"Geelong Cats","GWS Giants",1905,3762,5701,7482,"Round 21","GMHBA Stadium",65,84
+"CD_M20210142105",2021,21,"Hawthorn Hawks","Collingwood Magpies",1831,3501,5479,7198,"Round 21","MCG",97,78
+"CD_M20210142106",2021,21,"Richmond Tigers","North Melbourne Kangaroos",1576,3176,5229,6944,"Round 21","MCG",89,56
+"CD_M20210142107",2021,21,"St Kilda Saints","Sydney Swans",1928,3785,5613,7313,"Round 21","Marvel Stadium",93,64
+"CD_M20210142108",2021,21,"West Coast Eagles","Melbourne Demons",1904,3631,5599,9161,"Round 21","Optus Stadium",63,72
+"CD_M20210142109",2021,21,"Western Bulldogs","Essendon Bombers",1762,3619,5486,7369,"Round 21","Marvel Stadium",84,97
+"CD_M20210142201",2021,22,"Brisbane Lions","Collingwood Magpies",2008,4130,6106,7817,"Round 22","Gabba",142,57
+"CD_M20210142202",2021,22,"Fremantle Dockers","West Coast Eagles",2033,3695,5599,7483,"Round 22","Optus Stadium",79,64
+"CD_M20210142203",2021,22,"Geelong Cats","St Kilda Saints",1799,3649,5459,7208,"Round 22","GMHBA Stadium",85,71
+"CD_M20210142204",2021,22,"Gold Coast Suns","Essendon Bombers",1844,3799,5448,7018,"Round 22","GMHBA Stadium",30,98
+"CD_M20210142205",2021,22,"GWS Giants","Richmond Tigers",1863,3775,5505,7249,"Round 22","Marvel Stadium",106,67
+"CD_M20210142206",2021,22,"Hawthorn Hawks","Western Bulldogs",1619,3536,5434,7108,"Round 22","UTAS Stadium",64,37
+"CD_M20210142207",2021,22,"Melbourne Demons","Adelaide Crows",1891,3674,5765,7434,"Round 22","MCG",104,63
+"CD_M20210142208",2021,22,"North Melbourne Kangaroos","Sydney Swans",1790,3650,5371,7237,"Round 22","Marvel Stadium",77,91
+"CD_M20210142209",2021,22,"Port Adelaide Power","Carlton Blues",1960,4173,5909,7837,"Round 22","Adelaide Oval",140,45
+"CD_M20210142301",2021,23,"Adelaide Crows","North Melbourne Kangaroos",1804,3473,5343,7329,"Round 23","Adelaide Oval",98,54
+"CD_M20210142302",2021,23,"Brisbane Lions","West Coast Eagles",2002,4027,5853,8258,"Round 23","Gabba",125,87
+"CD_M20210142303",2021,23,"Carlton Blues","GWS Giants",1804,3817,5623,7728,"Round 23","Marvel Stadium",75,89
+"CD_M20210142304",2021,23,"Essendon Bombers","Collingwood Magpies",1961,3655,5352,6973,"Round 23","MCG",102,64
+"CD_M20210142305",2021,23,"Geelong Cats","Melbourne Demons",1800,3978,5819,7646,"Round 23","GMHBA Stadium",77,81
+"CD_M20210142306",2021,23,"Richmond Tigers","Hawthorn Hawks",1623,3370,5091,7124,"Round 23","MCG",83,83
+"CD_M20210142307",2021,23,"St Kilda Saints","Fremantle Dockers",1730,3529,5450,7471,"Round 23","Ninja Stadium",107,49
+"CD_M20210142308",2021,23,"Sydney Swans","Gold Coast Suns",1750,3582,5463,7292,"Round 23","Marvel Stadium",136,49
+"CD_M20210142309",2021,23,"Western Bulldogs","Port Adelaide Power",1671,3510,5484,7243,"Round 23","Marvel Stadium",64,66
+"CD_M20210142401",2021,24,"Port Adelaide Power","Geelong Cats",1884,3747,5381,7151,"Finals Week 1","Adelaide Oval",86,43
+"CD_M20210142402",2021,24,"Sydney Swans","GWS Giants",1955,3885,5640,7310,"Finals Week 1","UTAS Stadium",73,74
+"CD_M20210142403",2021,24,"Melbourne Demons","Brisbane Lions",2137,4019,5738,7689,"Finals Week 1","Adelaide Oval",93,60
+"CD_M20210142404",2021,24,"Western Bulldogs","Essendon Bombers",1677,3571,5409,7386,"Finals Week 1","UTAS Stadium",85,36
+"CD_M20210142501",2021,25,"Geelong Cats","GWS Giants",1786,3761,5579,7677,"Semi Finals","Optus Stadium",103,68
+"CD_M20210142502",2021,25,"Brisbane Lions","Western Bulldogs",2105,3938,6010,8111,"Semi Finals","Gabba",78,79
+"CD_M20210142601",2021,26,"Melbourne Demons","Geelong Cats",1937,3900,5844,7668,"Preliminary Finals","Optus Stadium",125,42
+"CD_M20210142602",2021,26,"Port Adelaide Power","Western Bulldogs",1990,3934,5888,7597,"Preliminary Finals","Adelaide Oval",45,116
+"CD_M20210142701",2021,27,"Melbourne Demons","Western Bulldogs",1814,3684,5710,7741,"Grand Final","Optus Stadium",140,66
+"CD_M20220140101",2022,1,"Melbourne Demons","Western Bulldogs",1774,3696,5372,7271,"Round 1","MCG",97,71
+"CD_M20220140102",2022,1,"Carlton Blues","Richmond Tigers",1675,3421,5339,7318,"Round 1","MCG",101,76
+"CD_M20220140103",2022,1,"St Kilda Saints","Collingwood Magpies",1869,3713,5765,7668,"Round 1","Marvel Stadium",85,102
+"CD_M20220140104",2022,1,"Geelong Cats","Essendon Bombers",2031,3908,5864,7786,"Round 1","MCG",138,72
+"CD_M20220140105",2022,1,"GWS Giants","Sydney Swans",1874,3954,5864,7828,"Round 1","ANZ Stadium",92,112
+"CD_M20220140106",2022,1,"Brisbane Lions","Port Adelaide Power",1860,3801,5671,7885,"Round 1","Gabba",80,69
+"CD_M20220140107",2022,1,"Hawthorn Hawks","North Melbourne Kangaroos",1845,3728,5394,7150,"Round 1","MCG",78,58
+"CD_M20220140108",2022,1,"Adelaide Crows","Fremantle Dockers",1840,3734,5621,7441,"Round 1","Adelaide Oval",82,83
+"CD_M20220140109",2022,1,"West Coast Eagles","Gold Coast Suns",1917,3690,5633,7635,"Round 1","Optus Stadium",80,107
+"CD_M20220140201",2022,2,"Western Bulldogs","Carlton Blues",2046,3968,5739,7584,"Round 2","Marvel Stadium",90,102
+"CD_M20220140202",2022,2,"Sydney Swans","Geelong Cats",1709,3809,5749,9441,"Round 2","SCG",107,77
+"CD_M20220140203",2022,2,"Collingwood Magpies","Adelaide Crows",1847,3879,5991,7588,"Round 2","MCG",100,58
+"CD_M20220140204",2022,2,"Essendon Bombers","Brisbane Lions",1721,3551,5610,7626,"Round 2","Marvel Stadium",75,97
+"CD_M20220140205",2022,2,"Port Adelaide Power","Hawthorn Hawks",1811,3665,5621,7509,"Round 2","Adelaide Oval",56,120
+"CD_M20220140206",2022,2,"Gold Coast Suns","Melbourne Demons",1889,4024,5861,7538,"Round 2","People First Stadium",69,82
+"CD_M20220140207",2022,2,"North Melbourne Kangaroos","West Coast Eagles",1721,3583,5339,7063,"Round 2","Marvel Stadium",74,59
+"CD_M20220140208",2022,2,"Richmond Tigers","GWS Giants",1537,3586,5451,7319,"Round 2","MCG",109,73
+"CD_M20220140209",2022,2,"Fremantle Dockers","St Kilda Saints",1705,3378,5187,6877,"Round 2","Optus Stadium",55,65
+"CD_M20220140301",2022,3,"Western Bulldogs","Sydney Swans",1729,3406,5345,7258,"Round 3","Marvel Stadium",71,60
+"CD_M20220140302",2022,3,"Melbourne Demons","Essendon Bombers",1662,3290,5282,7228,"Round 3","MCG",99,70
+"CD_M20220140303",2022,3,"Adelaide Crows","Port Adelaide Power",1915,3999,5784,7777,"Round 3","Adelaide Oval",96,92
+"CD_M20220140304",2022,3,"GWS Giants","Gold Coast Suns",1959,3836,5533,7491,"Round 3","ENGIE Stadium",83,57
+"CD_M20220140305",2022,3,"Collingwood Magpies","Geelong Cats",1739,3595,5860,7818,"Round 3","MCG",91,104
+"CD_M20220140306",2022,3,"Brisbane Lions","North Melbourne Kangaroos",2106,3976,5786,7779,"Round 3","Gabba",156,48
+"CD_M20220140307",2022,3,"Carlton Blues","Hawthorn Hawks",1890,3710,5397,7160,"Round 3","MCG",74,73
+"CD_M20220140308",2022,3,"St Kilda Saints","Richmond Tigers",2090,3869,5788,7662,"Round 3","Marvel Stadium",117,84
+"CD_M20220140309",2022,3,"West Coast Eagles","Fremantle Dockers",1758,3441,5471,7486,"Round 3","Optus Stadium",47,102
+"CD_M20220140401",2022,4,"Port Adelaide Power","Melbourne Demons",1616,3469,5201,7012,"Round 4","Adelaide Oval",36,68
+"CD_M20220140402",2022,4,"Geelong Cats","Brisbane Lions",1708,3692,5615,7303,"Round 4","GMHBA Stadium",80,70
+"CD_M20220140403",2022,4,"Sydney Swans","North Melbourne Kangaroos",1922,3841,5804,7604,"Round 4","SCG",86,75
+"CD_M20220140404",2022,4,"Collingwood Magpies","West Coast Eagles",1650,3578,5470,7265,"Round 4","Marvel Stadium",74,87
+"CD_M20220140405",2022,4,"Richmond Tigers","Western Bulldogs",1749,3584,5392,7160,"Round 4","MCG",99,61
+"CD_M20220140406",2022,4,"Fremantle Dockers","GWS Giants",1791,3578,5520,7422,"Round 4","Optus Stadium",88,54
+"CD_M20220140407",2022,4,"Essendon Bombers","Adelaide Crows",1948,3838,5733,7701,"Round 4","Marvel Stadium",103,99
+"CD_M20220140408",2022,4,"Hawthorn Hawks","St Kilda Saints",1956,3827,5624,7510,"Round 4","MCG",73,142
+"CD_M20220140409",2022,4,"Gold Coast Suns","Carlton Blues",2062,4060,5945,7575,"Round 4","People First Stadium",92,62
+"CD_M20220140501",2022,5,"Brisbane Lions","Collingwood Magpies",2029,3886,5602,7587,"Round 5","Gabba",98,91
+"CD_M20220140502",2022,5,"North Melbourne Kangaroos","Western Bulldogs",1928,3770,5533,7559,"Round 5","Marvel Stadium",71,139
+"CD_M20220140503",2022,5,"West Coast Eagles","Sydney Swans",1756,3633,5195,7125,"Round 5","Optus Stadium",58,121
+"CD_M20220140504",2022,5,"St Kilda Saints","Gold Coast Suns",1830,3546,5292,7059,"Round 5","Marvel Stadium",87,61
+"CD_M20220140505",2022,5,"Adelaide Crows","Richmond Tigers",1813,3788,5813,7532,"Round 5","Adelaide Oval",101,82
+"CD_M20220140506",2022,5,"Melbourne Demons","GWS Giants",1718,3533,5640,7399,"Round 5","MCG",120,53
+"CD_M20220140507",2022,5,"Carlton Blues","Port Adelaide Power",1863,3785,5655,7322,"Round 5","MCG",94,91
+"CD_M20220140508",2022,5,"Essendon Bombers","Fremantle Dockers",1713,3651,5556,7281,"Round 5","Marvel Stadium",59,107
+"CD_M20220140509",2022,5,"Hawthorn Hawks","Geelong Cats",1921,3751,5707,7463,"Round 5","MCG",92,80
+"CD_M20220140601",2022,6,"GWS Giants","St Kilda Saints",1965,3859,5664,7534,"Round 6","Corroboree Group Oval Manuka",60,77
+"CD_M20220140602",2022,6,"Western Bulldogs","Adelaide Crows",1826,3397,5189,7046,"Round 6","Mars Stadium",62,63
+"CD_M20220140603",2022,6,"Port Adelaide Power","West Coast Eagles",1582,3573,5241,7338,"Round 6","Adelaide Oval",117,33
+"CD_M20220140604",2022,6,"Fremantle Dockers","Carlton Blues",1628,3566,5465,7351,"Round 6","Optus Stadium",97,62
+"CD_M20220140605",2022,6,"North Melbourne Kangaroos","Geelong Cats",1702,3470,5281,7266,"Round 6","Ninja Stadium",61,121
+"CD_M20220140606",2022,6,"Gold Coast Suns","Brisbane Lions",2060,4054,6020,7977,"Round 6","People First Stadium",80,132
+"CD_M20220140607",2022,6,"Richmond Tigers","Melbourne Demons",1906,3591,5381,7137,"Round 6","MCG",54,76
+"CD_M20220140608",2022,6,"Hawthorn Hawks","Sydney Swans",1873,3517,5195,7222,"Round 6","UTAS Stadium",68,109
+"CD_M20220140609",2022,6,"Essendon Bombers","Collingwood Magpies",1731,3434,5321,7284,"Round 6","MCG",82,93
+"CD_M20220140701",2022,7,"West Coast Eagles","Richmond Tigers",1832,3523,5359,7438,"Round 7","Optus Stadium",56,165
+"CD_M20220140702",2022,7,"Geelong Cats","Fremantle Dockers",1946,3581,5440,7259,"Round 7","GMHBA Stadium",66,69
+"CD_M20220140703",2022,7,"Adelaide Crows","GWS Giants",1821,3692,5734,7617,"Round 7","Adelaide Oval",54,113
+"CD_M20220140704",2022,7,"Melbourne Demons","Hawthorn Hawks",1815,3771,5677,7449,"Round 7","MCG",91,81
+"CD_M20220140705",2022,7,"St Kilda Saints","Port Adelaide Power",1622,3311,5064,6896,"Round 7","Cazalys Stadium",42,43
+"CD_M20220140706",2022,7,"Carlton Blues","North Melbourne Kangaroos",1948,3843,5877,7535,"Round 7","Marvel Stadium",114,64
+"CD_M20220140707",2022,7,"Collingwood Magpies","Gold Coast Suns",2009,3889,5765,7541,"Round 7","MCG",115,90
+"CD_M20220140708",2022,7,"Western Bulldogs","Essendon Bombers",1822,3526,5458,7215,"Round 7","Marvel Stadium",103,71
+"CD_M20220140709",2022,7,"Sydney Swans","Brisbane Lions",1938,3915,6166,8229,"Round 7","SCG",89,113
+"CD_M20220140801",2022,8,"Port Adelaide Power","Western Bulldogs",2155,3861,5704,7247,"Round 8","Adelaide Oval",86,69
+"CD_M20220140802",2022,8,"Fremantle Dockers","North Melbourne Kangaroos",1800,3659,5498,7332,"Round 8","Optus Stadium",102,24
+"CD_M20220140803",2022,8,"Richmond Tigers","Collingwood Magpies",1785,3577,5370,7210,"Round 8","MCG",113,86
+"CD_M20220140804",2022,8,"Sydney Swans","Gold Coast Suns",1826,3632,5485,7200,"Round 8","SCG",61,75
+"CD_M20220140805",2022,8,"GWS Giants","Geelong Cats",1889,3568,5265,6956,"Round 8","Corroboree Group Oval Manuka",35,88
+"CD_M20220140806",2022,8,"Essendon Bombers","Hawthorn Hawks",1931,3800,5425,7475,"Round 8","Marvel Stadium",108,81
+"CD_M20220140807",2022,8,"Brisbane Lions","West Coast Eagles",1801,3362,5104,6977,"Round 8","Gabba",105,30
+"CD_M20220140808",2022,8,"Melbourne Demons","St Kilda Saints",1725,3611,5168,6953,"Round 8","MCG",93,55
+"CD_M20220140809",2022,8,"Carlton Blues","Adelaide Crows",1674,3735,5644,7336,"Round 8","Marvel Stadium",116,68
+"CD_M20220140901",2022,9,"Collingwood Magpies","Western Bulldogs",1895,3577,5499,7331,"Round 9","Marvel Stadium",51,99
+"CD_M20220140902",2022,9,"Hawthorn Hawks","Richmond Tigers",1881,3933,5826,7823,"Round 9","MCG",94,117
+"CD_M20220140903",2022,9,"North Melbourne Kangaroos","Port Adelaide Power",1863,3557,5270,7199,"Round 9","Ninja Stadium",46,115
+"CD_M20220140904",2022,9,"St Kilda Saints","Geelong Cats",1791,3607,5631,7336,"Round 9","Marvel Stadium",90,80
+"CD_M20220140905",2022,9,"Sydney Swans","Essendon Bombers",1792,3685,5451,7221,"Round 9","SCG",105,47
+"CD_M20220140906",2022,9,"Adelaide Crows","Brisbane Lions",1972,3863,5809,7737,"Round 9","Adelaide Oval",66,102
+"CD_M20220140907",2022,9,"Gold Coast Suns","Fremantle Dockers",1663,3283,5038,7065,"Round 9","People First Stadium",69,33
+"CD_M20220140908",2022,9,"GWS Giants","Carlton Blues",2150,4086,5907,7648,"Round 9","ENGIE Stadium",75,105
+"CD_M20220140909",2022,9,"West Coast Eagles","Melbourne Demons",1790,3367,5101,7120,"Round 9","Optus Stadium",38,112
+"CD_M20220141001",2022,10,"Adelaide Crows","St Kilda Saints",1694,3414,5222,7173,"Round 10","Adelaide Oval",69,90
+"CD_M20220141002",2022,10,"Carlton Blues","Sydney Swans",1765,3973,5826,7453,"Round 10","Marvel Stadium",102,87
+"CD_M20220141003",2022,10,"Fremantle Dockers","Collingwood Magpies",1862,3627,5312,7282,"Round 10","Optus Stadium",44,80
+"CD_M20220141004",2022,10,"Geelong Cats","Port Adelaide Power",1940,3674,5496,7205,"Round 10","GMHBA Stadium",82,47
+"CD_M20220141005",2022,10,"GWS Giants","West Coast Eagles",2117,3956,6042,7929,"Round 10","ENGIE Stadium",138,86
+"CD_M20220141006",2022,10,"Hawthorn Hawks","Brisbane Lions",2128,4111,6006,8184,"Round 10","UTAS Stadium",117,112
+"CD_M20220141007",2022,10,"North Melbourne Kangaroos","Melbourne Demons",1933,3912,5687,7657,"Round 10","Marvel Stadium",53,100
+"CD_M20220141008",2022,10,"Richmond Tigers","Essendon Bombers",1727,3460,5437,7243,"Round 10","MCG",80,48
+"CD_M20220141009",2022,10,"Western Bulldogs","Gold Coast Suns",1816,3834,5858,7794,"Round 10","Mars Stadium",106,87
+"CD_M20220141101",2022,11,"Brisbane Lions","GWS Giants",2167,3940,5905,7751,"Round 11","Gabba",110,96
+"CD_M20220141102",2022,11,"Collingwood Magpies","Carlton Blues",1803,3489,5197,7155,"Round 11","MCG",79,75
+"CD_M20220141103",2022,11,"Geelong Cats","Adelaide Crows",1790,3804,5723,7570,"Round 11","GMHBA Stadium",97,55
+"CD_M20220141104",2022,11,"Gold Coast Suns","Hawthorn Hawks",1663,3562,5419,7263,"Round 11","TIO Stadium",121,54
+"CD_M20220141105",2022,11,"Melbourne Demons","Fremantle Dockers",1743,3432,5438,7228,"Round 11","MCG",56,94
+"CD_M20220141106",2022,11,"Port Adelaide Power","Essendon Bombers",1683,3461,5275,6884,"Round 11","Adelaide Oval",66,50
+"CD_M20220141107",2022,11,"St Kilda Saints","North Melbourne Kangaroos",1862,3417,5204,7225,"Round 11","Marvel Stadium",103,50
+"CD_M20220141108",2022,11,"Sydney Swans","Richmond Tigers",1981,3922,5800,8110,"Round 11","SCG",106,100
+"CD_M20220141109",2022,11,"West Coast Eagles","Western Bulldogs",1910,3737,5676,7700,"Round 11","Optus Stadium",60,161
+"CD_M20220141201",2022,12,"Adelaide Crows","West Coast Eagles",1755,3590,5275,7283,"Round 12","Adelaide Oval",88,57
+"CD_M20220141202",2022,12,"Fremantle Dockers","Brisbane Lions",1771,3517,5578,7746,"Round 12","Optus Stadium",99,85
+"CD_M20220141203",2022,12,"Gold Coast Suns","North Melbourne Kangaroos",1854,3900,5858,7990,"Round 12","TIO Stadium",109,47
+"CD_M20220141204",2022,12,"Hawthorn Hawks","Collingwood Magpies",1835,3604,5422,7155,"Round 12","MCG",68,72
+"CD_M20220141205",2022,12,"Melbourne Demons","Sydney Swans",1832,3648,5216,6912,"Round 12","MCG",61,73
+"CD_M20220141206",2022,12,"Western Bulldogs","Geelong Cats",1901,3698,5407,7344,"Round 12","Marvel Stadium",70,83
+"CD_M20220141301",2022,13,"Brisbane Lions","St Kilda Saints",1709,3460,5377,7228,"Round 13","Gabba",78,57
+"CD_M20220141302",2022,13,"Collingwood Magpies","Melbourne Demons",1716,3471,5116,6935,"Round 13","MCG",82,56
+"CD_M20220141303",2022,13,"Essendon Bombers","Carlton Blues",1770,3711,5458,6942,"Round 13","MCG",54,80
+"CD_M20220141304",2022,13,"Fremantle Dockers","Hawthorn Hawks",1839,3605,5579,7273,"Round 13","Optus Stadium",95,82
+"CD_M20220141305",2022,13,"North Melbourne Kangaroos","GWS Giants",1664,3662,5453,7284,"Round 13","Marvel Stadium",53,102
+"CD_M20220141306",2022,13,"Richmond Tigers","Port Adelaide Power",1784,3567,5260,7043,"Round 13","MCG",77,65
+"CD_M20220141401",2022,14,"Gold Coast Suns","Adelaide Crows",1748,3677,5968,8099,"Round 14","People First Stadium",116,73
+"CD_M20220141402",2022,14,"GWS Giants","Western Bulldogs",2041,3995,5873,7877,"Round 14","ENGIE Stadium",105,125
+"CD_M20220141403",2022,14,"Port Adelaide Power","Sydney Swans",1762,3570,5461,7049,"Round 14","Adelaide Oval",82,59
+"CD_M20220141404",2022,14,"Richmond Tigers","Carlton Blues",1709,3587,5231,7164,"Round 14","MCG",81,66
+"CD_M20220141405",2022,14,"St Kilda Saints","Essendon Bombers",1819,3434,5422,7168,"Round 14","Marvel Stadium",72,107
+"CD_M20220141406",2022,14,"West Coast Eagles","Geelong Cats",1823,3793,5637,7250,"Round 14","Optus Stadium",63,81
+"CD_M20220141501",2022,15,"Carlton Blues","Fremantle Dockers",1810,3629,5381,7207,"Round 15","Marvel Stadium",81,50
+"CD_M20220141502",2022,15,"Collingwood Magpies","GWS Giants",1689,3327,5112,7065,"Round 15","MCG",88,77
+"CD_M20220141503",2022,15,"Geelong Cats","Richmond Tigers",1802,3585,5434,7264,"Round 15","MCG",89,86
+"CD_M20220141504",2022,15,"Melbourne Demons","Brisbane Lions",1778,3803,5662,7529,"Round 15","MCG",117,53
+"CD_M20220141505",2022,15,"North Melbourne Kangaroos","Adelaide Crows",1912,3595,5530,7418,"Round 15","Ninja Stadium",58,115
+"CD_M20220141506",2022,15,"Port Adelaide Power","Gold Coast Suns",1941,3901,5901,7632,"Round 15","Adelaide Oval",93,91
+"CD_M20220141507",2022,15,"Sydney Swans","St Kilda Saints",1701,3365,5206,6948,"Round 15","SCG",83,32
+"CD_M20220141508",2022,15,"West Coast Eagles","Essendon Bombers",1766,3710,5489,7406,"Round 15","Optus Stadium",107,97
+"CD_M20220141509",2022,15,"Western Bulldogs","Hawthorn Hawks",1770,3565,5415,7505,"Round 15","Marvel Stadium",125,83
+"CD_M20220141601",2022,16,"Adelaide Crows","Melbourne Demons",1846,3647,5463,7275,"Round 16","Adelaide Oval",65,94
+"CD_M20220141602",2022,16,"Brisbane Lions","Western Bulldogs",1736,3748,5678,7538,"Round 16","Gabba",108,67
+"CD_M20220141603",2022,16,"Carlton Blues","St Kilda Saints",1724,3551,5315,7516,"Round 16","Marvel Stadium",78,93
+"CD_M20220141604",2022,16,"Essendon Bombers","Sydney Swans",1783,3582,5205,7209,"Round 16","MCG",95,86
+"CD_M20220141605",2022,16,"Fremantle Dockers","Port Adelaide Power",1959,3914,5780,7654,"Round 16","Optus Stadium",99,91
+"CD_M20220141606",2022,16,"Geelong Cats","North Melbourne Kangaroos",1879,3745,5539,7374,"Round 16","GMHBA Stadium",144,32
+"CD_M20220141607",2022,16,"Gold Coast Suns","Collingwood Magpies",1959,3733,5210,7136,"Round 16","People First Stadium",62,67
+"CD_M20220141608",2022,16,"GWS Giants","Hawthorn Hawks",1990,3860,5744,7448,"Round 16","ENGIE Stadium",72,50
+"CD_M20220141609",2022,16,"Richmond Tigers","West Coast Eagles",1796,3712,5701,7532,"Round 16","MCG",128,93
+"CD_M20220141701",2022,17,"Brisbane Lions","Essendon Bombers",1620,3408,5488,7296,"Round 17","Gabba",90,100
+"CD_M20220141702",2022,17,"Collingwood Magpies","North Melbourne Kangaroos",1945,3553,5368,7359,"Round 17","MCG",88,81
+"CD_M20220141703",2022,17,"Geelong Cats","Melbourne Demons",1824,3652,5569,7523,"Round 17","GMHBA Stadium",91,63
+"CD_M20220141704",2022,17,"Gold Coast Suns","Richmond Tigers",1892,3680,5606,7364,"Round 17","People First Stadium",94,92
+"CD_M20220141705",2022,17,"Hawthorn Hawks","Adelaide Crows",1874,3769,5357,7291,"Round 17","Marvel Stadium",86,54
+"CD_M20220141706",2022,17,"Port Adelaide Power","GWS Giants",1821,3547,5415,7081,"Round 17","Adelaide Oval",84,29
+"CD_M20220141707",2022,17,"St Kilda Saints","Fremantle Dockers",1753,3448,5408,7158,"Round 17","Marvel Stadium",70,111
+"CD_M20220141708",2022,17,"Sydney Swans","Western Bulldogs",2028,3824,5959,7671,"Round 17","SCG",120,67
+"CD_M20220141709",2022,17,"West Coast Eagles","Carlton Blues",1704,3824,5554,7376,"Round 17","Optus Stadium",53,116
+"CD_M20220141801",2022,18,"Adelaide Crows","Collingwood Magpies",1955,3776,5581,7754,"Round 18","Adelaide Oval",86,91
+"CD_M20220141802",2022,18,"Carlton Blues","Geelong Cats",1842,3655,5408,7121,"Round 18","MCG",55,85
+"CD_M20220141803",2022,18,"Essendon Bombers","Gold Coast Suns",1824,3662,5365,7214,"Round 18","Marvel Stadium",103,55
+"CD_M20220141804",2022,18,"Fremantle Dockers","Sydney Swans",1783,3617,5371,7259,"Round 18","Optus Stadium",65,82
+"CD_M20220141805",2022,18,"GWS Giants","Brisbane Lions",1837,3685,5437,7352,"Round 18","Corroboree Group Oval Manuka",59,99
+"CD_M20220141806",2022,18,"Hawthorn Hawks","West Coast Eagles",1834,3826,5680,7520,"Round 18","MCG",102,77
+"CD_M20220141807",2022,18,"Melbourne Demons","Port Adelaide Power",1600,3573,5376,7160,"Round 18","TIO Traeger Park",83,69
+"CD_M20220141808",2022,18,"North Melbourne Kangaroos","Richmond Tigers",1777,3638,5695,7501,"Round 18","Marvel Stadium",92,88
+"CD_M20220141809",2022,18,"Western Bulldogs","St Kilda Saints",1625,3394,5194,6881,"Round 18","Marvel Stadium",84,56
+"CD_M20220141901",2022,19,"Brisbane Lions","Gold Coast Suns",1886,3837,5845,7809,"Round 19","Gabba",110,93
+"CD_M20220141902",2022,19,"Carlton Blues","GWS Giants",1848,3755,5647,7364,"Round 19","Marvel Stadium",90,54
+"CD_M20220141903",2022,19,"Collingwood Magpies","Essendon Bombers",1793,3624,5380,7002,"Round 19","MCG",80,76
+"CD_M20220141904",2022,19,"North Melbourne Kangaroos","Hawthorn Hawks",1935,3585,5429,7549,"Round 19","Ninja Stadium",75,121
+"CD_M20220141905",2022,19,"Port Adelaide Power","Geelong Cats",1857,3707,5703,7474,"Round 19","Adelaide Oval",94,106
+"CD_M20220141906",2022,19,"Richmond Tigers","Fremantle Dockers",1823,3533,5045,6760,"Round 19","Marvel Stadium",52,52
+"CD_M20220141907",2022,19,"Sydney Swans","Adelaide Crows",2148,4177,6185,8161,"Round 19","SCG",118,85
+"CD_M20220141908",2022,19,"West Coast Eagles","St Kilda Saints",1748,3746,5436,7262,"Round 19","Optus Stadium",62,90
+"CD_M20220141909",2022,19,"Western Bulldogs","Melbourne Demons",2061,4018,5838,7705,"Round 19","Marvel Stadium",110,100
+"CD_M20220142001",2022,20,"Adelaide Crows","Carlton Blues",1927,3767,5556,7364,"Round 20","Adelaide Oval",84,55
+"CD_M20220142002",2022,20,"Collingwood Magpies","Port Adelaide Power",1994,3714,5572,7346,"Round 20","MCG",88,82
+"CD_M20220142003",2022,20,"Essendon Bombers","North Melbourne Kangaroos",2045,3936,5719,7555,"Round 20","Marvel Stadium",114,66
+"CD_M20220142004",2022,20,"Fremantle Dockers","Melbourne Demons",1955,3657,5590,7421,"Round 20","Optus Stadium",39,85
+"CD_M20220142005",2022,20,"Geelong Cats","Western Bulldogs",1695,3459,5315,6995,"Round 20","GMHBA Stadium",94,66
+"CD_M20220142006",2022,20,"Gold Coast Suns","West Coast Eagles",1739,3686,5718,7743,"Round 20","People First Stadium",107,104
+"CD_M20220142007",2022,20,"Richmond Tigers","Brisbane Lions",1932,3807,5820,7622,"Round 20","MCG",104,97
+"CD_M20220142008",2022,20,"St Kilda Saints","Hawthorn Hawks",1657,3482,5283,7021,"Round 20","Marvel Stadium",75,63
+"CD_M20220142009",2022,20,"Sydney Swans","GWS Giants",2087,3693,5598,7289,"Round 20","SCG",112,39
+"CD_M20220142101",2022,21,"Brisbane Lions","Carlton Blues",1838,3806,5545,7727,"Round 21","Gabba",114,81
+"CD_M20220142102",2022,21,"Geelong Cats","St Kilda Saints",1865,3626,5379,7215,"Round 21","GMHBA Stadium",110,65
+"CD_M20220142103",2022,21,"GWS Giants","Essendon Bombers",1860,3787,5611,7283,"Round 21","ENGIE Stadium",96,69
+"CD_M20220142104",2022,21,"Hawthorn Hawks","Gold Coast Suns",1778,3678,5545,7226,"Round 21","UTAS Stadium",70,63
+"CD_M20220142105",2022,21,"Melbourne Demons","Collingwood Magpies",2101,3980,5782,7846,"Round 21","MCG",89,96
+"CD_M20220142106",2022,21,"North Melbourne Kangaroos","Sydney Swans",1809,3815,5693,7734,"Round 21","Marvel Stadium",88,126
+"CD_M20220142107",2022,21,"Port Adelaide Power","Richmond Tigers",1814,3827,5936,7863,"Round 21","Adelaide Oval",71,109
+"CD_M20220142108",2022,21,"West Coast Eagles","Adelaide Crows",1939,4049,5891,7832,"Round 21","Optus Stadium",86,102
+"CD_M20220142109",2022,21,"Western Bulldogs","Fremantle Dockers",1824,3612,5539,7158,"Round 21","Marvel Stadium",78,95
+"CD_M20220142201",2022,22,"Adelaide Crows","North Melbourne Kangaroos",1880,3825,5615,7427,"Round 22","Adelaide Oval",103,74
+"CD_M20220142202",2022,22,"Essendon Bombers","Port Adelaide Power",1814,3550,5244,7199,"Round 22","Marvel Stadium",62,146
+"CD_M20220142203",2022,22,"Fremantle Dockers","West Coast Eagles",2037,3866,5764,7502,"Round 22","Optus Stadium",71,47
+"CD_M20220142204",2022,22,"Gold Coast Suns","Geelong Cats",2080,3910,5817,7485,"Round 22","People First Stadium",59,119
+"CD_M20220142205",2022,22,"Melbourne Demons","Carlton Blues",1654,3555,5558,7723,"Round 22","MCG",79,74
+"CD_M20220142206",2022,22,"Richmond Tigers","Hawthorn Hawks",1821,3582,5534,7400,"Round 22","MCG",128,67
+"CD_M20220142207",2022,22,"St Kilda Saints","Brisbane Lions",1921,3692,5692,7454,"Round 22","Marvel Stadium",66,81
+"CD_M20220142208",2022,22,"Sydney Swans","Collingwood Magpies",1963,3756,5732,7459,"Round 22","SCG",77,50
+"CD_M20220142209",2022,22,"Western Bulldogs","GWS Giants",1667,3285,5385,7036,"Round 22","Marvel Stadium",62,57
+"CD_M20220142301",2022,23,"Brisbane Lions","Melbourne Demons",1919,3947,5897,7603,"Round 23","Gabba",57,115
+"CD_M20220142302",2022,23,"Carlton Blues","Collingwood Magpies",1772,3623,5832,7635,"Round 23","MCG",74,75
+"CD_M20220142303",2022,23,"Essendon Bombers","Richmond Tigers",1839,3701,5595,7439,"Round 23","MCG",75,141
+"CD_M20220142304",2022,23,"Geelong Cats","West Coast Eagles",2035,3894,5568,7353,"Round 23","GMHBA Stadium",131,46
+"CD_M20220142305",2022,23,"GWS Giants","Fremantle Dockers",1784,3795,5739,7717,"Round 23","Corroboree Group Oval Manuka",69,89
+"CD_M20220142306",2022,23,"Hawthorn Hawks","Western Bulldogs",1699,3722,5342,7077,"Round 23","UTAS Stadium",64,87
+"CD_M20220142307",2022,23,"North Melbourne Kangaroos","Gold Coast Suns",1805,3534,5477,7261,"Round 23","Marvel Stadium",47,114
+"CD_M20220142308",2022,23,"Port Adelaide Power","Adelaide Crows",1941,3851,5690,7710,"Round 23","Adelaide Oval",111,55
+"CD_M20220142309",2022,23,"St Kilda Saints","Sydney Swans",1856,3661,5259,7277,"Round 23","Marvel Stadium",74,88
+"CD_M20220142401",2022,24,"Brisbane Lions","Richmond Tigers",2034,4132,6290,8187,"Finals Week 1","Gabba",106,104
+"CD_M20220142402",2022,24,"Melbourne Demons","Sydney Swans",1826,3593,5722,7513,"Finals Week 1","MCG",69,91
+"CD_M20220142403",2022,24,"Geelong Cats","Collingwood Magpies",1856,3629,5676,7549,"Finals Week 1","MCG",78,72
+"CD_M20220142404",2022,24,"Fremantle Dockers","Western Bulldogs",1974,3846,5608,7444,"Finals Week 1","Optus Stadium",73,60
+"CD_M20220142501",2022,25,"Melbourne Demons","Brisbane Lions",1878,3605,5660,7670,"Semi Finals","MCG",79,92
+"CD_M20220142502",2022,25,"Collingwood Magpies","Fremantle Dockers",1711,3437,5155,7103,"Semi Finals","MCG",79,59
+"CD_M20220142601",2022,26,"Geelong Cats","Brisbane Lions",1927,3604,5598,7450,"Preliminary Finals","MCG",120,49
+"CD_M20220142602",2022,26,"Sydney Swans","Collingwood Magpies",2092,4161,6038,7995,"Preliminary Finals","SCG",95,94
+"CD_M20220142701",2022,27,"Geelong Cats","Sydney Swans",1948,3747,5468,7289,"Grand Final","MCG",133,52
+"CD_M20230140101",2023,1,"Richmond Tigers","Carlton Blues",1685,3367,5368,7175,"Round 1","MCG",58,58
+"CD_M20230140102",2023,1,"Geelong Cats","Collingwood Magpies",2070,4143,6531,8529,"Round 1","MCG",103,125
+"CD_M20230140103",2023,1,"North Melbourne Kangaroos","West Coast Eagles",1948,3774,5716,7595,"Round 1","Marvel Stadium",87,82
+"CD_M20230140104",2023,1,"Port Adelaide Power","Brisbane Lions",1954,4059,6101,7966,"Round 1","Adelaide Oval",126,72
+"CD_M20230140105",2023,1,"Melbourne Demons","Western Bulldogs",1755,3836,5729,7413,"Round 1","MCG",115,65
+"CD_M20230140106",2023,1,"Gold Coast Suns","Sydney Swans",1815,3659,5678,7573,"Round 1","People First Stadium",61,110
+"CD_M20230140107",2023,1,"GWS Giants","Adelaide Crows",1964,3861,5972,7991,"Round 1","ENGIE Stadium",106,90
+"CD_M20230140108",2023,1,"Hawthorn Hawks","Essendon Bombers",1853,3616,5308,7199,"Round 1","MCG",65,124
+"CD_M20230140109",2023,1,"St Kilda Saints","Fremantle Dockers",1706,3527,5379,7076,"Round 1","Marvel Stadium",67,52
+"CD_M20230140201",2023,2,"Carlton Blues","Geelong Cats",1785,3624,5589,7342,"Round 2","MCG",90,82
+"CD_M20230140202",2023,2,"Brisbane Lions","Melbourne Demons",1975,3944,5919,10102,"Round 2","Gabba",93,82
+"CD_M20230140203",2023,2,"Collingwood Magpies","Port Adelaide Power",2033,3835,5581,7377,"Round 2","MCG",135,64
+"CD_M20230140204",2023,2,"Adelaide Crows","Richmond Tigers",1868,3789,5682,7677,"Round 2","Adelaide Oval",76,108
+"CD_M20230140205",2023,2,"Western Bulldogs","St Kilda Saints",1723,3470,5328,7016,"Round 2","Marvel Stadium",41,92
+"CD_M20230140206",2023,2,"Fremantle Dockers","North Melbourne Kangaroos",1924,3520,5372,7334,"Round 2","Optus Stadium",72,73
+"CD_M20230140207",2023,2,"Sydney Swans","Hawthorn Hawks",1728,3419,5205,7084,"Round 2","SCG",118,37
+"CD_M20230140208",2023,2,"Essendon Bombers","Gold Coast Suns",1822,3779,5720,7609,"Round 2","Marvel Stadium",108,80
+"CD_M20230140209",2023,2,"West Coast Eagles","GWS Giants",1944,4012,5824,7590,"Round 2","Optus Stadium",100,81
+"CD_M20230140301",2023,3,"Western Bulldogs","Brisbane Lions",1609,3484,5277,7098,"Round 3","Marvel Stadium",67,53
+"CD_M20230140302",2023,3,"Collingwood Magpies","Richmond Tigers",1913,3568,5568,7351,"Round 3","MCG",63,49
+"CD_M20230140303",2023,3,"Hawthorn Hawks","North Melbourne Kangaroos",1648,3504,5129,6861,"Round 3","UTAS Stadium",80,61
+"CD_M20230140304",2023,3,"GWS Giants","Carlton Blues",2082,3915,5512,7386,"Round 3","ENGIE Stadium",64,74
+"CD_M20230140305",2023,3,"St Kilda Saints","Essendon Bombers",1699,3584,5299,7468,"Round 3","MCG",92,74
+"CD_M20230140306",2023,3,"Port Adelaide Power","Adelaide Crows",2035,3933,5792,7874,"Round 3","Adelaide Oval",86,117
+"CD_M20230140307",2023,3,"Gold Coast Suns","Geelong Cats",1666,3235,5164,6959,"Round 3","People First Stadium",73,54
+"CD_M20230140308",2023,3,"Melbourne Demons","Sydney Swans",1836,3642,5522,7421,"Round 3","MCG",134,84
+"CD_M20230140309",2023,3,"Fremantle Dockers","West Coast Eagles",2067,3962,6030,7864,"Round 3","Optus Stadium",108,67
+"CD_M20230140401",2023,4,"Brisbane Lions","Collingwood Magpies",1923,3877,5871,7701,"Round 4","Gabba",116,83
+"CD_M20230140402",2023,4,"North Melbourne Kangaroos","Carlton Blues",1760,3621,5560,7587,"Round 4","Marvel Stadium",84,107
+"CD_M20230140403",2023,4,"Adelaide Crows","Fremantle Dockers",2051,3853,5512,7535,"Round 4","Adelaide Oval",111,72
+"CD_M20230140404",2023,4,"Richmond Tigers","Western Bulldogs",1893,3740,5335,7250,"Round 4","MCG",84,89
+"CD_M20230140405",2023,4,"St Kilda Saints","Gold Coast Suns",1841,3681,5585,7551,"Round 4","Marvel Stadium",113,60
+"CD_M20230140406",2023,4,"Sydney Swans","Port Adelaide Power",1755,3820,5694,7553,"Round 4","SCG",64,66
+"CD_M20230140407",2023,4,"Essendon Bombers","GWS Giants",1889,3574,5447,7229,"Round 4","Marvel Stadium",88,75
+"CD_M20230140408",2023,4,"West Coast Eagles","Melbourne Demons",1943,3869,5901,7738,"Round 4","Optus Stadium",63,126
+"CD_M20230140409",2023,4,"Geelong Cats","Hawthorn Hawks",1748,3543,5590,7435,"Round 4","MCG",127,45
+"CD_M20230140501",2023,5,"Adelaide Crows","Carlton Blues",2261,4176,6053,7870,"Round 5","Adelaide Oval",118,62
+"CD_M20230140502",2023,5,"Fremantle Dockers","Gold Coast Suns",1819,3752,5707,7520,"Round 5","Norwood Oval",100,90
+"CD_M20230140503",2023,5,"Richmond Tigers","Sydney Swans",1801,3531,5720,7847,"Round 5","Adelaide Oval",78,122
+"CD_M20230140504",2023,5,"Brisbane Lions","North Melbourne Kangaroos",1989,3749,5619,7476,"Round 5","Adelaide Hills",152,77
+"CD_M20230140505",2023,5,"Essendon Bombers","Melbourne Demons",1899,3961,5574,7680,"Round 5","Adelaide Oval",104,77
+"CD_M20230140506",2023,5,"Port Adelaide Power","Western Bulldogs",1714,3461,5333,7171,"Round 5","Adelaide Oval",70,56
+"CD_M20230140507",2023,5,"Geelong Cats","West Coast Eagles",1849,4020,6070,7947,"Round 5","Adelaide Oval",136,89
+"CD_M20230140508",2023,5,"GWS Giants","Hawthorn Hawks",1681,3449,5319,7266,"Round 5","Norwood Oval",77,75
+"CD_M20230140509",2023,5,"Collingwood Magpies","St Kilda Saints",1620,3332,5147,7074,"Round 5","Adelaide Oval",70,64
+"CD_M20230140601",2023,6,"Fremantle Dockers","Western Bulldogs",1865,3750,5727,7711,"Round 6","Optus Stadium",69,118
+"CD_M20230140602",2023,6,"Port Adelaide Power","West Coast Eagles",1761,3823,6021,7719,"Round 6","Adelaide Oval",109,69
+"CD_M20230140603",2023,6,"GWS Giants","Brisbane Lions",1987,3917,5878,7711,"Round 6","Corroboree Group Oval Manuka",87,108
+"CD_M20230140604",2023,6,"Geelong Cats","Sydney Swans",1797,3684,5522,7099,"Round 6","GMHBA Stadium",130,37
+"CD_M20230140605",2023,6,"Hawthorn Hawks","Adelaide Crows",1797,3703,5628,7461,"Round 6","UTAS Stadium",76,79
+"CD_M20230140606",2023,6,"Carlton Blues","St Kilda Saints",1903,3630,5441,7133,"Round 6","Marvel Stadium",60,82
+"CD_M20230140607",2023,6,"Gold Coast Suns","North Melbourne Kangaroos",1692,3421,5228,7221,"Round 6","People First Stadium",97,54
+"CD_M20230140608",2023,6,"Melbourne Demons","Richmond Tigers",1821,3588,5402,7258,"Round 6","MCG",96,78
+"CD_M20230140609",2023,6,"Collingwood Magpies","Essendon Bombers",1680,3549,5372,7422,"Round 6","MCG",90,77
+"CD_M20230140701",2023,7,"St Kilda Saints","Port Adelaide Power",1887,3620,5411,7138,"Round 7","Marvel Stadium",76,83
+"CD_M20230140702",2023,7,"Brisbane Lions","Fremantle Dockers",1762,3697,5676,7523,"Round 7","Gabba",115,67
+"CD_M20230140703",2023,7,"Sydney Swans","GWS Giants",1931,3931,5849,7839,"Round 7","SCG",106,107
+"CD_M20230140704",2023,7,"Western Bulldogs","Hawthorn Hawks",1782,3593,5454,7255,"Round 7","Marvel Stadium",94,65
+"CD_M20230140705",2023,7,"Melbourne Demons","North Melbourne Kangaroos",2446,4302,6038,7846,"Round 7","MCG",139,49
+"CD_M20230140706",2023,7,"West Coast Eagles","Carlton Blues",1880,3651,5407,7579,"Round 7","Optus Stadium",44,152
+"CD_M20230140707",2023,7,"Essendon Bombers","Geelong Cats",1987,4078,5878,7933,"Round 7","MCG",104,132
+"CD_M20230140708",2023,7,"Richmond Tigers","Gold Coast Suns",1642,3314,5355,7031,"Round 7","Marvel Stadium",48,72
+"CD_M20230140709",2023,7,"Adelaide Crows","Collingwood Magpies",1698,3491,5449,7412,"Round 7","Adelaide Oval",58,59
+"CD_M20230140801",2023,8,"Carlton Blues","Brisbane Lions",2029,3850,5671,7559,"Round 8","Marvel Stadium",74,100
+"CD_M20230140802",2023,8,"Richmond Tigers","West Coast Eagles",1796,3841,5898,7694,"Round 8","MCG",104,58
+"CD_M20230140803",2023,8,"Geelong Cats","Adelaide Crows",1836,3809,5574,7547,"Round 8","GMHBA Stadium",98,72
+"CD_M20230140804",2023,8,"Gold Coast Suns","Melbourne Demons",2013,3991,5931,8036,"Round 8","People First Stadium",85,90
+"CD_M20230140805",2023,8,"GWS Giants","Western Bulldogs",1765,3593,5416,7254,"Round 8","Corroboree Group Oval Manuka",71,86
+"CD_M20230140806",2023,8,"Fremantle Dockers","Hawthorn Hawks",1920,3785,5611,7308,"Round 8","Optus Stadium",117,48
+"CD_M20230140807",2023,8,"Port Adelaide Power","Essendon Bombers",1882,3735,5508,7382,"Round 8","Adelaide Oval",92,87
+"CD_M20230140808",2023,8,"Collingwood Magpies","Sydney Swans",1844,3715,5305,7309,"Round 8","MCG",77,48
+"CD_M20230140809",2023,8,"North Melbourne Kangaroos","St Kilda Saints",1528,3109,4899,6553,"Round 8","Marvel Stadium",34,64
+"CD_M20230140901",2023,9,"Richmond Tigers","Geelong Cats",1883,3643,5400,7407,"Round 9","MCG",102,78
+"CD_M20230140902",2023,9,"West Coast Eagles","Gold Coast Suns",1773,3737,5504,7474,"Round 9","Optus Stadium",43,113
+"CD_M20230140903",2023,9,"Sydney Swans","Fremantle Dockers",1777,3710,5783,7706,"Round 9","SCG",86,103
+"CD_M20230140904",2023,9,"North Melbourne Kangaroos","Port Adelaide Power",1891,4003,5853,7688,"Round 9","Ninja Stadium",65,135
+"CD_M20230140905",2023,9,"Hawthorn Hawks","Melbourne Demons",1859,3584,5480,7235,"Round 9","MCG",49,103
+"CD_M20230140906",2023,9,"Brisbane Lions","Essendon Bombers",1780,3535,5351,7254,"Round 9","Gabba",87,45
+"CD_M20230140907",2023,9,"Carlton Blues","Western Bulldogs",1708,3556,5486,7457,"Round 9","Marvel Stadium",59,79
+"CD_M20230140908",2023,9,"Adelaide Crows","St Kilda Saints",1939,3876,5833,7695,"Round 9","Adelaide Oval",121,69
+"CD_M20230140909",2023,9,"Collingwood Magpies","GWS Giants",1862,3584,5483,7253,"Round 9","MCG",120,55
+"CD_M20230141001",2023,10,"Port Adelaide Power","Melbourne Demons",1757,3530,5558,7439,"Round 10","Adelaide Oval",80,76
+"CD_M20230141002",2023,10,"North Melbourne Kangaroos","Sydney Swans",1747,3562,5756,7693,"Round 10","Marvel Stadium",90,93
+"CD_M20230141003",2023,10,"Western Bulldogs","Adelaide Crows",2015,3752,5790,7540,"Round 10","Mars Stadium",85,40
+"CD_M20230141004",2023,10,"Fremantle Dockers","Geelong Cats",1890,3981,5988,7752,"Round 10","Optus Stadium",106,77
+"CD_M20230141005",2023,10,"Brisbane Lions","Gold Coast Suns",1919,3787,5737,7696,"Round 10","Gabba",107,64
+"CD_M20230141006",2023,10,"Essendon Bombers","Richmond Tigers",1857,3511,5121,6803,"Round 10","MCG",71,70
+"CD_M20230141007",2023,10,"Hawthorn Hawks","West Coast Eagles",1933,3918,5640,7658,"Round 10","UTAS Stadium",142,26
+"CD_M20230141008",2023,10,"Carlton Blues","Collingwood Magpies",1824,3718,5492,7154,"Round 10","MCG",57,85
+"CD_M20230141009",2023,10,"GWS Giants","St Kilda Saints",1832,4219,6010,7731,"Round 10","ENGIE Stadium",80,92
+"CD_M20230141101",2023,11,"Sydney Swans","Carlton Blues",1884,3610,5439,7072,"Round 11","SCG",77,51
+"CD_M20230141102",2023,11,"St Kilda Saints","Hawthorn Hawks",1757,3538,5449,7224,"Round 11","Marvel Stadium",78,88
+"CD_M20230141103",2023,11,"Melbourne Demons","Fremantle Dockers",1846,3518,5499,7330,"Round 11","MCG",72,79
+"CD_M20230141104",2023,11,"Geelong Cats","GWS Giants",1726,3551,5469,7329,"Round 11","GMHBA Stadium",74,81
+"CD_M20230141105",2023,11,"Gold Coast Suns","Western Bulldogs",1989,3805,5708,7620,"Round 11","TIO Stadium",84,77
+"CD_M20230141106",2023,11,"West Coast Eagles","Essendon Bombers",1793,3489,5061,6770,"Round 11","Optus Stadium",46,96
+"CD_M20230141107",2023,11,"Richmond Tigers","Port Adelaide Power",1872,3655,5527,7355,"Round 11","MCG",67,77
+"CD_M20230141108",2023,11,"Collingwood Magpies","North Melbourne Kangaroos",1611,3404,5358,7281,"Round 11","Marvel Stadium",105,70
+"CD_M20230141109",2023,11,"Adelaide Crows","Brisbane Lions",1938,4066,6057,8160,"Round 11","Adelaide Oval",95,78
+"CD_M20230141201",2023,12,"Melbourne Demons","Carlton Blues",1778,3474,5382,6894,"Round 12","MCG",61,44
+"CD_M20230141202",2023,12,"Port Adelaide Power","Hawthorn Hawks",2091,3997,6048,7966,"Round 12","Adelaide Oval",151,96
+"CD_M20230141203",2023,12,"West Coast Eagles","Collingwood Magpies",1860,3756,5738,7670,"Round 12","Optus Stadium",57,120
+"CD_M20230141204",2023,12,"Western Bulldogs","Geelong Cats",2056,3866,5623,7352,"Round 12","Marvel Stadium",75,97
+"CD_M20230141205",2023,12,"Gold Coast Suns","Adelaide Crows",2128,4020,6086,8080,"Round 12","TIO Stadium",112,87
+"CD_M20230141206",2023,12,"GWS Giants","Richmond Tigers",1928,3775,5574,7870,"Round 12","ENGIE Stadium",104,110
+"CD_M20230141207",2023,12,"Essendon Bombers","North Melbourne Kangaroos",1982,3617,5579,7608,"Round 12","Marvel Stadium",105,99
+"CD_M20230141301",2023,13,"Sydney Swans","St Kilda Saints",1535,3538,5461,7441,"Round 13","SCG",66,80
+"CD_M20230141302",2023,13,"Western Bulldogs","Port Adelaide Power",1920,3687,5422,7410,"Round 13","Marvel Stadium",85,107
+"CD_M20230141303",2023,13,"Hawthorn Hawks","Brisbane Lions",1767,3579,5404,7417,"Round 13","MCG",98,73
+"CD_M20230141304",2023,13,"Adelaide Crows","West Coast Eagles",2068,4076,6064,7971,"Round 13","Adelaide Oval",174,52
+"CD_M20230141305",2023,13,"Fremantle Dockers","Richmond Tigers",1901,3794,5947,7800,"Round 13","Optus Stadium",70,85
+"CD_M20230141306",2023,13,"North Melbourne Kangaroos","GWS Giants",1742,3527,5428,7236,"Round 13","Ninja Stadium",75,103
+"CD_M20230141307",2023,13,"Carlton Blues","Essendon Bombers",1696,3355,5262,6918,"Round 13","MCG",52,86
+"CD_M20230141308",2023,13,"Melbourne Demons","Collingwood Magpies",1748,3535,5334,7177,"Round 13","MCG",66,62
+"CD_M20230141401",2023,14,"Port Adelaide Power","Geelong Cats",1960,3670,5808,7504,"Round 14","Adelaide Oval",110,72
+"CD_M20230141402",2023,14,"Brisbane Lions","Sydney Swans",1953,3856,5815,7805,"Round 14","Gabba",97,81
+"CD_M20230141403",2023,14,"GWS Giants","Fremantle Dockers",1722,3607,5189,6991,"Round 14","ENGIE Stadium",106,36
+"CD_M20230141404",2023,14,"Richmond Tigers","St Kilda Saints",2045,3863,5789,7569,"Round 14","MCG",90,70
+"CD_M20230141405",2023,14,"Carlton Blues","Gold Coast Suns",1754,3637,5527,7518,"Round 14","MCG",120,61
+"CD_M20230141406",2023,14,"North Melbourne Kangaroos","Western Bulldogs",1742,3584,5508,7527,"Round 14","Marvel Stadium",84,105
+"CD_M20230141501",2023,15,"Geelong Cats","Melbourne Demons",2234,4078,5776,7784,"Round 15","GMHBA Stadium",78,63
+"CD_M20230141502",2023,15,"St Kilda Saints","Brisbane Lions",1588,3281,5165,6985,"Round 15","Marvel Stadium",56,84
+"CD_M20230141503",2023,15,"Sydney Swans","West Coast Eagles",1958,3979,6133,8031,"Round 15","SCG",205,34
+"CD_M20230141504",2023,15,"Fremantle Dockers","Essendon Bombers",1662,3637,5459,7159,"Round 15","Optus Stadium",93,61
+"CD_M20230141505",2023,15,"Collingwood Magpies","Adelaide Crows",1755,3621,5385,7421,"Round 15","MCG",82,80
+"CD_M20230141506",2023,15,"Gold Coast Suns","Hawthorn Hawks",1786,3592,5354,6995,"Round 15","People First Stadium",101,34
+"CD_M20230141601",2023,16,"Adelaide Crows","North Melbourne Kangaroos",2370,4460,6294,8070,"Round 16","Adelaide Oval",138,72
+"CD_M20230141602",2023,16,"Brisbane Lions","Richmond Tigers",1863,3750,5645,7566,"Round 16","Gabba",134,53
+"CD_M20230141603",2023,16,"Essendon Bombers","Port Adelaide Power",1699,3506,5228,7150,"Round 16","MCG",74,78
+"CD_M20230141604",2023,16,"Gold Coast Suns","Collingwood Magpies",1810,3684,5614,7271,"Round 16","People First Stadium",42,120
+"CD_M20230141605",2023,16,"Hawthorn Hawks","Carlton Blues",1822,3509,5425,7342,"Round 16","MCG",52,112
+"CD_M20230141606",2023,16,"Melbourne Demons","GWS Giants",1580,3366,5138,6809,"Round 16","TIO Traeger Park",45,47
+"CD_M20230141607",2023,16,"Sydney Swans","Geelong Cats",1680,3444,5118,6716,"Round 16","SCG",54,54
+"CD_M20230141608",2023,16,"West Coast Eagles","St Kilda Saints",1990,3841,5851,7475,"Round 16","Optus Stadium",77,85
+"CD_M20230141609",2023,16,"Western Bulldogs","Fremantle Dockers",1819,3738,5539,7581,"Round 16","Marvel Stadium",102,73
+"CD_M20230141701",2023,17,"Brisbane Lions","West Coast Eagles",2089,3756,5381,7149,"Round 17","Gabba",116,35
+"CD_M20230141702",2023,17,"Essendon Bombers","Adelaide Crows",2068,3946,5685,7715,"Round 17","Marvel Stadium",115,97
+"CD_M20230141703",2023,17,"Fremantle Dockers","Carlton Blues",1826,3683,5722,7399,"Round 17","Optus Stadium",45,98
+"CD_M20230141704",2023,17,"Geelong Cats","North Melbourne Kangaroos",2109,3851,5790,7696,"Round 17","GMHBA Stadium",125,63
+"CD_M20230141705",2023,17,"GWS Giants","Hawthorn Hawks",1863,3643,5338,7109,"Round 17","ENGIE Stadium",85,72
+"CD_M20230141706",2023,17,"Port Adelaide Power","Gold Coast Suns",1871,3627,5609,7516,"Round 17","Adelaide Oval",106,73
+"CD_M20230141707",2023,17,"Richmond Tigers","Sydney Swans",1812,3674,5542,7449,"Round 17","MCG",88,75
+"CD_M20230141708",2023,17,"St Kilda Saints","Melbourne Demons",2005,3580,5262,6942,"Round 17","Marvel Stadium",58,79
+"CD_M20230141709",2023,17,"Western Bulldogs","Collingwood Magpies",1741,3642,5387,7168,"Round 17","Marvel Stadium",77,89
+"CD_M20230141801",2023,18,"Adelaide Crows","GWS Giants",1936,3671,5481,7365,"Round 18","Adelaide Oval",57,71
+"CD_M20230141802",2023,18,"Carlton Blues","Port Adelaide Power",1770,3910,6041,7753,"Round 18","Marvel Stadium",122,72
+"CD_M20230141803",2023,18,"Collingwood Magpies","Fremantle Dockers",1938,3887,5985,7836,"Round 18","MCG",113,67
+"CD_M20230141804",2023,18,"Geelong Cats","Essendon Bombers",1871,3660,5458,7260,"Round 18","GMHBA Stadium",122,45
+"CD_M20230141805",2023,18,"Gold Coast Suns","St Kilda Saints",1642,3336,5066,6865,"Round 18","People First Stadium",77,51
+"CD_M20230141806",2023,18,"Melbourne Demons","Brisbane Lions",1943,3779,5872,7691,"Round 18","MCG",105,104
+"CD_M20230141807",2023,18,"North Melbourne Kangaroos","Hawthorn Hawks",1795,3607,5423,7127,"Round 18","Marvel Stadium",40,88
+"CD_M20230141808",2023,18,"Sydney Swans","Western Bulldogs",2056,3928,5729,7539,"Round 18","SCG",78,76
+"CD_M20230141809",2023,18,"West Coast Eagles","Richmond Tigers",1712,3540,5589,7591,"Round 18","Optus Stadium",60,98
+"CD_M20230141901",2023,19,"Brisbane Lions","Geelong Cats",1622,3422,5223,7156,"Round 19","Gabba",64,53
+"CD_M20230141902",2023,19,"Carlton Blues","West Coast Eagles",2065,4018,5810,7632,"Round 19","Marvel Stadium",140,69
+"CD_M20230141903",2023,19,"Essendon Bombers","Western Bulldogs",1681,3440,5089,6965,"Round 19","Marvel Stadium",49,90
+"CD_M20230141904",2023,19,"Fremantle Dockers","Sydney Swans",1905,3704,5559,7179,"Round 19","Optus Stadium",76,105
+"CD_M20230141905",2023,19,"GWS Giants","Gold Coast Suns",1814,3604,5414,7250,"Round 19","Corroboree Group Oval Manuka",103,63
+"CD_M20230141906",2023,19,"Melbourne Demons","Adelaide Crows",1732,3583,5505,7548,"Round 19","MCG",97,93
+"CD_M20230141907",2023,19,"Port Adelaide Power","Collingwood Magpies",1984,3795,5751,7888,"Round 19","Adelaide Oval",83,85
+"CD_M20230141908",2023,19,"Richmond Tigers","Hawthorn Hawks",1797,3767,5807,7631,"Round 19","MCG",96,95
+"CD_M20230141909",2023,19,"St Kilda Saints","North Melbourne Kangaroos",1844,3498,5286,7262,"Round 19","Marvel Stadium",69,61
+"CD_M20230142001",2023,20,"Adelaide Crows","Port Adelaide Power",1827,3810,5685,7565,"Round 20","Adelaide Oval",112,65
+"CD_M20230142002",2023,20,"Collingwood Magpies","Carlton Blues",1788,3493,5333,7346,"Round 20","MCG",76,93
+"CD_M20230142003",2023,20,"Essendon Bombers","Sydney Swans",2008,3923,5691,7464,"Round 20","Marvel Stadium",99,101
+"CD_M20230142004",2023,20,"Geelong Cats","Fremantle Dockers",1699,3605,5288,7039,"Round 20","GMHBA Stadium",64,71
+"CD_M20230142005",2023,20,"Gold Coast Suns","Brisbane Lions",1773,3662,5543,7525,"Round 20","People First Stadium",96,55
+"CD_M20230142006",2023,20,"Hawthorn Hawks","St Kilda Saints",2018,3683,5585,7424,"Round 20","Marvel Stadium",93,122
+"CD_M20230142007",2023,20,"Richmond Tigers","Melbourne Demons",1891,3913,6084,8073,"Round 20","MCG",98,130
+"CD_M20230142008",2023,20,"West Coast Eagles","North Melbourne Kangaroos",1753,3788,5645,7273,"Round 20","Optus Stadium",72,67
+"CD_M20230142009",2023,20,"Western Bulldogs","GWS Giants",1783,3853,5915,7851,"Round 20","Mars Stadium",73,78
+"CD_M20230142101",2023,21,"Adelaide Crows","Gold Coast Suns",1916,3913,5763,7774,"Round 21","Adelaide Oval",89,61
+"CD_M20230142102",2023,21,"Essendon Bombers","West Coast Eagles",1558,3416,5123,7068,"Round 21","Marvel Stadium",73,72
+"CD_M20230142103",2023,21,"Fremantle Dockers","Brisbane Lions",1680,3406,5493,7398,"Round 21","Optus Stadium",74,77
+"CD_M20230142104",2023,21,"Geelong Cats","Port Adelaide Power",2086,3753,5453,7275,"Round 21","GMHBA Stadium",97,85
+"CD_M20230142105",2023,21,"GWS Giants","Sydney Swans",1885,3816,5699,7840,"Round 21","ENGIE Stadium",85,96
+"CD_M20230142106",2023,21,"Hawthorn Hawks","Collingwood Magpies",1599,3487,5463,7307,"Round 21","MCG",105,73
+"CD_M20230142107",2023,21,"North Melbourne Kangaroos","Melbourne Demons",2102,4080,5905,7676,"Round 21","Ninja Stadium",71,103
+"CD_M20230142108",2023,21,"St Kilda Saints","Carlton Blues",1821,3526,5252,6920,"Round 21","Marvel Stadium",54,73
+"CD_M20230142109",2023,21,"Western Bulldogs","Richmond Tigers",2059,3909,5781,7561,"Round 21","Marvel Stadium",126,71
+"CD_M20230142201",2023,22,"Carlton Blues","Melbourne Demons",1672,3417,5374,7306,"Round 22","MCG",60,56
+"CD_M20230142202",2023,22,"Brisbane Lions","Adelaide Crows",1914,3888,6034,7893,"Round 22","Gabba",99,93
+"CD_M20230142203",2023,22,"Collingwood Magpies","Geelong Cats",2072,3888,5787,7640,"Round 22","MCG",109,101
+"CD_M20230142204",2023,22,"Hawthorn Hawks","Western Bulldogs",1745,3580,5230,7039,"Round 22","UTAS Stadium",67,64
+"CD_M20230142205",2023,22,"North Melbourne Kangaroos","Essendon Bombers",1730,3469,5382,7248,"Round 22","Marvel Stadium",77,86
+"CD_M20230142206",2023,22,"Port Adelaide Power","GWS Giants",1994,3591,5560,7483,"Round 22","Adelaide Oval",136,85
+"CD_M20230142207",2023,22,"St Kilda Saints","Richmond Tigers",1758,3710,5409,7097,"Round 22","Marvel Stadium",93,57
+"CD_M20230142208",2023,22,"Sydney Swans","Gold Coast Suns",1894,3921,6045,7827,"Round 22","SCG",114,90
+"CD_M20230142209",2023,22,"West Coast Eagles","Fremantle Dockers",1867,3720,5457,7264,"Round 22","Optus Stadium",33,134
+"CD_M20230142301",2023,23,"Adelaide Crows","Sydney Swans",1773,3878,5700,7603,"Round 23","Adelaide Oval",73,74
+"CD_M20230142302",2023,23,"Collingwood Magpies","Brisbane Lions",2066,3797,5861,7797,"Round 23","Marvel Stadium",100,124
+"CD_M20230142303",2023,23,"Fremantle Dockers","Port Adelaide Power",1690,3607,5391,7120,"Round 23","Optus Stadium",58,74
+"CD_M20230142304",2023,23,"Gold Coast Suns","Carlton Blues",1857,3708,5414,7407,"Round 23","People First Stadium",87,91
+"CD_M20230142305",2023,23,"GWS Giants","Essendon Bombers",1915,3713,5645,7581,"Round 23","ENGIE Stadium",162,36
+"CD_M20230142306",2023,23,"Melbourne Demons","Hawthorn Hawks",1797,3436,5247,6959,"Round 23","MCG",87,60
+"CD_M20230142307",2023,23,"Richmond Tigers","North Melbourne Kangaroos",1867,3899,5626,7315,"Round 23","MCG",101,72
+"CD_M20230142308",2023,23,"St Kilda Saints","Geelong Cats",1727,3357,5042,6815,"Round 23","Marvel Stadium",88,55
+"CD_M20230142309",2023,23,"Western Bulldogs","West Coast Eagles",2074,3817,5718,7742,"Round 23","Marvel Stadium",85,92
+"CD_M20230142401",2023,24,"Brisbane Lions","St Kilda Saints",1769,3491,5594,7379,"Round 24","Gabba",72,60
+"CD_M20230142402",2023,24,"Carlton Blues","GWS Giants",1875,3931,5854,7811,"Round 24","Marvel Stadium",73,105
+"CD_M20230142403",2023,24,"Essendon Bombers","Collingwood Magpies",1716,3506,5142,6814,"Round 24","MCG",31,101
+"CD_M20230142404",2023,24,"Geelong Cats","Western Bulldogs",1817,3771,5720,7714,"Round 24","GMHBA Stadium",79,104
+"CD_M20230142405",2023,24,"Hawthorn Hawks","Fremantle Dockers",1750,3529,5436,7171,"Round 24","MCG",56,93
+"CD_M20230142406",2023,24,"North Melbourne Kangaroos","Gold Coast Suns",1752,3730,5708,7835,"Round 24","Ninja Stadium",132,97
+"CD_M20230142407",2023,24,"Port Adelaide Power","Richmond Tigers",2115,3934,5687,7519,"Round 24","Adelaide Oval",94,63
+"CD_M20230142408",2023,24,"Sydney Swans","Melbourne Demons",1819,3482,5428,7162,"Round 24","SCG",56,77
+"CD_M20230142409",2023,24,"West Coast Eagles","Adelaide Crows",1920,3753,5877,7664,"Round 24","Optus Stadium",78,123
+"CD_M20230142501",2023,25,"Collingwood Magpies","Melbourne Demons",2091,3755,5759,7520,"Finals Week 1","MCG",60,53
+"CD_M20230142502",2023,25,"Carlton Blues","Sydney Swans",1789,3644,5557,7432,"Finals Week 1","MCG",74,68
+"CD_M20230142503",2023,25,"St Kilda Saints","GWS Giants",1926,3965,5660,7372,"Finals Week 1","MCG",77,101
+"CD_M20230142504",2023,25,"Brisbane Lions","Port Adelaide Power",1740,3986,6094,7934,"Finals Week 1","Gabba",123,75
+"CD_M20230142601",2023,26,"Melbourne Demons","Carlton Blues",1718,3629,5422,7508,"Semi Finals","MCG",71,73
+"CD_M20230142602",2023,26,"Port Adelaide Power","GWS Giants",1999,4043,5763,7640,"Semi Finals","Adelaide Oval",70,93
+"CD_M20230142701",2023,27,"Collingwood Magpies","GWS Giants",1694,3400,5293,7022,"Preliminary Finals","MCG",58,57
+"CD_M20230142702",2023,27,"Brisbane Lions","Carlton Blues",1960,3901,5680,7450,"Preliminary Finals","Gabba",79,63
+"CD_M20230142801",2023,28,"Collingwood Magpies","Brisbane Lions",2025,4159,5982,7787,"Grand Final","MCG",90,86
+"CD_M20240140001",2024,0,"Sydney Swans","Melbourne Demons",1766,3572,5745,7875,"Opening Round","SCG",86,64
+"CD_M20240140002",2024,0,"Brisbane Lions","Carlton Blues",1965,3763,5800,7711,"Opening Round","Gabba",85,86
+"CD_M20240140003",2024,0,"Gold Coast Suns","Richmond Tigers",1781,3605,5543,7336,"Opening Round","People First Stadium",99,60
+"CD_M20240140004",2024,0,"GWS Giants","Collingwood Magpies",1899,4088,5884,7970,"Opening Round","ENGIE Stadium",114,82
+"CD_M20240140101",2024,1,"Carlton Blues","Richmond Tigers",2008,3919,5877,7703,"Round 1","MCG",86,81
+"CD_M20240140102",2024,1,"Collingwood Magpies","Sydney Swans",1762,3602,5421,7282,"Round 1","MCG",69,102
+"CD_M20240140103",2024,1,"Essendon Bombers","Hawthorn Hawks",1854,3663,5502,7450,"Round 1","MCG",107,83
+"CD_M20240140104",2024,1,"GWS Giants","North Melbourne Kangaroos",1706,3697,5571,7555,"Round 1","ENGIE Stadium",121,82
+"CD_M20240140105",2024,1,"Geelong Cats","St Kilda Saints",1762,3766,5554,7477,"Round 1","GMHBA Stadium",76,68
+"CD_M20240140106",2024,1,"Gold Coast Suns","Adelaide Crows",1890,3544,5282,7253,"Round 1","People First Stadium",60,54
+"CD_M20240140107",2024,1,"Melbourne Demons","Western Bulldogs",2129,4013,5695,7644,"Round 1","MCG",109,64
+"CD_M20240140108",2024,1,"Port Adelaide Power","West Coast Eagles",1994,3961,5742,7615,"Round 1","Adelaide Oval",120,70
+"CD_M20240140109",2024,1,"Fremantle Dockers","Brisbane Lions",1880,3788,6010,8149,"Round 1","Optus Stadium",93,70
+"CD_M20240140201",2024,2,"St Kilda Saints","Collingwood Magpies",2340,4017,5827,7792,"Round 2","MCG",94,79
+"CD_M20240140202",2024,2,"Adelaide Crows","Geelong Cats",2202,3932,5979,7844,"Round 2","Adelaide Oval",77,96
+"CD_M20240140203",2024,2,"North Melbourne Kangaroos","Fremantle Dockers",1807,3605,5451,7298,"Round 2","Marvel Stadium",76,102
+"CD_M20240140204",2024,2,"Hawthorn Hawks","Melbourne Demons",1711,3463,5285,6960,"Round 2","MCG",38,93
+"CD_M20240140205",2024,2,"Sydney Swans","Essendon Bombers",2240,4164,6056,8194,"Round 2","SCG",131,101
+"CD_M20240140206",2024,2,"Western Bulldogs","Gold Coast Suns",2034,3855,5706,7589,"Round 2","Mars Stadium",115,67
+"CD_M20240140207",2024,2,"Richmond Tigers","Port Adelaide Power",1692,3573,5547,7427,"Round 2","MCG",92,122
+"CD_M20240140208",2024,2,"West Coast Eagles","GWS Giants",2057,3768,5452,7327,"Round 2","Optus Stadium",43,108
+"CD_M20240140301",2024,3,"Brisbane Lions","Collingwood Magpies",1938,3793,5849,7850,"Round 3","Gabba",72,92
+"CD_M20240140302",2024,3,"North Melbourne Kangaroos","Carlton Blues",1954,4087,6167,8092,"Round 3","Marvel Stadium",81,137
+"CD_M20240140303",2024,3,"Fremantle Dockers","Adelaide Crows",1677,3457,5223,6951,"Round 3","Optus Stadium",69,34
+"CD_M20240140304",2024,3,"Essendon Bombers","St Kilda Saints",1777,3472,5306,7064,"Round 3","Marvel Stadium",71,67
+"CD_M20240140305",2024,3,"Port Adelaide Power","Melbourne Demons",1933,3862,5835,7899,"Round 3","Adelaide Oval",89,96
+"CD_M20240140306",2024,3,"Western Bulldogs","West Coast Eagles",1697,3414,5089,6968,"Round 3","Marvel Stadium",106,30
+"CD_M20240140307",2024,3,"Richmond Tigers","Sydney Swans",1784,3534,5242,6957,"Round 3","MCG",82,77
+"CD_M20240140308",2024,3,"Hawthorn Hawks","Geelong Cats",1976,3769,5645,7578,"Round 3","MCG",70,106
+"CD_M20240140401",2024,4,"Adelaide Crows","Melbourne Demons",1824,3700,5482,7208,"Round 4","Adelaide Oval",63,78
+"CD_M20240140402",2024,4,"Brisbane Lions","North Melbourne Kangaroos",2072,3877,5495,7164,"Round 4","Norwood Oval",112,42
+"CD_M20240140403",2024,4,"Port Adelaide Power","Essendon Bombers",2038,3814,5559,7181,"Round 4","Adelaide Oval",111,42
+"CD_M20240140404",2024,4,"West Coast Eagles","Sydney Swans",1991,3927,5822,7683,"Round 4","Adelaide Hills",78,104
+"CD_M20240140405",2024,4,"Fremantle Dockers","Carlton Blues",1704,3433,5482,7395,"Round 4","Adelaide Oval",63,73
+"CD_M20240140406",2024,4,"Western Bulldogs","Geelong Cats",1926,4043,6184,8019,"Round 4","Adelaide Oval",91,95
+"CD_M20240140407",2024,4,"Gold Coast Suns","GWS Giants",1782,3690,5823,7715,"Round 4","Adelaide Hills",89,117
+"CD_M20240140408",2024,4,"Richmond Tigers","St Kilda Saints",1657,3255,5179,7085,"Round 4","Norwood Oval",60,67
+"CD_M20240140409",2024,4,"Collingwood Magpies","Hawthorn Hawks",1716,3607,5486,7330,"Round 4","Adelaide Oval",77,72
+"CD_M20240140501",2024,5,"Melbourne Demons","Brisbane Lions",2001,3675,5433,7371,"Round 5","MCG",60,82
+"CD_M20240140502",2024,5,"Western Bulldogs","Essendon Bombers",1921,3593,5256,7201,"Round 5","Marvel Stadium",67,96
+"CD_M20240140503",2024,5,"GWS Giants","St Kilda Saints",2318,4078,5878,7755,"Round 5","Corroboree Group Oval Manuka",80,79
+"CD_M20240140504",2024,5,"Carlton Blues","Adelaide Crows",1911,3748,5752,7669,"Round 5","Marvel Stadium",98,100
+"CD_M20240140505",2024,5,"Gold Coast Suns","Hawthorn Hawks",1777,3474,5411,7276,"Round 5","People First Stadium",109,56
+"CD_M20240140506",2024,5,"Port Adelaide Power","Fremantle Dockers",1808,3547,5438,7428,"Round 5","Adelaide Oval",66,63
+"CD_M20240140507",2024,5,"Geelong Cats","North Melbourne Kangaroos",1713,3687,5485,7572,"Round 5","GMHBA Stadium",139,64
+"CD_M20240140508",2024,5,"West Coast Eagles","Richmond Tigers",1786,4082,5962,7679,"Round 5","Optus Stadium",109,70
+"CD_M20240140601",2024,6,"St Kilda Saints","Western Bulldogs",1784,3656,5389,7114,"Round 6","Marvel Stadium",64,124
+"CD_M20240140602",2024,6,"Adelaide Crows","Essendon Bombers",1834,3796,5720,7558,"Round 6","Adelaide Oval",75,78
+"CD_M20240140603",2024,6,"Collingwood Magpies","Port Adelaide Power",2000,3960,5801,7691,"Round 6","MCG",123,81
+"CD_M20240140604",2024,6,"Carlton Blues","GWS Giants",1908,3811,5795,7637,"Round 6","Marvel Stadium",117,98
+"CD_M20240140605",2024,6,"Brisbane Lions","Geelong Cats",1968,3819,5740,7581,"Round 6","Gabba",37,63
+"CD_M20240140606",2024,6,"West Coast Eagles","Fremantle Dockers",1712,3542,5310,7208,"Round 6","Optus Stadium",105,68
+"CD_M20240140607",2024,6,"Sydney Swans","Gold Coast Suns",1781,3473,5468,7273,"Round 6","SCG",110,57
+"CD_M20240140608",2024,6,"North Melbourne Kangaroos","Hawthorn Hawks",1737,3973,5887,7660,"Round 6","Marvel Stadium",68,113
+"CD_M20240140701",2024,7,"Richmond Tigers","Melbourne Demons",1643,3284,5100,6825,"Round 7","MCG",42,85
+"CD_M20240140702",2024,7,"Essendon Bombers","Collingwood Magpies",1920,3787,5452,7251,"Round 7","MCG",85,85
+"CD_M20240140703",2024,7,"GWS Giants","Brisbane Lions",1800,3886,5556,7294,"Round 7","Corroboree Group Oval Manuka",113,59
+"CD_M20240140704",2024,7,"Port Adelaide Power","St Kilda Saints",1610,3454,5300,6994,"Round 7","Adelaide Oval",82,72
+"CD_M20240140705",2024,7,"North Melbourne Kangaroos","Adelaide Crows",1891,3859,5703,7704,"Round 7","Ninja Stadium",81,138
+"CD_M20240140706",2024,7,"Geelong Cats","Carlton Blues",1855,3976,5941,7931,"Round 7","MCG",118,105
+"CD_M20240140707",2024,7,"Fremantle Dockers","Western Bulldogs",2000,3746,5517,7372,"Round 7","Optus Stadium",95,71
+"CD_M20240140708",2024,7,"Gold Coast Suns","West Coast Eagles",1817,3738,5715,7722,"Round 7","People First Stadium",112,75
+"CD_M20240140709",2024,7,"Hawthorn Hawks","Sydney Swans",1860,3751,5471,7098,"Round 7","MCG",42,118
+"CD_M20240140801",2024,8,"Adelaide Crows","Port Adelaide Power",1994,3544,5339,7207,"Round 8","Adelaide Oval",78,48
+"CD_M20240140802",2024,8,"Carlton Blues","Collingwood Magpies",2052,3876,5648,7563,"Round 8","MCG",79,85
+"CD_M20240140803",2024,8,"Sydney Swans","GWS Giants",1885,3691,5596,7492,"Round 8","SCG",98,69
+"CD_M20240140804",2024,8,"St Kilda Saints","North Melbourne Kangaroos",1901,3851,5679,7527,"Round 8","Marvel Stadium",103,65
+"CD_M20240140805",2024,8,"Melbourne Demons","Geelong Cats",1758,3276,5121,6986,"Round 8","MCG",74,66
+"CD_M20240140806",2024,8,"West Coast Eagles","Essendon Bombers",1692,3642,5628,7505,"Round 8","Optus Stadium",71,77
+"CD_M20240140807",2024,8,"Richmond Tigers","Fremantle Dockers",1602,3199,4827,6759,"Round 8","MCG",49,103
+"CD_M20240140808",2024,8,"Western Bulldogs","Hawthorn Hawks",1964,3708,5503,7690,"Round 8","Marvel Stadium",91,98
+"CD_M20240140809",2024,8,"Brisbane Lions","Gold Coast Suns",1933,3816,5618,7401,"Round 8","Gabba",79,45
+"CD_M20240140901",2024,9,"Carlton Blues","Melbourne Demons",1737,3603,5662,7659,"Round 9","MCG",77,76
+"CD_M20240140902",2024,9,"Geelong Cats","Port Adelaide Power",2184,4125,6053,7906,"Round 9","GMHBA Stadium",95,101
+"CD_M20240140903",2024,9,"Fremantle Dockers","Sydney Swans",1774,3508,5147,6877,"Round 9","Optus Stadium",39,87
+"CD_M20240140904",2024,9,"Hawthorn Hawks","St Kilda Saints",1910,3639,5405,7106,"Round 9","UTAS Stadium",58,53
+"CD_M20240140905",2024,9,"Essendon Bombers","GWS Giants",1747,3629,5438,7268,"Round 9","Marvel Stadium",82,62
+"CD_M20240140906",2024,9,"Richmond Tigers","Western Bulldogs",1765,3769,5761,8021,"Round 9","MCG",42,133
+"CD_M20240140907",2024,9,"Gold Coast Suns","North Melbourne Kangaroos",1663,3558,5452,7521,"Round 9","TIO Stadium",120,52
+"CD_M20240140908",2024,9,"Collingwood Magpies","West Coast Eagles",1724,3636,5341,6965,"Round 9","Marvel Stadium",103,37
+"CD_M20240140909",2024,9,"Adelaide Crows","Brisbane Lions",1938,3746,5742,7804,"Round 9","Adelaide Oval",90,90
+"CD_M20240141001",2024,10,"Gold Coast Suns","Geelong Cats",1947,4085,6219,8372,"Round 10","TIO Stadium",164,100
+"CD_M20240141002",2024,10,"Sydney Swans","Carlton Blues",1955,3800,5709,7346,"Round 10","SCG",117,65
+"CD_M20240141003",2024,10,"Collingwood Magpies","Adelaide Crows",1872,3800,5564,7375,"Round 10","MCG",78,74
+"CD_M20240141004",2024,10,"GWS Giants","Western Bulldogs",1831,3833,5506,7388,"Round 10","ENGIE Stadium",43,70
+"CD_M20240141005",2024,10,"St Kilda Saints","Fremantle Dockers",1852,3607,5325,7235,"Round 10","Marvel Stadium",55,72
+"CD_M20240141006",2024,10,"Brisbane Lions","Richmond Tigers",1975,3882,5909,7693,"Round 10","Gabba",163,44
+"CD_M20240141007",2024,10,"Essendon Bombers","North Melbourne Kangaroos",2030,3873,5842,7482,"Round 10","Marvel Stadium",106,66
+"CD_M20240141008",2024,10,"Port Adelaide Power","Hawthorn Hawks",1985,3726,5690,7715,"Round 10","Adelaide Oval",80,79
+"CD_M20240141009",2024,10,"West Coast Eagles","Melbourne Demons",1907,3673,5613,7412,"Round 10","Optus Stadium",105,70
+"CD_M20240141101",2024,11,"Western Bulldogs","Sydney Swans",1988,3876,5682,7676,"Round 11","Marvel Stadium",88,102
+"CD_M20240141102",2024,11,"Fremantle Dockers","Collingwood Magpies",1932,3705,5706,7778,"Round 11","Optus Stadium",75,75
+"CD_M20240141103",2024,11,"North Melbourne Kangaroos","Port Adelaide Power",1891,3538,5488,7254,"Round 11","Ninja Stadium",48,107
+"CD_M20240141104",2024,11,"Carlton Blues","Gold Coast Suns",1819,3501,5608,7441,"Round 11","Marvel Stadium",102,73
+"CD_M20240141105",2024,11,"Geelong Cats","GWS Giants",1894,3809,5580,7518,"Round 11","GMHBA Stadium",74,78
+"CD_M20240141106",2024,11,"Richmond Tigers","Essendon Bombers",1772,3741,5707,7514,"Round 11","MCG",74,86
+"CD_M20240141107",2024,11,"Hawthorn Hawks","Brisbane Lions",1815,3693,5473,7371,"Round 11","Marvel Stadium",100,75
+"CD_M20240141108",2024,11,"Melbourne Demons","St Kilda Saints",1817,3533,5406,7275,"Round 11","MCG",100,62
+"CD_M20240141109",2024,11,"Adelaide Crows","West Coast Eagles",1791,3687,5623,7311,"Round 11","Adelaide Oval",137,38
+"CD_M20240141201",2024,12,"Port Adelaide Power","Carlton Blues",1726,3451,5306,7341,"Round 12","Adelaide Oval",71,107
+"CD_M20240141202",2024,12,"Collingwood Magpies","Western Bulldogs",1993,4089,6084,7974,"Round 12","Marvel Stadium",82,100
+"CD_M20240141203",2024,12,"Hawthorn Hawks","Adelaide Crows",1843,3438,5359,7229,"Round 12","MCG",107,80
+"CD_M20240141204",2024,12,"West Coast Eagles","St Kilda Saints",1729,3715,5597,7532,"Round 12","Optus Stadium",68,82
+"CD_M20240141205",2024,12,"Geelong Cats","Richmond Tigers",1890,3801,5789,7789,"Round 12","GMHBA Stadium",99,69
+"CD_M20240141206",2024,12,"Melbourne Demons","Fremantle Dockers",1796,3662,5703,7417,"Round 12","TIO Traeger Park",49,141
+"CD_M20240141207",2024,12,"Gold Coast Suns","Essendon Bombers",1705,3462,5240,7336,"Round 12","People First Stadium",91,80
+"CD_M20240141301",2024,13,"Adelaide Crows","Richmond Tigers",1695,3476,5360,7209,"Round 13","Adelaide Oval",71,79
+"CD_M20240141302",2024,13,"Western Bulldogs","Brisbane Lions",1953,3784,5670,7445,"Round 13","Marvel Stadium",71,114
+"CD_M20240141303",2024,13,"Hawthorn Hawks","GWS Giants",1775,3487,5555,7633,"Round 13","UTAS Stadium",85,79
+"CD_M20240141304",2024,13,"West Coast Eagles","North Melbourne Kangaroos",1714,3584,5365,7611,"Round 13","Optus Stadium",65,74
+"CD_M20240141305",2024,13,"St Kilda Saints","Gold Coast Suns",1573,3091,4936,6762,"Round 13","Marvel Stadium",51,48
+"CD_M20240141306",2024,13,"Sydney Swans","Geelong Cats",1764,3502,5412,7454,"Round 13","SCG",112,82
+"CD_M20240141307",2024,13,"Essendon Bombers","Carlton Blues",1784,3635,5542,7461,"Round 13","MCG",70,96
+"CD_M20240141308",2024,13,"Collingwood Magpies","Melbourne Demons",1803,3558,5413,7202,"Round 13","MCG",89,51
+"CD_M20240141401",2024,14,"Brisbane Lions","St Kilda Saints",1931,3777,5590,7607,"Round 14","Gabba",126,106
+"CD_M20240141402",2024,14,"Western Bulldogs","Fremantle Dockers",1966,3762,5650,7652,"Round 14","Marvel Stadium",149,82
+"CD_M20240141403",2024,14,"Richmond Tigers","Hawthorn Hawks",1893,3624,5405,7058,"Round 14","MCG",49,97
+"CD_M20240141404",2024,14,"Adelaide Crows","Sydney Swans",1915,3778,5680,7501,"Round 14","Adelaide Oval",67,109
+"CD_M20240141405",2024,14,"North Melbourne Kangaroos","Collingwood Magpies",1841,3903,5869,7827,"Round 14","Marvel Stadium",118,119
+"CD_M20240141406",2024,14,"GWS Giants","Port Adelaide Power",1858,3461,5325,7111,"Round 14","ENGIE Stadium",73,51
+"CD_M20240141501",2024,15,"Carlton Blues","Geelong Cats",1893,3905,5688,7912,"Round 15","MCG",138,75
+"CD_M20240141502",2024,15,"Port Adelaide Power","Brisbane Lions",1956,4067,5965,7954,"Round 15","Adelaide Oval",73,152
+"CD_M20240141503",2024,15,"GWS Giants","Sydney Swans",1801,3770,5674,7546,"Round 15","ENGIE Stadium",75,102
+"CD_M20240141504",2024,15,"Melbourne Demons","North Melbourne Kangaroos",1836,3606,5592,7425,"Round 15","MCG",70,67
+"CD_M20240141505",2024,15,"Essendon Bombers","West Coast Eagles",1953,3815,5903,7982,"Round 15","Marvel Stadium",122,92
+"CD_M20240141506",2024,15,"Fremantle Dockers","Gold Coast Suns",1672,3390,5365,7180,"Round 15","Optus Stadium",85,65
+"CD_M20240141601",2024,16,"Adelaide Crows","GWS Giants",1792,3682,5361,7177,"Round 16","Adelaide Oval",94,78
+"CD_M20240141602",2024,16,"Brisbane Lions","Melbourne Demons",1800,4033,5917,7594,"Round 16","Gabba",86,81
+"CD_M20240141603",2024,16,"Geelong Cats","Essendon Bombers",1800,3622,5473,7328,"Round 16","MCG",105,60
+"CD_M20240141604",2024,16,"Gold Coast Suns","Collingwood Magpies",1889,3709,5470,7390,"Round 16","People First Stadium",101,90
+"CD_M20240141605",2024,16,"North Melbourne Kangaroos","Western Bulldogs",2075,3581,5422,7082,"Round 16","Marvel Stadium",60,77
+"CD_M20240141606",2024,16,"Richmond Tigers","Carlton Blues",1798,3637,5507,7428,"Round 16","MCG",70,131
+"CD_M20240141607",2024,16,"St Kilda Saints","Port Adelaide Power",1868,3558,5155,6719,"Round 16","Marvel Stadium",60,62
+"CD_M20240141608",2024,16,"Sydney Swans","Fremantle Dockers",1840,3542,5642,7408,"Round 16","SCG",98,99
+"CD_M20240141609",2024,16,"West Coast Eagles","Hawthorn Hawks",1660,3345,5134,6854,"Round 16","Optus Stadium",33,94
+"CD_M20240141701",2024,17,"Brisbane Lions","Adelaide Crows",1924,3851,5844,7768,"Round 17","Gabba",97,86
+"CD_M20240141702",2024,17,"Collingwood Magpies","Essendon Bombers",1765,3515,5344,7372,"Round 17","MCG",80,92
+"CD_M20240141703",2024,17,"Fremantle Dockers","Richmond Tigers",1782,3683,5723,7405,"Round 17","Optus Stadium",105,54
+"CD_M20240141704",2024,17,"Geelong Cats","Hawthorn Hawks",1840,3711,5546,7360,"Round 17","GMHBA Stadium",110,59
+"CD_M20240141705",2024,17,"GWS Giants","Carlton Blues",2066,4105,6048,7823,"Round 17","ENGIE Stadium",116,104
+"CD_M20240141706",2024,17,"Melbourne Demons","West Coast Eagles",1866,3587,5324,7039,"Round 17","MCG",112,58
+"CD_M20240141707",2024,17,"North Melbourne Kangaroos","Gold Coast Suns",1900,3890,5642,7385,"Round 17","Marvel Stadium",87,83
+"CD_M20240141708",2024,17,"Port Adelaide Power","Western Bulldogs",1765,3563,5242,7062,"Round 17","Adelaide Oval",102,54
+"CD_M20240141709",2024,17,"St Kilda Saints","Sydney Swans",1573,3517,5445,7253,"Round 17","Marvel Stadium",84,82
+"CD_M20240141801",2024,18,"Adelaide Crows","St Kilda Saints",1942,3695,5583,7502,"Round 18","Adelaide Oval",71,39
+"CD_M20240141802",2024,18,"Collingwood Magpies","Geelong Cats",1924,3902,5794,7574,"Round 18","MCG",71,91
+"CD_M20240141803",2024,18,"Gold Coast Suns","Port Adelaide Power",1837,3717,5646,7333,"Round 18","People First Stadium",96,82
+"CD_M20240141804",2024,18,"Hawthorn Hawks","Fremantle Dockers",1793,3610,5500,7354,"Round 18","UTAS Stadium",87,74
+"CD_M20240141805",2024,18,"Melbourne Demons","Essendon Bombers",1820,3630,5391,7254,"Round 18","MCG",84,67
+"CD_M20240141806",2024,18,"Richmond Tigers","GWS Giants",1762,3709,5552,7424,"Round 18","MCG",84,108
+"CD_M20240141807",2024,18,"Sydney Swans","North Melbourne Kangaroos",1775,3749,5741,7554,"Round 18","SCG",138,59
+"CD_M20240141808",2024,18,"West Coast Eagles","Brisbane Lions",1921,3992,5996,7879,"Round 18","Optus Stadium",93,106
+"CD_M20240141809",2024,18,"Western Bulldogs","Carlton Blues",1738,3733,5702,7621,"Round 18","Marvel Stadium",100,86
+"CD_M20240141901",2024,19,"Brisbane Lions","Sydney Swans",1804,3710,5439,7392,"Round 19","Gabba",79,77
+"CD_M20240141902",2024,19,"Carlton Blues","North Melbourne Kangaroos",1841,3745,5814,7597,"Round 19","Marvel Stadium",107,88
+"CD_M20240141903",2024,19,"Essendon Bombers","Adelaide Crows",1730,3855,5914,7851,"Round 19","Marvel Stadium",113,115
+"CD_M20240141904",2024,19,"Fremantle Dockers","Melbourne Demons",1629,3379,5253,7209,"Round 19","Optus Stadium",116,66
+"CD_M20240141905",2024,19,"Geelong Cats","Western Bulldogs",1748,3670,5661,7493,"Round 19","GMHBA Stadium",48,95
+"CD_M20240141906",2024,19,"GWS Giants","Gold Coast Suns",1923,3785,5497,7221,"Round 19","ENGIE Stadium",89,50
+"CD_M20240141907",2024,19,"Hawthorn Hawks","Collingwood Magpies",1785,3778,5804,7879,"Round 19","MCG",133,67
+"CD_M20240141908",2024,19,"Port Adelaide Power","Richmond Tigers",1968,3776,5861,7648,"Round 19","Adelaide Oval",116,75
+"CD_M20240141909",2024,19,"St Kilda Saints","West Coast Eagles",1694,3479,5222,7023,"Round 19","Marvel Stadium",113,41
+"CD_M20240142001",2024,20,"Adelaide Crows","Hawthorn Hawks",2103,3928,5650,7572,"Round 20","Adelaide Oval",58,124
+"CD_M20240142002",2024,20,"Carlton Blues","Port Adelaide Power",1692,3675,5529,7439,"Round 20","Marvel Stadium",65,79
+"CD_M20240142003",2024,20,"Collingwood Magpies","Richmond Tigers",1951,3845,5666,7397,"Round 20","MCG",93,67
+"CD_M20240142004",2024,20,"Fremantle Dockers","West Coast Eagles",1996,4043,5999,7953,"Round 20","Optus Stadium",110,75
+"CD_M20240142005",2024,20,"Gold Coast Suns","Brisbane Lions",1755,3801,5634,7528,"Round 20","People First Stadium",65,93
+"CD_M20240142006",2024,20,"Melbourne Demons","GWS Giants",1884,3699,5467,7401,"Round 20","MCG",83,85
+"CD_M20240142007",2024,20,"North Melbourne Kangaroos","Geelong Cats",1841,3618,5652,7561,"Round 20","Ninja Stadium",66,106
+"CD_M20240142008",2024,20,"St Kilda Saints","Essendon Bombers",1765,3488,5374,6984,"Round 20","Marvel Stadium",108,55
+"CD_M20240142009",2024,20,"Sydney Swans","Western Bulldogs",1830,3642,5436,7144,"Round 20","SCG",48,87
+"CD_M20240142101",2024,21,"Collingwood Magpies","Carlton Blues",1696,3568,5554,7531,"Round 21","MCG",84,81
+"CD_M20240142102",2024,21,"Essendon Bombers","Fremantle Dockers",1869,3668,5405,7243,"Round 21","MCG",90,89
+"CD_M20240142103",2024,21,"Geelong Cats","Adelaide Crows",1779,3767,5844,7729,"Round 21","GMHBA Stadium",90,85
+"CD_M20240142104",2024,21,"GWS Giants","Hawthorn Hawks",1807,3744,5505,7527,"Round 21","Corroboree Group Oval Manuka",84,82
+"CD_M20240142105",2024,21,"North Melbourne Kangaroos","Richmond Tigers",1818,3852,5901,7751,"Round 21","Marvel Stadium",90,77
+"CD_M20240142106",2024,21,"Port Adelaide Power","Sydney Swans",1843,3885,5634,7425,"Round 21","Adelaide Oval",148,36
+"CD_M20240142107",2024,21,"St Kilda Saints","Brisbane Lions",1715,3458,5230,7128,"Round 21","Marvel Stadium",39,124
+"CD_M20240142108",2024,21,"West Coast Eagles","Gold Coast Suns",1942,3916,5876,7784,"Round 21","Optus Stadium",97,87
+"CD_M20240142109",2024,21,"Western Bulldogs","Melbourne Demons",1864,3772,5892,7724,"Round 21","Marvel Stadium",110,59
+"CD_M20240142201",2024,22,"Adelaide Crows","Western Bulldogs",1901,3801,5617,7581,"Round 22","Adelaide Oval",111,72
+"CD_M20240142202",2024,22,"Brisbane Lions","GWS Giants",1808,3660,5328,7307,"Round 22","Gabba",64,82
+"CD_M20240142203",2024,22,"Carlton Blues","Hawthorn Hawks",1844,3666,5440,7179,"Round 22","MCG",38,112
+"CD_M20240142204",2024,22,"Essendon Bombers","Gold Coast Suns",1936,3921,5711,7472,"Round 22","Marvel Stadium",86,87
+"CD_M20240142205",2024,22,"Fremantle Dockers","Geelong Cats",1940,3657,5397,7153,"Round 22","Optus Stadium",62,73
+"CD_M20240142206",2024,22,"Melbourne Demons","Port Adelaide Power",1694,3345,5082,6951,"Round 22","MCG",51,53
+"CD_M20240142207",2024,22,"North Melbourne Kangaroos","West Coast Eagles",1833,3579,5631,7745,"Round 22","Ninja Stadium",97,102
+"CD_M20240142208",2024,22,"Richmond Tigers","St Kilda Saints",1776,3510,5369,7103,"Round 22","Marvel Stadium",51,99
+"CD_M20240142209",2024,22,"Sydney Swans","Collingwood Magpies",2096,4062,5905,7948,"Round 22","SCG",89,86
+"CD_M20240142301",2024,23,"Collingwood Magpies","Brisbane Lions",1909,3765,5455,7475,"Round 23","MCG",79,78
+"CD_M20240142302",2024,23,"Essendon Bombers","Sydney Swans",1720,3405,5273,7125,"Round 23","Marvel Stadium",59,98
+"CD_M20240142303",2024,23,"Gold Coast Suns","Melbourne Demons",1906,4005,5658,7646,"Round 23","People First Stadium",63,117
+"CD_M20240142304",2024,23,"GWS Giants","Fremantle Dockers",1903,3925,5951,7965,"Round 23","ENGIE Stadium",101,92
+"CD_M20240142305",2024,23,"Hawthorn Hawks","Richmond Tigers",1962,3846,5607,7377,"Round 23","MCG",131,68
+"CD_M20240142307",2024,23,"St Kilda Saints","Geelong Cats",1772,3647,5524,7560,"Round 23","Marvel Stadium",107,89
+"CD_M20240142401",2024,24,"Brisbane Lions","Essendon Bombers",1629,3539,5649,7526,"Round 24","Gabba",87,67
+"CD_M20240142402",2024,24,"Carlton Blues","St Kilda Saints",1679,3471,5553,7313,"Round 24","Marvel Stadium",74,76
+"CD_M20240142403",2024,24,"Fremantle Dockers","Port Adelaide Power",1873,3625,5333,7166,"Round 24","Optus Stadium",67,87
+"CD_M20240142404",2024,24,"Geelong Cats","West Coast Eagles",2078,4180,6229,8270,"Round 24","GMHBA Stadium",168,75
+"CD_M20240142405",2024,24,"Hawthorn Hawks","North Melbourne Kangaroos",1998,4160,6284,8352,"Round 24","UTAS Stadium",170,46
+"CD_M20240142406",2024,24,"Melbourne Demons","Collingwood Magpies",1799,3471,5242,9197,"Round 24","MCG",57,103
+"CD_M20240142407",2024,24,"Richmond Tigers","Gold Coast Suns",1834,3750,5561,7381,"Round 24","MCG",66,94
+"CD_M20240142408",2024,24,"Sydney Swans","Adelaide Crows",2177,4064,5920,7611,"Round 24","SCG",121,90
+"CD_M20240142409",2024,24,"Western Bulldogs","GWS Giants",1656,3653,5604,7519,"Round 24","Mars Stadium",98,61
+"CD_M20240142501",2024,25,"Port Adelaide Power","Geelong Cats",1813,3798,5634,7464,"Finals Week 1","Adelaide Oval",54,138
+"CD_M20240142502",2024,25,"Western Bulldogs","Hawthorn Hawks",1939,3797,5655,7633,"Finals Week 1","MCG",62,99
+"CD_M20240142503",2024,25,"Sydney Swans","GWS Giants",1879,3798,5787,7878,"Finals Week 1","SCG",88,82
+"CD_M20240142504",2024,25,"Brisbane Lions","Carlton Blues",1967,3898,5699,7640,"Finals Week 1","Gabba",99,71
+"CD_M20240142601",2024,26,"Port Adelaide Power","Hawthorn Hawks",1706,3625,5426,7604,"Semi Finals","Adelaide Oval",75,72
+"CD_M20240142602",2024,26,"GWS Giants","Brisbane Lions",2331,4147,6331,8430,"Semi Finals","ENGIE Stadium",100,105
+"CD_M20240142701",2024,27,"Sydney Swans","Port Adelaide Power",1872,3834,5620,7314,"Preliminary Finals","SCG",95,59
+"CD_M20240142702",2024,27,"Geelong Cats","Brisbane Lions",1864,4041,5947,7725,"Preliminary Finals","MCG",85,95
+"CD_M20240142801",2024,28,"Sydney Swans","Brisbane Lions",1796,3634,5444,7209,"Grand Final","MCG",60,120
+"CD_M20250140002",2025,0,"Sydney Swans","Hawthorn Hawks",2203,4094,6062,7757,"Opening Round","SCG",76,96
+"CD_M20250140004",2025,0,"GWS Giants","Collingwood Magpies",2197,4196,6048,8015,"Opening Round","ENGIE Stadium",104,52
+"CD_M20250140101",2025,1,"Richmond Tigers","Carlton Blues",1878,3813,5785,7882,"Round 1","MCG",82,69
+"CD_M20250140102",2025,1,"Hawthorn Hawks","Essendon Bombers",1941,3943,5852,7868,"Round 1","MCG",111,85
+"CD_M20250140103",2025,1,"Geelong Cats","Fremantle Dockers",2034,4117,6048,8121,"Round 1","GMHBA Stadium",147,69
+"CD_M20250140104",2025,1,"Sydney Swans","Brisbane Lions",2141,4160,6197,7971,"Round 1","SCG",82,86
+"CD_M20250140105",2025,1,"Western Bulldogs","North Melbourne Kangaroos",1959,3934,5704,8142,"Round 1","Marvel Stadium",113,97
+"CD_M20250140106",2025,1,"Collingwood Magpies","Port Adelaide Power",2089,3804,5757,7615,"Round 1","MCG",136,45
+"CD_M20250140107",2025,1,"Adelaide Crows","St Kilda Saints",1978,3819,5944,7877,"Round 1","Adelaide Oval",135,72
+"CD_M20250140108",2025,1,"Melbourne Demons","GWS Giants",1840,3873,5908,7800,"Round 1","MCG",74,77
+"CD_M20250140109",2025,1,"West Coast Eagles","Gold Coast Suns",1842,3777,5792,7715,"Round 1","Optus Stadium",49,136
+"CD_M20250140201",2025,2,"Carlton Blues","Hawthorn Hawks",1898,4064,6032,7815,"Round 2","MCG",60,80
+"CD_M20250140202",2025,2,"Western Bulldogs","Collingwood Magpies",1812,3664,5395,7320,"Round 2","MCG",70,76
+"CD_M20250140203",2025,2,"Essendon Bombers","Adelaide Crows",1886,3683,5769,7964,"Round 2","MCG",100,161
+"CD_M20250140204",2025,2,"Port Adelaide Power","Richmond Tigers",2017,4047,6033,7837,"Round 2","Adelaide Oval",140,68
+"CD_M20250140205",2025,2,"St Kilda Saints","Geelong Cats",1831,3808,5693,7557,"Round 2","Marvel Stadium",98,91
+"CD_M20250140206",2025,2,"Brisbane Lions","West Coast Eagles",1974,3952,5973,8057,"Round 2","Gabba",94,75
+"CD_M20250140207",2025,2,"North Melbourne Kangaroos","Melbourne Demons",2116,4026,5832,7724,"Round 2","Marvel Stadium",125,66
+"CD_M20250140208",2025,2,"Fremantle Dockers","Sydney Swans",1718,3514,5302,7059,"Round 2","Optus Stadium",65,68
+"CD_M20250140301",2025,3,"Essendon Bombers","Port Adelaide Power",1843,3388,5215,7018,"Round 3","Marvel Stadium",72,60
+"CD_M20250140302",2025,3,"Carlton Blues","Western Bulldogs",1714,3665,5462,7539,"Round 3","Marvel Stadium",75,83
+"CD_M20250140303",2025,3,"Melbourne Demons","Gold Coast Suns",1860,3585,5660,7552,"Round 3","MCG",62,120
+"CD_M20250140304",2025,3,"St Kilda Saints","Richmond Tigers",1750,3728,5602,7650,"Round 3","Marvel Stadium",135,53
+"CD_M20250140305",2025,3,"Hawthorn Hawks","GWS Giants",1808,3762,5645,7235,"Round 3","UTAS Stadium",76,64
+"CD_M20250140306",2025,3,"Adelaide Crows","North Melbourne Kangaroos",1966,3872,5929,7884,"Round 3","Adelaide Oval",114,78
+"CD_M20250140307",2025,3,"West Coast Eagles","Fremantle Dockers",1978,3663,5696,7613,"Round 3","Optus Stadium",68,106
+"CD_M20250140308",2025,3,"Brisbane Lions","Geelong Cats",1920,3819,5555,7517,"Round 3","Gabba",70,61
+"CD_M20250140401",2025,4,"Collingwood Magpies","Carlton Blues",2030,3738,5692,7519,"Round 4","MCG",63,46
+"CD_M20250140402",2025,4,"Geelong Cats","Melbourne Demons",1799,3769,5405,7008,"Round 4","GMHBA Stadium",85,46
+"CD_M20250140403",2025,4,"Gold Coast Suns","Adelaide Crows",1955,3876,5820,7814,"Round 4","People First Stadium",91,90
+"CD_M20250140404",2025,4,"Richmond Tigers","Brisbane Lions",1951,3949,5960,7767,"Round 4","MCG",90,118
+"CD_M20250140405",2025,4,"North Melbourne Kangaroos","Sydney Swans",1862,3616,5481,7222,"Round 4","Marvel Stadium",52,117
+"CD_M20250140406",2025,4,"GWS Giants","West Coast Eagles",1913,3814,5671,7660,"Round 4","ENGIE Stadium",132,51
+"CD_M20250140407",2025,4,"Port Adelaide Power","St Kilda Saints",2098,4026,5840,7652,"Round 4","Adelaide Oval",72,89
+"CD_M20250140408",2025,4,"Fremantle Dockers","Western Bulldogs",1946,3917,5870,7890,"Round 4","Optus Stadium",97,81
+"CD_M20250140501",2025,5,"Adelaide Crows","Geelong Cats",2001,4037,5995,7854,"Round 5","Adelaide Oval",100,119
+"CD_M20250140502",2025,5,"Collingwood Magpies","Sydney Swans",1925,4067,5770,7566,"Round 5","Adelaide Oval",109,78
+"CD_M20250140503",2025,5,"Carlton Blues","West Coast Eagles",1778,3556,5443,7539,"Round 5","Adelaide Oval",121,50
+"CD_M20250140504",2025,5,"North Melbourne Kangaroos","Gold Coast Suns",2038,3948,6043,8083,"Round 5","Barossa Park",89,141
+"CD_M20250140505",2025,5,"Western Bulldogs","Brisbane Lions",1734,3767,5734,7864,"Round 5","Norwood Oval",97,118
+"CD_M20250140506",2025,5,"Melbourne Demons","Essendon Bombers",1795,3786,5894,7830,"Round 5","Adelaide Oval",57,96
+"CD_M20250140507",2025,5,"Richmond Tigers","Fremantle Dockers",1963,3730,5725,7390,"Round 5","Barossa Park",47,108
+"CD_M20250140508",2025,5,"St Kilda Saints","GWS Giants",1955,3774,5793,7518,"Round 5","Norwood Oval",82,110
+"CD_M20250140509",2025,5,"Port Adelaide Power","Hawthorn Hawks",1896,3972,5958,8145,"Round 5","Adelaide Oval",121,91
+"CD_M20250140601",2025,6,"Brisbane Lions","Collingwood Magpies",1831,3677,5526,7371,"Round 6","Gabba",53,105
+"CD_M20250140602",2025,6,"North Melbourne Kangaroos","Carlton Blues",1902,3797,5783,8064,"Round 6","Marvel Stadium",71,153
+"CD_M20250140603",2025,6,"West Coast Eagles","Essendon Bombers",1806,3637,5518,7303,"Round 6","Optus Stadium",75,77
+"CD_M20250140604",2025,6,"Melbourne Demons","Fremantle Dockers",1984,4066,5834,7613,"Round 6","MCG",107,97
+"CD_M20250140605",2025,6,"Adelaide Crows","GWS Giants",1666,3407,5139,7037,"Round 6","Adelaide Oval",52,34
+"CD_M20250140606",2025,6,"Richmond Tigers","Gold Coast Suns",1904,3653,5628,7416,"Round 6","Marvel Stadium",80,69
+"CD_M20250140607",2025,6,"Sydney Swans","Port Adelaide Power",1853,3738,5641,7749,"Round 6","SCG",77,85
+"CD_M20250140608",2025,6,"Western Bulldogs","St Kilda Saints",1899,3650,5584,7386,"Round 6","Marvel Stadium",127,56
+"CD_M20250140609",2025,6,"Geelong Cats","Hawthorn Hawks",1820,3731,5792,7628,"Round 6","MCG",86,79
+"CD_M20250140701",2025,7,"Melbourne Demons","Richmond Tigers",1845,3655,5626,7597,"Round 7","MCG",83,63
+"CD_M20250140702",2025,7,"Collingwood Magpies","Essendon Bombers",1762,3585,5620,7597,"Round 7","MCG",107,66
+"CD_M20250140703",2025,7,"Fremantle Dockers","Adelaide Crows",1882,3790,5589,7191,"Round 7","Optus Stadium",85,67
+"CD_M20250140704",2025,7,"Port Adelaide Power","North Melbourne Kangaroos",2099,4368,6568,8503,"Round 7","Adelaide Oval",97,88
+"CD_M20250140705",2025,7,"St Kilda Saints","Brisbane Lions",2025,3936,6042,7926,"Round 7","Marvel Stadium",73,118
+"CD_M20250140706",2025,7,"GWS Giants","Western Bulldogs",1824,3934,5841,7919,"Round 7","Corroboree Group Oval Manuka",81,113
+"CD_M20250140707",2025,7,"Gold Coast Suns","Sydney Swans",2049,3941,5841,7761,"Round 7","People First Stadium",117,79
+"CD_M20250140708",2025,7,"Carlton Blues","Geelong Cats",1916,3827,5666,7548,"Round 7","MCG",94,76
+"CD_M20250140709",2025,7,"Hawthorn Hawks","West Coast Eagles",1751,3836,5759,7829,"Round 7","Marvel Stadium",124,74
+"CD_M20250140801",2025,8,"Essendon Bombers","North Melbourne Kangaroos",1947,3687,5587,7234,"Round 8","Marvel Stadium",65,62
+"CD_M20250140802",2025,8,"St Kilda Saints","Fremantle Dockers",1704,3438,5194,7145,"Round 8","Marvel Stadium",94,33
+"CD_M20250140803",2025,8,"Western Bulldogs","Port Adelaide Power",1925,3902,5941,7844,"Round 8","Mars Stadium",131,41
+"CD_M20250140804",2025,8,"Adelaide Crows","Carlton Blues",2060,3807,5645,7404,"Round 8","Adelaide Oval",110,50
+"CD_M20250140805",2025,8,"Collingwood Magpies","Geelong Cats",1981,3774,5535,7786,"Round 8","MCG",87,90
+"CD_M20250140806",2025,8,"West Coast Eagles","Melbourne Demons",1816,3783,5845,8019,"Round 8","Optus Stadium",76,108
+"CD_M20250140807",2025,8,"Sydney Swans","GWS Giants",1919,3695,5434,7521,"Round 8","SCG",87,73
+"CD_M20250140808",2025,8,"Hawthorn Hawks","Richmond Tigers",1632,3503,5351,7203,"Round 8","MCG",109,44
+"CD_M20250140809",2025,8,"Brisbane Lions","Gold Coast Suns",1641,3503,5345,7123,"Round 8","Gabba",66,49
+"CD_M20250140901",2025,9,"Fremantle Dockers","Collingwood Magpies",1954,3943,5561,7424,"Round 9","Optus Stadium",83,97
+"CD_M20250140902",2025,9,"St Kilda Saints","Carlton Blues",1980,3767,5608,7429,"Round 9","MCG",62,77
+"CD_M20250140903",2025,9,"Melbourne Demons","Hawthorn Hawks",1739,3582,5312,7222,"Round 9","MCG",56,91
+"CD_M20250140904",2025,9,"Essendon Bombers","Sydney Swans",1742,3658,5572,7244,"Round 9","Marvel Stadium",71,63
+"CD_M20250140905",2025,9,"Gold Coast Suns","Western Bulldogs",1831,3610,5620,7606,"Round 9","TIO Stadium",106,96
+"CD_M20250140906",2025,9,"Port Adelaide Power","Adelaide Crows",1810,3698,5575,7598,"Round 9","Adelaide Oval",84,89
+"CD_M20250140907",2025,9,"Richmond Tigers","West Coast Eagles",1908,3890,5833,7709,"Round 9","MCG",81,79
+"CD_M20250140908",2025,9,"Geelong Cats","GWS Giants",1877,3915,5816,7645,"Round 9","GMHBA Stadium",101,105
+"CD_M20250140909",2025,9,"North Melbourne Kangaroos","Brisbane Lions",1817,3655,5536,7435,"Round 9","Ninja Stadium",71,71
+"CD_M20250141001",2025,10,"Gold Coast Suns","Hawthorn Hawks",1919,4193,5921,7944,"Round 10","TIO Stadium",104,96
+"CD_M20250141002",2025,10,"Sydney Swans","Carlton Blues",1969,3838,5646,7496,"Round 10","SCG",78,62
+"CD_M20250141003",2025,10,"Collingwood Magpies","Adelaide Crows",1845,3639,5550,7392,"Round 10","MCG",78,68
+"CD_M20250141004",2025,10,"Port Adelaide Power","Geelong Cats",2041,3855,5721,7557,"Round 10","Adelaide Oval",39,115
+"CD_M20250141005",2025,10,"GWS Giants","Fremantle Dockers",1793,3545,5465,7607,"Round 10","ENGIE Stadium",61,95
+"CD_M20250141006",2025,10,"Western Bulldogs","Essendon Bombers",1965,3702,5602,7243,"Round 10","Marvel Stadium",127,36
+"CD_M20250141007",2025,10,"Richmond Tigers","North Melbourne Kangaroos",2052,4092,6068,7913,"Round 10","MCG",74,78
+"CD_M20250141008",2025,10,"Brisbane Lions","Melbourne Demons",2047,3947,5921,7710,"Round 10","Gabba",88,99
+"CD_M20250141009",2025,10,"West Coast Eagles","St Kilda Saints",1866,3702,5566,7678,"Round 10","Optus Stadium",108,80
+"CD_M20250141101",2025,11,"Geelong Cats","Western Bulldogs",2040,4101,6261,8235,"Round 11","GMHBA Stadium",127,113
+"CD_M20250141102",2025,11,"Essendon Bombers","Richmond Tigers",1682,3734,5636,7346,"Round 11","MCG",81,58
+"CD_M20250141103",2025,11,"Carlton Blues","GWS Giants",2138,3886,5777,7748,"Round 11","Marvel Stadium",82,110
+"CD_M20250141104",2025,11,"Hawthorn Hawks","Brisbane Lions",1818,3774,5463,7204,"Round 11","MCG",60,93
+"CD_M20250141105",2025,11,"North Melbourne Kangaroos","Collingwood Magpies",1721,3649,5544,7539,"Round 11","Marvel Stadium",63,108
+"CD_M20250141106",2025,11,"Fremantle Dockers","Port Adelaide Power",1822,3799,5696,7588,"Round 11","Optus Stadium",100,51
+"CD_M20250141107",2025,11,"Adelaide Crows","West Coast Eagles",1904,3792,5829,7816,"Round 11","Adelaide Oval",128,62
+"CD_M20250141108",2025,11,"Melbourne Demons","Sydney Swans",1974,3832,5960,8354,"Round 11","MCG",131,78
+"CD_M20250141109",2025,11,"St Kilda Saints","Gold Coast Suns",1795,3685,5197,7199,"Round 11","Marvel Stadium",61,80
+"CD_M20250141201",2025,12,"Brisbane Lions","Essendon Bombers",1944,3620,5493,7253,"Round 12","Gabba",90,72
+"CD_M20250141202",2025,12,"Collingwood Magpies","Hawthorn Hawks",1804,3792,5729,7329,"Round 12","MCG",107,56
+"CD_M20250141203",2025,12,"Gold Coast Suns","Fremantle Dockers",1976,3917,5898,7699,"Round 12","People First Stadium",64,75
+"CD_M20250141204",2025,12,"GWS Giants","Richmond Tigers",2195,3911,5721,7573,"Round 12","ENGIE Stadium",80,77
+"CD_M20250141205",2025,12,"Sydney Swans","Adelaide Crows",1921,3972,6139,8004,"Round 12","SCG",41,131
+"CD_M20250141206",2025,12,"Melbourne Demons","St Kilda Saints",1896,3801,5496,7224,"Round 12","TIO Traeger Park",63,91
+"CD_M20250141207",2025,12,"West Coast Eagles","Geelong Cats",1858,3745,5460,7435,"Round 12","Optus Stadium",73,116
+"CD_M20250141301",2025,13,"Western Bulldogs","Hawthorn Hawks",1773,3599,5461,7296,"Round 13","Marvel Stadium",59,81
+"CD_M20250141302",2025,13,"Adelaide Crows","Brisbane Lions",1839,3770,5689,7589,"Round 13","Adelaide Oval",68,63
+"CD_M20250141303",2025,13,"Richmond Tigers","Sydney Swans",1912,3757,5668,7354,"Round 13","MCG",36,80
+"CD_M20250141304",2025,13,"Geelong Cats","Gold Coast Suns",1849,3880,5750,7866,"Round 13","GMHBA Stadium",61,37
+"CD_M20250141305",2025,13,"GWS Giants","Port Adelaide Power",2019,3879,5675,7641,"Round 13","Corroboree Group Oval Manuka",50,66
+"CD_M20250141306",2025,13,"North Melbourne Kangaroos","West Coast Eagles",1843,3522,5336,7265,"Round 13","Hands Oval",62,52
+"CD_M20250141307",2025,13,"Carlton Blues","Essendon Bombers",2032,3987,5880,7653,"Round 13","MCG",78,70
+"CD_M20250141308",2025,13,"Melbourne Demons","Collingwood Magpies",1910,3762,5601,7488,"Round 13","MCG",71,72
+"CD_M20250141401",2025,14,"St Kilda Saints","Western Bulldogs",1895,3837,5839,7751,"Round 14","Marvel Stadium",60,132
+"CD_M20250141402",2025,14,"Hawthorn Hawks","Adelaide Crows",1633,3510,5397,7304,"Round 14","UTAS Stadium",47,44
+"CD_M20250141403",2025,14,"Brisbane Lions","GWS Giants",2566,4442,6103,7967,"Round 14","Gabba",96,107
+"CD_M20250141404",2025,14,"Essendon Bombers","Geelong Cats",1815,3594,5710,7536,"Round 14","MCG",56,151
+"CD_M20250141405",2025,14,"North Melbourne Kangaroos","Fremantle Dockers",1910,3760,5586,7561,"Round 14","Optus Stadium",67,73
+"CD_M20250141406",2025,14,"Port Adelaide Power","Melbourne Demons",1923,3836,5659,7469,"Round 14","Adelaide Oval",93,68
+"CD_M20250141407",2025,14,"West Coast Eagles","Carlton Blues",1957,3923,5548,7337,"Round 14","Optus Stadium",52,86
+"CD_M20250141501",2025,15,"Fremantle Dockers","Essendon Bombers",1696,3893,5555,7432,"Round 15","Optus Stadium",104,63
+"CD_M20250141502",2025,15,"Geelong Cats","Brisbane Lions",1912,3866,5681,7431,"Round 15","GMHBA Stadium",51,92
+"CD_M20250141503",2025,15,"Carlton Blues","North Melbourne Kangaroos",1728,3666,5822,7663,"Round 15","MCG",73,84
+"CD_M20250141504",2025,15,"Port Adelaide Power","Sydney Swans",1667,3464,5130,7076,"Round 15","Adelaide Oval",52,71
+"CD_M20250141505",2025,15,"Collingwood Magpies","St Kilda Saints",1865,3826,5740,7558,"Round 15","Marvel Stadium",108,74
+"CD_M20250141506",2025,15,"GWS Giants","Gold Coast Suns",2183,4096,5967,8189,"Round 15","ENGIE Stadium",106,99
+"CD_M20250141507",2025,15,"Western Bulldogs","Richmond Tigers",1744,3600,5308,7366,"Round 15","Marvel Stadium",135,56
+"CD_M20250141601",2025,16,"Port Adelaide Power","Carlton Blues",1819,3630,5650,7567,"Round 16","Adelaide Oval",110,60
+"CD_M20250141602",2025,16,"Collingwood Magpies","West Coast Eagles",1788,3711,5516,7226,"Round 16","Marvel Stadium",88,59
+"CD_M20250141603",2025,16,"Richmond Tigers","Adelaide Crows",1665,3660,5514,7639,"Round 16","MCG",54,122
+"CD_M20250141604",2025,16,"Gold Coast Suns","Melbourne Demons",1810,3939,6014,7783,"Round 16","People First Stadium",104,85
+"CD_M20250141605",2025,16,"Fremantle Dockers","St Kilda Saints",1815,3677,5590,7532,"Round 16","Optus Stadium",81,69
+"CD_M20250141606",2025,16,"Sydney Swans","Western Bulldogs",1851,3706,5884,7591,"Round 16","SCG",96,105
+"CD_M20250141607",2025,16,"Hawthorn Hawks","North Melbourne Kangaroos",2095,4131,6007,7891,"Round 16","UTAS Stadium",150,65
+"CD_M20250141701",2025,17,"Adelaide Crows","Melbourne Demons",1657,3743,5736,7662,"Round 17","Adelaide Oval",90,77
+"CD_M20250141702",2025,17,"Geelong Cats","Richmond Tigers",1837,3906,5656,7573,"Round 17","GMHBA Stadium",124,52
+"CD_M20250141703",2025,17,"St Kilda Saints","Hawthorn Hawks",1771,3680,5685,7510,"Round 17","Marvel Stadium",74,94
+"CD_M20250141704",2025,17,"North Melbourne Kangaroos","Western Bulldogs",2026,4007,6050,7896,"Round 17","Marvel Stadium",85,134
+"CD_M20250141705",2025,17,"Essendon Bombers","Gold Coast Suns",1956,3836,5935,7788,"Round 17","Marvel Stadium",74,115
+"CD_M20250141706",2025,17,"Carlton Blues","Collingwood Magpies",1937,3631,5787,7401,"Round 17","MCG",59,115
+"CD_M20250141707",2025,17,"West Coast Eagles","GWS Giants",1855,3673,5659,7564,"Round 17","Optus Stadium",52,111
+"CD_M20250141708",2025,17,"Sydney Swans","Fremantle Dockers",1801,3785,5656,7592,"Round 17","SCG",94,83
+"CD_M20250141709",2025,17,"Brisbane Lions","Port Adelaide Power",2168,3947,5955,7763,"Round 17","Gabba",120,92
+"CD_M20250141801",2025,18,"Port Adelaide Power","West Coast Eagles",1987,3786,5636,7600,"Round 18","Adelaide Oval",87,61
+"CD_M20250141802",2025,18,"GWS Giants","Geelong Cats",1825,3745,5663,7672,"Round 18","ENGIE Stadium",111,85
+"CD_M20250141803",2025,18,"Western Bulldogs","Adelaide Crows",1827,3726,5764,7702,"Round 18","Marvel Stadium",98,109
+"CD_M20250141804",2025,18,"St Kilda Saints","Sydney Swans",2091,3934,5858,7794,"Round 18","Marvel Stadium",87,92
+"CD_M20250141805",2025,18,"Carlton Blues","Brisbane Lions",1960,4117,5859,7486,"Round 18","Marvel Stadium",66,103
+"CD_M20250141806",2025,18,"Melbourne Demons","North Melbourne Kangaroos",1799,3581,5593,8081,"Round 18","MCG",119,83
+"CD_M20250141807",2025,18,"Richmond Tigers","Essendon Bombers",1862,3497,5034,6838,"Round 18","MCG",46,37
+"CD_M20250141808",2025,18,"Gold Coast Suns","Collingwood Magpies",1800,3666,5504,7499,"Round 18","People First Stadium",69,63
+"CD_M20250141809",2025,18,"Fremantle Dockers","Hawthorn Hawks",1866,4083,5854,7771,"Round 18","Optus Stadium",77,64
+"CD_M20250141901",2025,19,"Adelaide Crows","Gold Coast Suns",1857,3754,5877,7772,"Round 19","Adelaide Oval",107,46
+"CD_M20250141902",2025,19,"Geelong Cats","St Kilda Saints",2111,4089,5965,7913,"Round 19","GMHBA Stadium",113,82
+"CD_M20250141903",2025,19,"Essendon Bombers","GWS Giants",1635,3643,5517,7313,"Round 19","Marvel Stadium",56,104
+"CD_M20250141904",2025,19,"Carlton Blues","Melbourne Demons",1918,3579,5524,7551,"Round 19","MCG",78,70
+"CD_M20250141905",2025,19,"Collingwood Magpies","Fremantle Dockers",1961,3907,5665,7630,"Round 19","MCG",78,79
+"CD_M20250141906",2025,19,"West Coast Eagles","Richmond Tigers",1744,3531,5545,7381,"Round 19","Optus Stadium",56,105
+"CD_M20250141907",2025,19,"Sydney Swans","North Melbourne Kangaroos",1857,3855,5778,7696,"Round 19","SCG",84,53
+"CD_M20250141908",2025,19,"Brisbane Lions","Western Bulldogs",1951,3885,5718,7681,"Round 19","Gabba",86,76
+"CD_M20250141909",2025,19,"Hawthorn Hawks","Port Adelaide Power",1964,3821,5708,7634,"Round 19","UTAS Stadium",87,49
+"CD_M20250142001",2025,20,"Adelaide Crows","Port Adelaide Power",1918,3989,6071,7987,"Round 20","Adelaide Oval",133,35
+"CD_M20250142002",2025,20,"GWS Giants","Sydney Swans",2168,4004,6055,7717,"Round 20","ENGIE Stadium",102,58
+"CD_M20250142003",2025,20,"North Melbourne Kangaroos","Geelong Cats",1943,4005,6054,7934,"Round 20","Marvel Stadium",49,150
+"CD_M20250142004",2025,20,"St Kilda Saints","Melbourne Demons",1993,3781,5745,7700,"Round 20","Marvel Stadium",96,90
+"CD_M20250142005",2025,20,"Essendon Bombers","Western Bulldogs",1801,3523,5536,7467,"Round 20","Marvel Stadium",50,143
+"CD_M20250142006",2025,20,"Richmond Tigers","Collingwood Magpies",1804,3575,5526,7072,"Round 20","MCG",57,93
+"CD_M20250142007",2025,20,"Hawthorn Hawks","Carlton Blues",1940,3643,5573,7238,"Round 20","MCG",85,61
+"CD_M20250142008",2025,20,"Gold Coast Suns","Brisbane Lions",2007,3982,5877,7903,"Round 20","People First Stadium",130,64
+"CD_M20250142009",2025,20,"Fremantle Dockers","West Coast Eagles",2005,3860,5528,7764,"Round 20","Optus Stadium",126,77
+"CD_M20250142101",2025,21,"Adelaide Crows","Hawthorn Hawks",1881,3953,5892,7958,"Round 21","Adelaide Oval",101,87
+"CD_M20250142102",2025,21,"Geelong Cats","Port Adelaide Power",1906,3875,5702,7653,"Round 21","GMHBA Stadium",153,65
+"CD_M20250142103",2025,21,"St Kilda Saints","North Melbourne Kangaroos",1726,3516,5517,7254,"Round 21","Marvel Stadium",78,69
+"CD_M20250142104",2025,21,"Melbourne Demons","West Coast Eagles",1786,3721,5931,7887,"Round 21","Marvel Stadium",139,56
+"CD_M20250142105",2025,21,"Western Bulldogs","GWS Giants",1915,3937,5741,7381,"Round 21","Marvel Stadium",132,44
+"CD_M20250142106",2025,21,"Collingwood Magpies","Brisbane Lions",1936,3824,5895,7619,"Round 21","MCG",65,92
+"CD_M20250142107",2025,21,"Gold Coast Suns","Richmond Tigers",1728,3386,5278,7035,"Round 21","People First Stadium",107,23
+"CD_M20250142108",2025,21,"Fremantle Dockers","Carlton Blues",2054,3920,5808,7858,"Round 21","Optus Stadium",94,67
+"CD_M20250142109",2025,21,"Sydney Swans","Essendon Bombers",1932,3684,5490,7367,"Round 21","SCG",68,54
+"CD_M20250142201",2025,22,"Port Adelaide Power","Fremantle Dockers",1774,3944,5753,7599,"Round 22","Adelaide Oval",86,92
+"CD_M20250142202",2025,22,"Geelong Cats","Essendon Bombers",1776,3465,5459,7501,"Round 22","GMHBA Stadium",109,65
+"CD_M20250142203",2025,22,"GWS Giants","North Melbourne Kangaroos",1970,3947,6088,8019,"Round 22","Corroboree Group Oval Manuka",133,79
+"CD_M20250142204",2025,22,"Carlton Blues","Gold Coast Suns",1953,3641,5479,7439,"Round 22","Marvel Stadium",74,93
+"CD_M20250142205",2025,22,"Richmond Tigers","St Kilda Saints",1666,3673,5247,6940,"Round 22","MCG",52,56
+"CD_M20250142206",2025,22,"Melbourne Demons","Western Bulldogs",1807,3581,5642,7726,"Round 22","MCG",99,105
+"CD_M20250142207",2025,22,"Hawthorn Hawks","Collingwood Magpies",2170,4097,5809,7431,"Round 22","MCG",110,46
+"CD_M20250142208",2025,22,"West Coast Eagles","Adelaide Crows",1946,3539,5582,7495,"Round 22","Optus Stadium",78,87
+"CD_M20250142209",2025,22,"Brisbane Lions","Sydney Swans",1982,3828,5638,7473,"Round 22","Gabba",90,92
+"CD_M20250142301",2025,23,"Adelaide Crows","Collingwood Magpies",1951,3807,5631,7615,"Round 23","Adelaide Oval",59,56
+"CD_M20250142302",2025,23,"North Melbourne Kangaroos","Richmond Tigers",1948,4025,6147,8382,"Round 23","Ninja Stadium",135,87
+"CD_M20250142303",2025,23,"Essendon Bombers","St Kilda Saints",1733,3593,5444,7475,"Round 23","Marvel Stadium",75,77
+"CD_M20250142304",2025,23,"Western Bulldogs","West Coast Eagles",1698,3691,5508,7270,"Round 23","Marvel Stadium",126,32
+"CD_M20250142305",2025,23,"Carlton Blues","Port Adelaide Power",2067,3955,5531,7504,"Round 23","Marvel Stadium",118,64
+"CD_M20250142306",2025,23,"Hawthorn Hawks","Melbourne Demons",1794,3549,5363,7313,"Round 23","MCG",92,56
+"CD_M20250142307",2025,23,"Gold Coast Suns","GWS Giants",1858,3755,5692,7528,"Round 23","People First Stadium",76,111
+"CD_M20250142308",2025,23,"Fremantle Dockers","Brisbane Lions",1622,3397,5211,6943,"Round 23","Optus Stadium",44,101
+"CD_M20250142309",2025,23,"Sydney Swans","Geelong Cats",1923,4064,5815,7643,"Round 23","SCG",68,111
+"CD_M20250142401",2025,24,"Port Adelaide Power","Gold Coast Suns",1816,3725,5564,7397,"Round 24","Adelaide Oval",71,67
+"CD_M20250142402",2025,24,"GWS Giants","St Kilda Saints",2017,4025,5994,8104,"Round 24","ENGIE Stadium",104,93
+"CD_M20250142403",2025,24,"North Melbourne Kangaroos","Adelaide Crows",2016,4033,5844,7924,"Round 24","Marvel Stadium",100,113
+"CD_M20250142404",2025,24,"Western Bulldogs","Fremantle Dockers",1856,3780,5614,7699,"Round 24","Marvel Stadium",97,112
+"CD_M20250142405",2025,24,"Collingwood Magpies","Melbourne Demons",1791,3694,5483,7409,"Round 24","MCG",82,76
+"CD_M20250142406",2025,24,"Richmond Tigers","Geelong Cats",1977,3886,5674,7444,"Round 24","MCG",64,103
+"CD_M20250142407",2025,24,"Essendon Bombers","Carlton Blues",1727,3489,5305,7020,"Round 24","MCG",56,90
+"CD_M20250142408",2025,24,"West Coast Eagles","Sydney Swans",1667,3684,5544,7391,"Round 24","Optus Stadium",51,118
+"CD_M20250142409",2025,24,"Brisbane Lions","Hawthorn Hawks",1729,3810,5630,7490,"Round 24","Gabba",89,79
+"CD_M20250142410",2025,24,"Gold Coast Suns","Essendon Bombers",1800,3555,5482,7467,"Round 24","People First Stadium",153,58
+"CD_M20250142501",2025,25,"Adelaide Crows","Collingwood Magpies",1890,3839,5817,7384,"Finals Week 1","Adelaide Oval",55,79
+"CD_M20250142502",2025,25,"Geelong Cats","Brisbane Lions",1828,3886,5750,7624,"Finals Week 1","MCG",112,74
+"CD_M20250142503",2025,25,"GWS Giants","Hawthorn Hawks",2269,4373,6540,8473,"Finals Week 1","ENGIE Stadium",88,107
+"CD_M20250142504",2025,25,"Fremantle Dockers","Gold Coast Suns",1862,4093,5914,7853,"Finals Week 1","Optus Stadium",79,80
+"CD_M20250142601",2025,26,"Adelaide Crows","Hawthorn Hawks",1971,3678,5673,7411,"Semi Finals","Adelaide Oval",67,101
+"CD_M20250142602",2025,26,"Brisbane Lions","Gold Coast Suns",1842,3880,5604,7431,"Semi Finals","Gabba",100,47
+"CD_M20250142701",2025,27,"Geelong Cats","Hawthorn Hawks",1892,3827,5938,7905,"Preliminary Finals","MCG",115,85
+"CD_M20250142702",2025,27,"Collingwood Magpies","Brisbane Lions",1826,3743,5867,7840,"Preliminary Finals","MCG",71,100
+"CD_M20250142801",2025,28,"Geelong Cats","Brisbane Lions",1810,3637,5545,7759,"Grand Final","MCG",75,122
+"CD_M20260140001",2026,0,"Sydney Swans","Carlton Blues",1705,3471,5926,7810,"Opening Round","SCG",132,69
+"CD_M20260140002",2026,0,"Gold Coast Suns","Geelong Cats",1967,3824,5835,7773,"Opening Round","People First Stadium",125,69
+"CD_M20260140003",2026,0,"GWS Giants","Hawthorn Hawks",2252,4056,6078,7937,"Opening Round","ENGIE Stadium",122,95
+"CD_M20260140004",2026,0,"Brisbane Lions","Western Bulldogs",1958,3796,5870,7970,"Opening Round","Gabba",106,111
+"CD_M20260140005",2026,0,"St Kilda Saints","Collingwood Magpies",1843,3646,5442,7082,"Opening Round","MCG",66,78
+"CD_M20260140101",2026,1,"Carlton Blues","Richmond Tigers",2106,3874,5737,7430,"Round 1","MCG",75,71
+"CD_M20260140102",2026,1,"Essendon Bombers","Hawthorn Hawks",1965,3991,5814,7526,"Round 1","MCG",83,145
+"CD_M20260140103",2026,1,"Western Bulldogs","GWS Giants",2001,3827,5741,7501,"Round 1","Marvel Stadium",134,53
+"CD_M20260140104",2026,1,"Geelong Cats","Fremantle Dockers",2288,4163,5990,7595,"Round 1","GMHBA Stadium",110,100
+"CD_M20260140105",2026,1,"Sydney Swans","Brisbane Lions",1813,3601,5330,7251,"Round 1","SCG",104,60
+"CD_M20260140106",2026,1,"Collingwood Magpies","Adelaide Crows",1678,3476,5309,7055,"Round 1","MCG",79,93
+"CD_M20260140107",2026,1,"North Melbourne Kangaroos","Port Adelaide Power",1689,3709,5842,7661,"Round 1","Marvel Stadium",113,67
+"CD_M20260140108",2026,1,"Melbourne Demons","St Kilda Saints",2096,4102,6054,7911,"Round 1","MCG",120,107
+"CD_M20260140109",2026,1,"Gold Coast Suns","West Coast Eagles",1970,3781,5754,7489,"Round 1","People First Stadium",131,72
+"CD_M20260140201",2026,2,"Hawthorn Hawks","Sydney Swans",1918,3515,5543,7506,"Round 2","MCG",99,82
+"CD_M20260140202",2026,2,"Adelaide Crows","Western Bulldogs",1761,3578,5603,7693,"Round 2","Adelaide Oval",88,94
+"CD_M20260140203",2026,2,"Richmond Tigers","Gold Coast Suns",1657,3839,5625,7416,"Round 2","MCG",60,128
+"CD_M20260140204",2026,2,"GWS Giants","St Kilda Saints",1882,3542,5332,7281,"Round 2","ENGIE Stadium",74,78
+"CD_M20260140205",2026,2,"Fremantle Dockers","Melbourne Demons",1911,3742,5622,7381,"Round 2","Optus Stadium",118,70
+"CD_M20260140206",2026,2,"Port Adelaide Power","Essendon Bombers",1847,3738,5702,7604,"Round 2","Adelaide Oval",133,70
+"CD_M20260140207",2026,2,"West Coast Eagles","North Melbourne Kangaroos",2063,4096,6206,8014,"Round 2","Optus Stadium",111,94
+"CD_M20260140301",2026,3,"Geelong Cats","Adelaide Crows",1900,3656,5311,7305,"Round 3","GMHBA Stadium",68,60
+"CD_M20260140302",2026,3,"Collingwood Magpies","GWS Giants",1799,3410,5161,6954,"Round 3","Marvel Stadium",87,54
+"CD_M20260140303",2026,3,"St Kilda Saints","Brisbane Lions",1605,3488,5712,7619,"Round 3","Marvel Stadium",80,113
+"CD_M20260140304",2026,3,"Fremantle Dockers","Richmond Tigers",1732,3702,5542,7146,"Round 3","Optus Stadium",103,43
+"CD_M20260140305",2026,3,"Essendon Bombers","North Melbourne Kangaroos",1748,3487,5153,6794,"Round 3","Marvel Stadium",69,81
+"CD_M20260140306",2026,3,"Port Adelaide Power","West Coast Eagles",1848,3796,5673,7536,"Round 3","Adelaide Oval",90,92
+"CD_M20260140307",2026,3,"Carlton Blues","Melbourne Demons",1726,3458,5491,7556,"Round 3","MCG",77,100
+"CD_M20260140401",2026,4,"Brisbane Lions","Collingwood Magpies",1977,3926,5583,7403,"Round 4","Gabba",119,65
+"CD_M20260140402",2026,4,"North Melbourne Kangaroos","Carlton Blues",1706,3338,5090,7296,"Round 4","Marvel Stadium",96,86
+"CD_M20260140403",2026,4,"Adelaide Crows","Fremantle Dockers",1827,3564,5432,7454,"Round 4","Adelaide Oval",76,78
+"CD_M20260140404",2026,4,"Richmond Tigers","Port Adelaide Power",1669,3383,5185,6942,"Round 4","MCG",48,90
+"CD_M20260140405",2026,4,"West Coast Eagles","Sydney Swans",1848,3799,5767,7518,"Round 4","Optus Stadium",35,163
+"CD_M20260140406",2026,4,"Melbourne Demons","Gold Coast Suns",1710,3593,5558,7319,"Round 4","MCG",109,89
+"CD_M20260140407",2026,4,"Western Bulldogs","Essendon Bombers",1872,3362,5041,6947,"Round 4","Marvel Stadium",99,65
+"CD_M20260140408",2026,4,"Hawthorn Hawks","Geelong Cats",1798,3729,5431,7279,"Round 4","MCG",92,91
+"CD_M20260140501",2026,5,"Adelaide Crows","Carlton Blues",2214,4100,6081,7977,"Round 5","Adelaide Oval",114,86
+"CD_M20260140502",2026,5,"Collingwood Magpies","Fremantle Dockers",1677,3365,5163,6770,"Round 5","Adelaide Oval",39,45
+"CD_M20260140503",2026,5,"North Melbourne Kangaroos","Brisbane Lions",1946,3702,5581,7412,"Round 5","Barossa Park",66,92
+"CD_M20260140504",2026,5,"Essendon Bombers","Melbourne Demons",1778,3733,5592,7380,"Round 5","Adelaide Oval",113,68
+"CD_M20260140505",2026,5,"Sydney Swans","Gold Coast Suns",1899,3788,5735,7648,"Round 5","Norwood Oval",100,68
+"CD_M20260140506",2026,5,"Hawthorn Hawks","Western Bulldogs",1818,3448,5375,7241,"Round 5","Adelaide Oval",104,64
+"CD_M20260140507",2026,5,"Geelong Cats","West Coast Eagles",1945,4049,5902,7746,"Round 5","Norwood Oval",122,76
+"CD_M20260140508",2026,5,"GWS Giants","Richmond Tigers",1936,3809,5825,7641,"Round 5","Barossa Park",131,75
+"CD_M20260140509",2026,5,"Port Adelaide Power","St Kilda Saints",1784,3768,5776,7416,"Round 5","Adelaide Oval",67,81
+"CD_M20260140601",2026,6,"Carlton Blues","Collingwood Magpies",1625,3453,5111,7207,"Round 6","MCG",83,88
+"CD_M20260140602",2026,6,"Geelong Cats","Western Bulldogs",1997,4050,5856,7666,"Round 6","GMHBA Stadium",131,56
+"CD_M20260140603",2026,6,"Sydney Swans","GWS Giants",1835,3692,5614,7668,"Round 6","SCG",107,66
+"CD_M20260140604",2026,6,"Gold Coast Suns","Essendon Bombers",1953,3780,5865,7663,"Round 6","People First Stadium",119,110
+"CD_M20260140605",2026,6,"Hawthorn Hawks","Port Adelaide Power",1935,3675,5558,7508,"Round 6","Marvel Stadium",89,86
+"CD_M20260140606",2026,6,"Adelaide Crows","St Kilda Saints",1751,3714,5608,7558,"Round 6","Adelaide Oval",103,102
+"CD_M20260140607",2026,6,"North Melbourne Kangaroos","Richmond Tigers",1917,3779,5538,7533,"Round 6","Marvel Stadium",130,55
+"CD_M20260140608",2026,6,"Melbourne Demons","Brisbane Lions",1816,3528,5575,7546,"Round 6","MCG",104,102
+"CD_M20260140609",2026,6,"West Coast Eagles","Fremantle Dockers",1577,3353,5133,6795,"Round 6","Optus Stadium",41,97
+"CD_M20260140701",2026,7,"Western Bulldogs","Sydney Swans",1881,3633,5755,7560,"Round 7","Marvel Stadium",60,126
+"CD_M20260140702",2026,7,"Richmond Tigers","Melbourne Demons",1807,3900,5687,7520,"Round 7","MCG",72,126
+"CD_M20260140703",2026,7,"Hawthorn Hawks","Gold Coast Suns",1760,3711,5602,7325,"Round 7","UTAS Stadium",112,63
+"CD_M20260140704",2026,7,"Essendon Bombers","Collingwood Magpies",1778,3350,5127,7121,"Round 7","MCG",60,137
+"CD_M20260140705",2026,7,"Port Adelaide Power","Geelong Cats",1960,3763,5547,7391,"Round 7","Adelaide Oval",95,65
+"CD_M20260140706",2026,7,"Fremantle Dockers","Carlton Blues",1738,3748,5475,7379,"Round 7","Optus Stadium",103,89
+"CD_M20260140707",2026,7,"St Kilda Saints","West Coast Eagles",1691,3699,5698,7469,"Round 7","Marvel Stadium",143,42
+"CD_M20260140708",2026,7,"Brisbane Lions","Adelaide Crows",1998,3877,5723,7470,"Round 7","Gabba",127,75
+"CD_M20260140709",2026,7,"GWS Giants","North Melbourne Kangaroos",1791,3709,5494,7588,"Round 7","Corroboree Group Oval Manuka",105,98
+"CD_M20260140801",2026,8,"Collingwood Magpies","Hawthorn Hawks",1862,3669,5580,7406,"Round 8","MCG",93,93
+"CD_M20260140802",2026,8,"Western Bulldogs","Fremantle Dockers",1842,3685,5575,7585,"Round 8","Marvel Stadium",102,114
+"CD_M20260140803",2026,8,"Adelaide Crows","Port Adelaide Power",1639,3419,5511,7434,"Round 8","Adelaide Oval",76,75
+"CD_M20260140804",2026,8,"Essendon Bombers","Brisbane Lions",1770,3569,5410,7421,"Round 8","Marvel Stadium",79,143
+"CD_M20260140805",2026,8,"West Coast Eagles","Richmond Tigers",1774,3709,5518,7510,"Round 8","Optus Stadium",88,99
+"CD_M20260140806",2026,8,"Geelong Cats","North Melbourne Kangaroos",1844,3419,5474,7579,"Round 8","GMHBA Stadium",135,86
+"CD_M20260140807",2026,8,"Carlton Blues","St Kilda Saints",1790,3642,5573,7281,"Round 8","Marvel Stadium",69,108
+"CD_M20260140808",2026,8,"Sydney Swans","Melbourne Demons",2058,4007,5902,8180,"Round 8","SCG",131,114
+"CD_M20260140809",2026,8,"Gold Coast Suns","GWS Giants",1688,3419,5429,7180,"Round 8","People First Stadium",83,63
+"CD_M20260140901",2026,9,"Fremantle Dockers","Hawthorn Hawks",1855,3658,5429,7246,"Round 9","Optus Stadium",88,73
+"CD_M20260140902",2026,9,"Brisbane Lions","Carlton Blues",1825,3561,5525,7511,"Round 9","Gabba",100,89
+"CD_M20260140903",2026,9,"Port Adelaide Power","Western Bulldogs",2057,3865,5470,7233,"Round 9","Adelaide Oval",72,74
+"CD_M20260140904",2026,9,"North Melbourne Kangaroos","Sydney Swans",1968,3782,5702,7329,"Round 9","Marvel Stadium",97,105
+"CD_M20260140905",2026,9,"GWS Giants","Essendon Bombers",1845,3645,5654,7494,"Round 9","ENGIE Stadium",103,89
+"CD_M20260140906",2026,9,"Gold Coast Suns","St Kilda Saints",1748,3489,5148,7080,"Round 9","TIO Stadium",89,60
+"CD_M20260140907",2026,9,"Geelong Cats","Collingwood Magpies",1934,3630,5467,7414,"Round 9","MCG",122,68
+"CD_M20260140908",2026,9,"Melbourne Demons","West Coast Eagles",1896,3816,5675,7614,"Round 9","Marvel Stadium",99,67
+"CD_M20260140909",2026,9,"Richmond Tigers","Adelaide Crows",1722,3488,5169,6924,"Round 9","MCG",61,98
+"CD_M20260141001",2026,10,"Brisbane Lions","Geelong Cats",2077,4010,6018,7654,"Round 10","Gabba",76,117
+"CD_M20260141002",2026,10,"Sydney Swans","Collingwood Magpies",1840,3834,5923,7787,"Round 10","SCG",81,75
+"CD_M20260141003",2026,10,"Gold Coast Suns","Port Adelaide Power",1844,3814,5655,7562,"Round 10","TIO Stadium",98,73
+"CD_M20260141004",2026,10,"Adelaide Crows","North Melbourne Kangaroos",1838,3832,5603,7537,"Round 10","Adelaide Oval",133,65
+"CD_M20260141005",2026,10,"Melbourne Demons","Hawthorn Hawks",1819,3657,5570,7422,"Round 10","MCG",120,81
+"CD_M20260141006",2026,10,"Carlton Blues","Western Bulldogs",1714,3337,5035,7045,"Round 10","Marvel Stadium",74,62
+"CD_M20260141007",2026,10,"Essendon Bombers","Fremantle Dockers",1722,3408,5100,7008,"Round 10","MCG",61,104
+"CD_M20260141008",2026,10,"St Kilda Saints","Richmond Tigers",1866,3778,5526,7331,"Round 10","Marvel Stadium",109,73
+"CD_M20260141009",2026,10,"West Coast Eagles","GWS Giants",1733,3676,5677,7654,"Round 10","Optus Stadium",88,71
+"CD_M20260141101",2026,11,"Hawthorn Hawks","Adelaide Crows",1770,3776,5563,7535,"Round 11","UTAS Stadium",75,66
+"CD_M20260141102",2026,11,"Richmond Tigers","Essendon Bombers",1810,3553,5111,6928,"Round 11","MCG",74,56
+"CD_M20260141103",2026,11,"Fremantle Dockers","St Kilda Saints",1741,3569,5307,7227,"Round 11","Optus Stadium",104,74
+"CD_M20260141104",2026,11,"North Melbourne Kangaroos","Gold Coast Suns",2000,3897,5699,7672,"Round 11","Marvel Stadium",111,105
+"CD_M20260141105",2026,11,"Geelong Cats","Sydney Swans",1815,3683,5661,7421,"Round 11","GMHBA Stadium",107,80
+"CD_M20260141106",2026,11,"Collingwood Magpies","West Coast Eagles",1732,3620,5624,7742,"Round 11","MCG",92,82
+"CD_M20260141107",2026,11,"Port Adelaide Power","Carlton Blues",1783,3698,5366,7169,"Round 11","Adelaide Oval",58,92
+"CD_M20260141108",2026,11,"GWS Giants","Brisbane Lions",2032,3886,6106,8025,"Round 11","ENGIE Stadium",166,88
+"CD_M20260141109",2026,11,"Western Bulldogs","Melbourne Demons",1854,3900,5859,7672,"Round 11","Marvel Stadium",93,90
+"CD_M20260141201",2026,12,"St Kilda Saints","Hawthorn Hawks",1663,3444,5470,7254,"Round 12","Marvel Stadium",67,119
+"CD_M20260141202",2026,12,"Carlton Blues","Geelong Cats",1764,3571,5415,7431,"Round 12","MCG",88,84
+"CD_M20260141203",2026,12,"Sydney Swans","Richmond Tigers",2081,4121,5935,7621,"Round 12","SCG",170,56
+"CD_M20260141204",2026,12,"Brisbane Lions","Fremantle Dockers",1775,3690,5659,7500,"Round 12","Gabba",78,103
+"CD_M20260141205",2026,12,"Western Bulldogs","Collingwood Magpies",1800,3489,5376,7187,"Round 12","Marvel Stadium",97,93
+"CD_M20260141206",2026,12,"Melbourne Demons","GWS Giants",1789,3660,5509,7279,"Round 12","TIO Traeger Park",70,119
+"CD_M20260141207",2026,12,"West Coast Eagles","Essendon Bombers",1669,3525,5510,7321,"Round 12","Optus Stadium",85,55
+"CD_M20260141301",2026,13,"Adelaide Crows","Geelong Cats",1893,3697,5603,7687,"Round 13","Adelaide Oval",75,74
+"CD_M20260141302",2026,13,"Hawthorn Hawks","Western Bulldogs",1727,3530,5377,7204,"Round 13","MCG",71,77
+"CD_M20260141303",2026,13,"North Melbourne Kangaroos","Fremantle Dockers",1844,3878,5524,7312,"Round 13","Hands Oval",31,155
+"CD_M20260141304",2026,13,"Gold Coast Suns","Brisbane Lions",1716,3637,5377,7156,"Round 13","People First Stadium",75,106
+"CD_M20260141305",2026,13,"West Coast Eagles","Port Adelaide Power",1806,3603,5585,7414,"Round 13","Optus Stadium",71,77
+"CD_M20260141306",2026,13,"Sydney Swans","St Kilda Saints",2010,4081,6081,7897,"Round 13","SCG",104,102
+"CD_M20260141307",2026,13,"Essendon Bombers","Carlton Blues",1594,3386,5106,6945,"Round 13","MCG",67,72
+"CD_M20260141308",2026,13,"Collingwood Magpies","Melbourne Demons",1874,4069,5851,7677,"Round 13","MCG",75,83
+"CD_M20260141401",2026,14,"Western Bulldogs","Adelaide Crows",2046,3815,5742,7411,"Round 14","Marvel Stadium",64,121
+"CD_M20260141402",2026,14,"Geelong Cats","Gold Coast Suns",1820,3489,5373,7357,"Round 14","GMHBA Stadium",105,60
+"CD_M20260141403",2026,14,"Melbourne Demons","Essendon Bombers",1777,3601,5317,6950,"Round 14","MCG",95,50
+"CD_M20260141404",2026,14,"North Melbourne Kangaroos","West Coast Eagles",2190,4109,6030,7709,"Round 14","Optus Stadium",74,73
+"CD_M20260141405",2026,14,"Port Adelaide Power","Sydney Swans",1741,3495,5317,7316,"Round 14","Adelaide Oval",90,93
+"CD_M20260141406",2026,14,"Richmond Tigers","Brisbane Lions",1955,3607,5648,7550,"Round 14","Ninja Stadium",80,115
+"CD_M20260141407",2026,14,"St Kilda Saints","GWS Giants",1942,3820,5528,7489,"Round 14","Marvel Stadium",96,88
+"CD_M20260141501",2026,15,"Fremantle Dockers","Geelong Cats",1841,3592,5634,7343,"Round 15","Optus Stadium",99,90
+"CD_M20260141502",2026,15,"Gold Coast Suns","Hawthorn Hawks",1882,3767,5638,7514,"Round 15","People First Stadium",97,113
+"CD_M20260141503",2026,15,"Adelaide Crows","Melbourne Demons",1954,3675,5597,7442,"Round 15","Adelaide Oval",79,62
+"CD_M20260141504",2026,15,"GWS Giants","Carlton Blues",1641,3713,5518,7232,"Round 15","ENGIE Stadium",65,88
+"CD_M20260141505",2026,15,"Collingwood Magpies","Port Adelaide Power",1679,3594,5705,7070,"Round 15","MCG",78,52
+"CD_M20260141506",2026,15,"Richmond Tigers","North Melbourne Kangaroos",1606,3351,5062,6847,"Round 15","MCG",48,73
+"CD_M20260141507",2026,15,"St Kilda Saints","Western Bulldogs",1847,3794,5553,7428,"Round 15","Marvel Stadium",61,83
+"CD_M20260141601",2026,16,"Brisbane Lions","Sydney Swans",1922,3735,5786,7825,"Round 16","Gabba",126,83
+"CD_M20260141602",2026,16,"Carlton Blues","West Coast Eagles",1993,3819,5575,7379,"Round 16","Marvel Stadium",117,64
+"CD_M20260141603",2026,16,"Collingwood Magpies","Richmond Tigers",1680,3539,5310,7018,"Round 16","MCG",106,72
+"CD_M20260141604",2026,16,"Fremantle Dockers","Gold Coast Suns",1780,3374,5000,6739,"Round 16","Optus Stadium",80,29
+"CD_M20260141605",2026,16,"Hawthorn Hawks","GWS Giants",1878,3988,5964,7780,"Round 16","MCG",96,82
+"CD_M20260141606",2026,16,"North Melbourne Kangaroos","Essendon Bombers",1722,3590,5258,7058,"Round 16","Marvel Stadium",79,65
+"CD_M20260141607",2026,16,"Port Adelaide Power","Adelaide Crows",1850,3664,5605,7408,"Round 16","Adelaide Oval",97,71
+"CD_M20260141701",2026,17,"Essendon Bombers","St Kilda Saints",1807,3844,5352,7198,"Round 17","Marvel Stadium",50,117
+"CD_M20260141702",2026,17,"Geelong Cats","Brisbane Lions",1838,3932,5994,7840,"Round 17","GMHBA Stadium",101,123
+"CD_M20260141703",2026,17,"Gold Coast Suns","Collingwood Magpies",2013,3985,5819,7756,"Round 17","People First Stadium",98,104
+"CD_M20260141704",2026,17,"GWS Giants","Fremantle Dockers",2037,3878,5704,7460,"Round 17","Corroboree Group Oval Manuka",109,88
+"CD_M20260141705",2026,17,"Hawthorn Hawks","Melbourne Demons",2043,3856,5840,7813,"Round 17","UTAS Stadium",90,125
+"CD_M20260141706",2026,17,"Port Adelaide Power","North Melbourne Kangaroos",1703,3437,5424,7122,"Round 17","Adelaide Oval",73,52
+"CD_M20260141707",2026,17,"Richmond Tigers","Carlton Blues",1795,3612,5310,7201,"Round 17","MCG",72,74
+"CD_M20260141708",2026,17,"Sydney Swans","Western Bulldogs",1963,3952,5781,7669,"Round 17","SCG",90,55
+"CD_M20260141709",2026,17,"West Coast Eagles","Adelaide Crows",1810,3583,5566,7489,"Round 17","Optus Stadium",74,99
+"CD_M20260141801",2026,18,"Adelaide Crows","Gold Coast Suns",1903,3825,5746,7732,"Round 18","Adelaide Oval",128,49
+"CD_M20260141802",2026,18,"Brisbane Lions","Essendon Bombers",1894,3673,5484,7567,"Round 18","Gabba",149,59
+"CD_M20260141803",2026,18,"Carlton Blues","Hawthorn Hawks",1836,3482,5412,7329,"Round 18","MCG",39,103
+"CD_M20260141804",2026,18,"Collingwood Magpies","North Melbourne Kangaroos",1806,3733,5588,7522,"Round 18","Marvel Stadium",89,85
+"CD_M20260141805",2026,18,"Fremantle Dockers","Sydney Swans",1783,3419,5436,7520,"Round 18","Optus Stadium",111,73
+"CD_M20260141806",2026,18,"GWS Giants","Geelong Cats",1940,3807,5676,7956,"Round 18","ENGIE Stadium",86,73
+"CD_M20260141807",2026,18,"Melbourne Demons","Richmond Tigers",1919,3694,5628,7419,"Round 18","MCG",111,65
+"CD_M20260141808",2026,18,"St Kilda Saints","Port Adelaide Power",1788,3775,5975,7643,"Round 18","Marvel Stadium",87,73
+"CD_M20260141809",2026,18,"Western Bulldogs","West Coast Eagles",2068,3843,5704,7514,"Round 18","Marvel Stadium",86,70
+"CD_M20260141901",2026,19,"Collingwood Magpies","Carlton Blues",1819,3661,5639,7427,"Round 19","MCG",90,69
+"CD_M20260141902",2026,19,"Essendon Bombers","GWS Giants",1714,3272,5245,7161,"Round 19","Marvel Stadium",67,64
+"CD_M20260141903",2026,19,"Geelong Cats","St Kilda Saints",1999,3851,5776,7725,"Round 19","GMHBA Stadium",102,75
+"CD_M20260141904",2026,19,"Gold Coast Suns","Western Bulldogs",1708,3602,5360,7119,"Round 19","People First Stadium",68,77
+"CD_M20260141905",2026,19,"North Melbourne Kangaroos","Melbourne Demons",2011,3717,5363,7137,"Round 19","Marvel Stadium",76,92
+"CD_M20260141906",2026,19,"Port Adelaide Power","Fremantle Dockers",1907,3630,5486,7310,"Round 19","Adelaide Oval",75,103
+"CD_M20260141907",2026,19,"Richmond Tigers","Hawthorn Hawks",1906,3886,5706,7507,"Round 19","MCG",52,122
+"CD_M20260141908",2026,19,"Sydney Swans","Adelaide Crows",2057,4102,5920,7864,"Round 19","SCG",71,87
+"CD_M20260141909",2026,19,"West Coast Eagles","Brisbane Lions",2037,3821,5798,7615,"Round 19","Optus Stadium",69,93
+"CD_M20260142001",2026,20,"Adelaide Crows","Collingwood Magpies",1899,3741,5744,7685,"Round 20","Adelaide Oval",74,108
+"CD_M20260142002",2026,20,"Brisbane Lions","Port Adelaide Power",1760,3709,5589,7383,"Round 20","Gabba",126,67
+"CD_M20260142003",2026,20,"Carlton Blues","Gold Coast Suns",1737,3544,5356,7329,"Round 20","Marvel Stadium",110,97
+"CD_M20260142004",2026,20,"Fremantle Dockers","West Coast Eagles",1672,3423,5302,7326,"Round 20","Optus Stadium",112,42
+"CD_M20260142005",2026,20,"GWS Giants","Sydney Swans",1990,3948,5831,7840,"Round 20","ENGIE Stadium",88,139
+"CD_M20260142006",2026,20,"Hawthorn Hawks","Essendon Bombers",1958,3861,5720,7619,"Round 20","MCG",132,39
+"CD_M20260142007",2026,20,"North Melbourne Kangaroos","St Kilda Saints",1766,3531,5486,7172,"Round 20","Marvel Stadium",62,93
+"CD_M20260142008",2026,20,"Melbourne Demons","Geelong Cats",1809,3793,5633,7619,"Round 20","MCG",97,117
+"CD_M20260142009",2026,20,"Western Bulldogs","Richmond Tigers",1713,3472,5320,7168,"Round 20","Marvel Stadium",105,48
+"CD_M20260142101",2026,21,"Carlton Blues","Brisbane Lions",2070,4044,5983,7744,"Round 21","Marvel Stadium",154,78
+"CD_M20260142102",2026,21,"Collingwood Magpies","Geelong Cats",1812,3689,5362,7276,"Round 21","MCG",72,97
+"CD_M20260142103",2026,21,"Essendon Bombers","Adelaide Crows",2070,3839,5550,7537,"Round 21","Marvel Stadium",73,145
+"CD_M20260142104",2026,21,"Fremantle Dockers","Western Bulldogs",1757,3524,5195,6972,"Round 21","Optus Stadium",78,41
+"CD_M20260142105",2026,21,"Gold Coast Suns","Melbourne Demons",1887,3790,5774,7686,"Round 21","People First Stadium",105,114
+"CD_M20260142106",2026,21,"Hawthorn Hawks","North Melbourne Kangaroos",1800,3709,5437,7329,"Round 21","UTAS Stadium",99,83
+"CD_M20260142107",2026,21,"Port Adelaide Power","GWS Giants",1733,3685,5531,7180,"Round 21","Adelaide Oval",63,75
+"CD_M20260142108",2026,21,"Richmond Tigers","West Coast Eagles",2003,3821,5561,7466,"Round 21","MCG",84,73
+"CD_M20260142109",2026,21,"St Kilda Saints","Sydney Swans",1945,3690,5568,8093,"Round 21","Marvel Stadium",88,107
+"CD_M20260142201",2026,22,"Adelaide Crows","Richmond Tigers",1582,3488,5444,7399,"Round 22","Adelaide Oval",63,54
+"CD_M20260142202",2026,22,"Brisbane Lions","Hawthorn Hawks",1816,3840,5603,7496,"Round 22","Gabba",125,58
+"CD_M20260142203",2026,22,"Geelong Cats","Essendon Bombers",1811,3643,5696,7578,"Round 22","GMHBA Stadium",117,50
+"CD_M20260142204",2026,22,"GWS Giants","Gold Coast Suns",1936,3797,5951,8014,"Round 22","Corroboree Group Oval Manuka",77,79
+"CD_M20260142205",2026,22,"Melbourne Demons","Fremantle Dockers",1946,3929,5626,7449,"Round 22","MCG",113,109
+"CD_M20260142206",2026,22,"St Kilda Saints","Carlton Blues",1787,3677,5386,7290,"Round 22","Marvel Stadium",62,106
+"CD_M20260142207",2026,22,"Sydney Swans","Port Adelaide Power",1707,3741,5519,7742,"Round 22","SCG",167,70
+"CD_M20260142208",2026,22,"West Coast Eagles","Collingwood Magpies",2098,3998,6052,7947,"Round 22","Optus Stadium",98,117
+"CD_M20260142209",2026,22,"Western Bulldogs","North Melbourne Kangaroos",1822,3681,5457,7248,"Round 22","Marvel Stadium",77,100
+"CD_M20260142301",2026,23,"Brisbane Lions","Gold Coast Suns",1752,3531,5404,7046,"Round 23","Gabba",95,53
+"CD_M20260142302",2026,23,"Essendon Bombers","Sydney Swans",2039,3951,5767,7531,"Round 23","MCG",76,112
+"CD_M20260142303",2026,23,"Fremantle Dockers","Adelaide Crows",1991,3862,5796,7779,"Round 23","Optus Stadium",112,88
+"CD_M20260142304",2026,23,"GWS Giants","West Coast Eagles",1994,3859,5613,7345,"Round 23","ENGIE Stadium",111,57
+"CD_M20260142305",2026,23,"Hawthorn Hawks","Collingwood Magpies",1617,3532,5420,7520,"Round 23","MCG",92,92
+"CD_M20260142306",2026,23,"North Melbourne Kangaroos","Geelong Cats",1905,3834,5710,7689,"Round 23","Marvel Stadium",110,125
+"CD_M20260142307",2026,23,"Port Adelaide Power","Melbourne Demons",1907,3611,5551,7374,"Round 23","Adelaide Oval",56,132
+"CD_M20260142308",2026,23,"Richmond Tigers","St Kilda Saints",1740,3677,5466,7287,"Round 23","MCG",45,94
+"CD_M20260142309",2026,23,"Western Bulldogs","Carlton Blues",1791,3632,5491,7311,"Round 23","Marvel Stadium",82,82
+"CD_M20260142401",2026,24,"Adelaide Crows","GWS Giants",1980,3856,5961,8021,"Round 24","Adelaide Oval",157,101
+"CD_M20260142402",2026,24,"Collingwood Magpies","Brisbane Lions",1865,3837,5776,8037,"Round 24","MCG",96,159
+"CD_M20260142403",2026,24,"Carlton Blues","Fremantle Dockers",1970,3717,5466,7325,"Round 24","Marvel Stadium",119,82
+"CD_M20260142404",2026,24,"Essendon Bombers","Port Adelaide Power",1745,3559,5300,7447,"Round 24","Marvel Stadium",95,105
+"CD_M20260142405",2026,24,"Geelong Cats","Richmond Tigers",1904,3748,5603,7679,"Round 24","GMHBA Stadium",133,76
+"CD_M20260142406",2026,24,"Melbourne Demons","Western Bulldogs",1955,3840,5864,7777,"Round 24","MCG",87,108
+"CD_M20260142407",2026,24,"St Kilda Saints","Gold Coast Suns",2044,3859,5511,7266,"Round 24","Marvel Stadium",80,103
+"CD_M20260142408",2026,24,"Sydney Swans","North Melbourne Kangaroos",1922,3858,5558,7688,"Round 24","SCG",123,70
+"CD_M20260142409",2026,24,"West Coast Eagles","Hawthorn Hawks",1835,4110,5941,7758,"Round 24","Optus Stadium",45,107
+"CD_M20260142501",2026,25,"Melbourne Demons","Carlton Blues",1755,3449,5269,6907,"Wildcard Finals","MCG",55,74
+"CD_M20260142502",2026,25,"Western Bulldogs","Collingwood Magpies",2124,3996,5822,7810,"Wildcard Finals","MCG",96,93
+"CD_M20260142601",2026,26,"Fremantle Dockers","Hawthorn Hawks",1800,3361,5106,6733,"Qualifying & Elimination Finals","Optus Stadium",40,72
+"CD_M20260142602",2026,26,"Sydney Swans","Brisbane Lions",1893,3901,6016,7942,"Qualifying & Elimination Finals","SCG",141,88
+"CD_M20260142603",2026,26,"Geelong Cats","Carlton Blues",1822,3731,5608,7657,"Qualifying & Elimination Finals","MCG",107,74
+"CD_M20260142604",2026,26,"Adelaide Crows","Western Bulldogs",1817,3716,5264,7280,"Qualifying & Elimination Finals","Adelaide Oval",90,68
+"CD_M20260142701",2026,27,"Fremantle Dockers","Geelong Cats",1922,3869,5990,7796,"Semi Finals","Optus Stadium",120,106
+"CD_M20260142702",2026,27,"Brisbane Lions","Adelaide Crows",2029,3926,5757,7759,"Semi Finals","Gabba",144,91
+"CD_M20260142801",2026,28,"Hawthorn Hawks","Brisbane Lions",2028,4014,5823,7998,"Preliminary Finals","MCG",122,131
+"CD_M20260142802",2026,28,"Sydney Swans","Fremantle Dockers",1837,3754,5677,7471,"Preliminary Finals","SCG",71,83
+"CD_M20260142901",2026,29,"Fremantle Dockers","Brisbane Lions",1896,3665,5568,7434,"Grand Final","MCG",89,96

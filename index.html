@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AFL momentum</title>
+<meta name="description" content="See which team was on top at each point of any AFL match from 2021 to 2026.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Alegreya:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root { --ink: #1a1a1a; --muted: #595959; --line: #cfcfcf; --home: #c8102e; --away: #14285a; }
+* { box-sizing: border-box; min-width: 0; }
+body { margin: 0; background: #fff; color: var(--ink); font: 18px/1.5 Alegreya, Georgia, serif; font-variant-numeric: lining-nums; }
+main, footer { max-width: 1240px; margin: 0 auto; padding: 0 20px; }
+h1 { font-size: 36px; line-height: 1.15; margin: 32px 0 8px; }
+h2 { font-size: 26px; line-height: 1.2; margin: 56px 0 8px; }
+h3 { font-size: 20px; line-height: 1.25; margin: 0; }
+p, li { max-width: 68ch; }
+p { margin: 0 0 14px; }
+a { color: var(--away); }
+.home { color: var(--home); }
+.away { color: var(--away); }
+input, select, button { font: 17px/1.3 "Alegreya Sans", Arial, sans-serif; color: var(--ink); }
+input, select { height: 44px; padding: 0 12px; border: 1px solid #767676; border-radius: 3px; background: #fff; }
+input { width: 100%; }
+:focus-visible { outline: 3px solid #6f93d6; outline-offset: 1px; }
+.search { position: relative; max-width: 560px; }
+.results { position: absolute; z-index: 5; left: 0; right: 0; top: 100%; margin: 2px 0 0; padding: 0; list-style: none; background: #fff; border: 1px solid #767676; max-height: 340px; overflow-y: auto; }
+.results li { max-width: none; padding: 8px 12px; cursor: pointer; font: 17px/1.3 "Alegreya Sans", Arial, sans-serif; border-bottom: 1px solid #e6e6e6; }
+.results li:last-child { border-bottom: 0; }
+.results li[aria-selected=true], .results li:hover { background: #e8edf7; }
+.results small { display: block; font-size: 15px; color: var(--muted); }
+.results .none { cursor: default; background: #fff; }
+.match { margin-top: 16px; }
+.info { margin: 2px 0 6px; font: 16px/1.4 "Alegreya Sans", Arial, sans-serif; color: var(--muted); max-width: none; }
+.chart { position: relative; }
+.chart svg { display: block; width: 100%; touch-action: pan-y; }
+.chart text { font: 14px "Alegreya Sans", Arial, sans-serif; fill: var(--muted); }
+.chart text.team { font-weight: 700; font-size: 15px; }
+.tip { position: absolute; top: 24px; pointer-events: none; padding: 6px 10px; background: #fff; border: 1px solid #767676; font: 15px/1.35 "Alegreya Sans", Arial, sans-serif; white-space: nowrap; }
+.count { display: flex; align-items: center; gap: 10px; font: 17px "Alegreya Sans", Arial, sans-serif; margin: 14px 0 20px; }
+#grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px 32px; }
+#grid.one { grid-template-columns: minmax(0, 1fr); }
+.error { color: #9b0c22; }
+footer { margin-top: 56px; padding-bottom: 40px; font: 16px/1.5 "Alegreya Sans", Arial, sans-serif; color: var(--muted); }
+@media (max-width: 760px) { #grid { grid-template-columns: minmax(0, 1fr); } h1 { font-size: 30px; } }
+</style>
+</head>
+<body>
+<main>
+<h1>AFL momentum</h1>
+<p>See which team was on top at each point of a match. Covers 2021 to 2026.</p>
+
+<div id="single"></div>
+<p class="info">Shading above the line means the home team was on top, and below means the away team. The black line is the margin.</p>
+
+<h2>Compare matches</h2>
+<div class="count">
+  <label for="howmany">Matches to show</label>
+  <select id="howmany"><option>1</option><option>2</option><option selected>4</option><option>6</option><option>8</option></select>
+</div>
+<div id="grid"></div>
+
+<h2>How it works</h2>
+<p>Momentum here means who is threatening, not who is scoring. A team pinned in its own half can be losing momentum while the scoreboard stands still. Each action in the play by play data adds two things, in equal parts:</p>
+<ul>
+  <li><strong>Threat.</strong> Only the team with the ball earns it, and it rises quickly near goal: exp(&minus;distance / 40), with distance in metres. Holding the ball in defence earns almost nothing.</li>
+  <li><strong>Metres gained.</strong> How far the ball moved towards goal since the last action. The trip back to the centre after a score is not counted.</li>
+</ul>
+<p>Recent actions count more. An action from four minutes ago counts half as much as one happening now. Each quarter starts again from zero, and momentum fades when little is being recorded. A light smoothing tidies the final line.</p>
+
+<h3>How it was tested</h3>
+<p>I compared several versions on matches I had looked at closely, then on 100 other matches picked at random. An earlier version used field position in place of threat, which gave a team credit whenever the opposition held the ball in defence. West Coast won the third quarter against Collingwood in 2021 by 31 points to 2, yet that version put Collingwood on top for almost all of it. This version puts West Coast on top for about 70% of that quarter.</p>
+<p>Across the 100 random matches, momentum had an average correlation of 0.27 with the change in margin over the next five minutes. That is a real but modest link, so treat the chart as a description of the match and not a prediction.</p>
+
+<h3>What it gets wrong</h3>
+<ul>
+  <li>Goals add nothing by themselves, so a team that scores from very few chances can look weaker than it was.</li>
+  <li>The colour is more reliable than the height. Trust who was on top, and when, more than by how much.</li>
+  <li>The 40 in the threat formula was chosen partly because it suited two of the matches I tested.</li>
+  <li>The margin line updates at the next restart, so it can miss a score right on the siren. The scores in the headings are the official ones.</li>
+  <li>Two matches from 2024 are left out because a quarter is missing from the data.</li>
+</ul>
+</main>
+<footer>
+<p>Play by play data from <a href="https://github.com/peteowen1/torpdata">torpdata</a> by peteowen1, used under the <a href="THIRD_PARTY_LICENCE.txt">MIT licence</a>. Not affiliated with the AFL. <a href="https://github.com/Echin127/afl-momentum">Code on GitHub</a></p>
+</footer>
+
+<script>
+// ---- Settings ----
+const Y_MAX = 2.1; // same height for every match, so charts can be compared
+const FIRST_MATCH = "CD_M20210142701";
+const GRID_MATCHES = ["CD_M20210140502", "CD_M20250141905", "CD_M20260141108", "CD_M20230141503",
+                      "CD_M20250142002", "CD_M20260142901", "CD_M20230142801", "CD_M20240142602"];
+
+let matches = [];
+const saved = {}; // match files already downloaded
+
+// ---- Load data ----
+function parseCsv(text) {
+  const lines = text.trim().split(/\r?\n/).map(line => line.split(",").map(v => v.replace(/^"|"$/g, "")));
+  const names = lines.shift();
+  return lines.map(values => {
+    const row = {};
+    names.forEach((name, i) => { row[name] = values[i] !== "" && !isNaN(values[i]) ? Number(values[i]) : values[i]; });
+    return row;
+  });
+}
+
+async function getCsv(file) {
+  const response = await fetch("data/" + file);
+  if (!response.ok) { throw new Error(file + " " + response.status); }
+  return parseCsv(await response.text());
+}
+
+async function getMatch(id) {
+  if (!saved[id]) { saved[id] = await getCsv(id + ".csv"); }
+  return saved[id];
+}
+
+// ---- Search ----
+const NICKNAMES = {
+  "Adelaide Crows": "adelaide crows", "Brisbane Lions": "brisbane lions", "Carlton Blues": "carlton blues",
+  "Collingwood Magpies": "collingwood magpies pies", "Essendon Bombers": "essendon bombers dons",
+  "Fremantle Dockers": "fremantle dockers freo", "GWS Giants": "gws giants", "Geelong Cats": "geelong cats",
+  "Gold Coast Suns": "gold coast suns", "Hawthorn Hawks": "hawthorn hawks", "Melbourne Demons": "melbourne demons dees",
+  "North Melbourne Kangaroos": "north melbourne kangaroos roos", "Port Adelaide Power": "port adelaide power",
+  "Richmond Tigers": "richmond tigers", "St Kilda Saints": "st kilda saints", "Sydney Swans": "sydney swans",
+  "West Coast Eagles": "west coast eagles wce", "Western Bulldogs": "western bulldogs dogs footscray"
+};
+
+const isFinal = m => !/^(round|opening)/i.test(m.round_name);
+
+function wordFits(m, word) {
+  if (/^20\d\d$/.test(word)) { return m.season === Number(word); }
+  if (/^r\d+$/.test(word)) { return m.round === Number(word.slice(1)); }
+  if (word === "gf") { return m.round_name === "Grand Final"; }
+  if (word === "final" || word === "finals") { return isFinal(m); }
+  const text = [NICKNAMES[m.home], NICKNAMES[m.away], m.venue_name, m.round_name, m.season].join(" ").toLowerCase();
+  return text.split(/[^a-z0-9]+/).some(part => part.startsWith(word));
+}
+
+function search(query) {
+  const words = query.toLowerCase()
+    .replace(/round\s+(\d+)/g, "r$1").replace(/grand final/g, "gf").replace(/west coast/g, "wce")
+    .split(/[^a-z0-9]+/).filter(w => w && w !== "v" && w !== "vs");
+  if (words.length === 0) { return []; }
+  const rank = m => words.includes("north") ? 0 : [m.home, m.away].filter(t =>
+    (t === "North Melbourne Kangaroos" && words.some(w => "melbourne".startsWith(w))) ||
+    (t === "Port Adelaide Power" && !words.includes("port") && words.some(w => "adelaide".startsWith(w)))).length;
+  return matches.filter(m => words.every(w => wordFits(m, w)))
+    .sort((a, b) => rank(a) - rank(b) || b.match_id.localeCompare(a.match_id));
+}
+
+// ---- Words ----
+const describe = m => m.season + " " + m.round_name + ", " + m.venue_name;
+function leader(m, margin) {
+  if (margin === 0) { return "Scores level"; }
+  return (margin > 0 ? m.home : m.away) + " by " + Math.abs(margin);
+}
+
+// ---- Chart ----
+let chartCount = 0;
+
+function drawChart(box, m, rows) {
+  const width = box.clientWidth;
+  const height = width > 800 ? 420 : 270;
+  const left = 8, right = 40, top = 26, bottom = 24;
+  const biggest = Math.max(20, ...rows.map(r => Math.abs(r.margin)));
+  const step = biggest > 100 ? 50 : biggest > 40 ? 20 : 10;
+  const marginMax = Math.ceil(biggest / step) * step;
+
+  const x = s => left + (width - left - right) * s / m.end;
+  const y = v => top + (height - top - bottom) * (1 - v / Y_MAX) / 2;
+  const yMargin = v => y(v / marginMax * Y_MAX * 0.95);
+  const zero = y(0);
+  const id = "c" + (++chartCount);
+
+  const line = rows.map((r, i) => (i ? "L" : "M") + x(r.seconds).toFixed(1) + " " + y(r.momentum).toFixed(1)).join("");
+  const area = line + "L" + x(rows[rows.length - 1].seconds).toFixed(1) + " " + zero + "L" + x(0) + " " + zero + "Z";
+  let worm = "M" + x(0) + " " + yMargin(0);
+  rows.forEach(r => { worm += "H" + x(r.seconds).toFixed(1) + "V" + yMargin(r.margin).toFixed(1); });
+
+  const starts = [0, m.q2, m.q3, m.q4, m.end];
+  let quarters = "";
+  for (let q = 0; q < 4; q++) {
+    if (q > 0) { quarters += `<line x1="${x(starts[q])}" x2="${x(starts[q])}" y1="${top}" y2="${height - bottom}" stroke="#9a9a9a" stroke-dasharray="4 4"/>`; }
+    quarters += `<text x="${x((starts[q] + starts[q + 1]) / 2)}" y="16" text-anchor="middle">Q${q + 1}</text>`;
+  }
+  let ticks = "";
+  [-marginMax, -marginMax / 2, 0, marginMax / 2, marginMax].forEach(v => {
+    ticks += `<text x="${width - right + 6}" y="${yMargin(v) + 5}">${Math.abs(v)}</text>`;
+  });
+
+  box.innerHTML = `<svg viewBox="0 0 ${width} ${height}" height="${height}" role="img" aria-label="Momentum chart, ${m.home} v ${m.away}, ${describe(m)}">
+    <clipPath id="${id}u"><rect x="0" y="0" width="${width}" height="${zero}"/></clipPath>
+    <clipPath id="${id}d"><rect x="0" y="${zero}" width="${width}" height="${height - zero}"/></clipPath>
+    ${quarters}
+    <g clip-path="url(#${id}u)"><path d="${area}" fill="#c8102e" fill-opacity="0.4"/><path d="${line}" fill="none" stroke="#c8102e" stroke-width="1.5"/></g>
+    <g clip-path="url(#${id}d)"><path d="${area}" fill="#14285a" fill-opacity="0.45"/><path d="${line}" fill="none" stroke="#14285a" stroke-width="1.5"/></g>
+    <line x1="${left}" x2="${width - right}" y1="${zero}" y2="${zero}" stroke="#6b6b6b"/>
+    <path d="${worm}" fill="none" stroke="#000" stroke-width="1.75"/>
+    ${ticks}
+    <text class="team" x="${left + 4}" y="${top + 16}" style="fill:#c8102e">${m.home}</text>
+    <text class="team" x="${left + 4}" y="${height - bottom - 8}" style="fill:#14285a">${m.away}</text>
+    <text x="${width - 2}" y="${height - 6}" text-anchor="end">Margin (points)</text>
+    <line class="cursor" y1="${top}" y2="${height - bottom}" stroke="#000" visibility="hidden"/>
+  </svg><div class="tip" hidden></div>`;
+
+  // hover or touch to read the values
+  const svg = box.querySelector("svg"), cursor = box.querySelector(".cursor"), tip = box.querySelector(".tip");
+  function show(event) {
+    const px = event.clientX - box.getBoundingClientRect().left;
+    const seconds = (px - left) / (width - left - right) * m.end;
+    const row = rows[Math.max(0, Math.min(rows.length - 1, Math.round(seconds / 20)))];
+    const q = starts.slice(0, 4).filter(s => s <= row.seconds).length;
+    const into = row.seconds - starts[q - 1];
+    const top_team = Math.abs(row.momentum) < 0.05 ? "Even" : (row.momentum > 0 ? m.home : m.away) + " on top";
+    tip.innerHTML = `Q${q}, ${Math.floor(into / 60)} min<br><strong>${top_team}</strong> (${Math.abs(row.momentum).toFixed(1)})<br>${leader(m, row.margin)}`;
+    tip.hidden = false;
+    cursor.setAttribute("x1", x(row.seconds)); cursor.setAttribute("x2", x(row.seconds)); cursor.setAttribute("visibility", "visible");
+    const at = x(row.seconds) + 10;
+    tip.style.left = Math.max(0, at + tip.offsetWidth > width ? at - 20 - tip.offsetWidth : at) + "px";
+  }
+  svg.addEventListener("pointermove", show);
+  svg.addEventListener("pointerdown", show);
+  svg.addEventListener("pointerleave", () => { tip.hidden = true; cursor.setAttribute("visibility", "hidden"); });
+}
+
+// ---- One search box with its chart ----
+let viewerCount = 0;
+
+function makeViewer(parent, firstId, label) {
+  const n = ++viewerCount;
+  const el = document.createElement("section");
+  el.innerHTML = `<div class="search">
+      <input id="s${n}" type="text" role="combobox" aria-expanded="false" aria-controls="r${n}" aria-label="${label}" placeholder="Search, e.g. melb dogs 2021 gf" autocomplete="off" spellcheck="false">
+      <ul class="results" id="r${n}" role="listbox" hidden></ul>
+    </div>
+    <div class="match"><h3></h3><p class="info"></p><div class="chart"></div></div>`;
+  parent.append(el);
+  const input = el.querySelector("input"), list = el.querySelector("ul"), box = el.querySelector(".chart");
+  let found = [], picked = 0, current = null, lastWidth = 0;
+
+  function close() { list.hidden = true; input.setAttribute("aria-expanded", "false"); input.removeAttribute("aria-activedescendant"); }
+
+  function mark() {
+    [...list.children].forEach((li, i) => li.setAttribute("aria-selected", i === picked));
+    if (found.length) { input.setAttribute("aria-activedescendant", `r${n}-${picked}`); list.children[picked].scrollIntoView({ block: "nearest" }); }
+  }
+
+  function update() {
+    if (!input.value.trim()) { close(); return; }
+    found = search(input.value).slice(0, 30);
+    picked = 0;
+    list.innerHTML = found.length
+      ? found.map((m, i) => `<li role="option" id="r${n}-${i}" data-i="${i}">${m.home} v ${m.away}<small>${describe(m)}, ${m.home_score} to ${m.away_score}</small></li>`).join("")
+      : `<li class="none">No matches found. Try a team and a year.</li>`;
+    list.hidden = false;
+    input.setAttribute("aria-expanded", "true");
+    mark();
+  }
+
+  async function open(m) {
+    current = m;
+    input.value = "";
+    close();
+    el.querySelector("h3").innerHTML = `<span class="home">${m.home} ${m.home_score}</span> v <span class="away">${m.away} ${m.away_score}</span>`;
+    el.querySelector(".match .info").textContent = describe(m);
+    try {
+      const rows = await getMatch(m.match_id);
+      if (current === m) { lastWidth = box.clientWidth; drawChart(box, m, rows); }
+    } catch (error) {
+      if (current === m) { box.innerHTML = `<p class="error">This match didn't load. Check your connection and choose it again.</p>`; }
+    }
+  }
+
+  input.addEventListener("input", update);
+  input.addEventListener("focus", update);
+  input.addEventListener("blur", close);
+  input.addEventListener("keydown", e => {
+    if (e.key === "Escape") { close(); }
+    if (list.hidden || !found.length) { return; }
+    if (e.key === "ArrowDown") { picked = Math.min(found.length - 1, picked + 1); mark(); e.preventDefault(); }
+    if (e.key === "ArrowUp") { picked = Math.max(0, picked - 1); mark(); e.preventDefault(); }
+    if (e.key === "Enter") { open(found[picked]); }
+  });
+  list.addEventListener("mousedown", e => e.preventDefault()); // keep the list open while clicking
+  list.addEventListener("click", e => {
+    const li = e.target.closest("li[data-i]");
+    if (li) { open(found[Number(li.dataset.i)]); input.blur(); }
+  });
+
+  new ResizeObserver(() => {
+    if (current && saved[current.match_id] && box.clientWidth && box.clientWidth !== lastWidth) {
+      lastWidth = box.clientWidth;
+      drawChart(box, current, saved[current.match_id]);
+    }
+  }).observe(box);
+
+  open(matches.find(m => m.match_id === firstId));
+  return el;
+}
+
+// ---- Start ----
+const grid = document.getElementById("grid"), howMany = document.getElementById("howmany");
+
+function fillGrid() {
+  const n = Number(howMany.value);
+  while (grid.children.length < n) {
+    const i = grid.children.length;
+    makeViewer(grid, GRID_MATCHES[i], "Search for match " + (i + 1));
+  }
+  [...grid.children].forEach((el, i) => { el.hidden = i >= n; });
+  grid.className = n === 1 ? "one" : "";
+}
+
+getCsv("matches.csv").then(rows => {
+  matches = rows;
+  makeViewer(document.getElementById("single"), FIRST_MATCH, "Search for a match");
+  howMany.addEventListener("change", fillGrid);
+  fillGrid();
+}).catch(() => {
+  document.getElementById("single").innerHTML = `<p class="error">The match list didn't load. Refresh the page to try again.</p>`;
+});
+</script>
+</body>
+</html>
